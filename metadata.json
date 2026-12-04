@@ -1,0 +1,6 @@
+{
+  "name": "GateArena",
+  "description": "GATE CS & IT Mock Test, Previous Year Question Practice, CBT Examination, Performance Analytics, and Leaderboard Platform. Prepare. Compete. Conquer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

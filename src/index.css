@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --ga-bg: #ffffff;
+    --ga-surface: #f5f5f5;
+    --ga-ink: #111111;
+    --ga-muted: #525252;
+    --ga-border: #e5e5e5;
+    --ga-gold: #d4af37;
+    --ga-gold-text: #8a6d14;
+  }
+
+  .dark {
+    --ga-bg: #0c0c0e;
+    --ga-surface: #141418;
+    --ga-ink: #f5f5f5;
+    --ga-muted: #a3a3a8;
+    --ga-border: #27272d;
+    --ga-gold: #d4af37;
+    --ga-gold-text: #e5c158;
+  }
+
+  html {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    color: var(--ga-ink);
+    background-color: var(--ga-bg);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle transparent light GateArena branding behind mock test questions */
+.cbt-question-watermark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='160' viewBox='0 0 260 160'%3E%3Cg transform='rotate(-24 130 80)' opacity='0.06'%3E%3Ctext x='24' y='78' font-family='Plus Jakarta Sans, Arial, sans-serif' font-weight='800' font-size='26' fill='%23111111' letter-spacing='1.5'%3EGateArena%3C/text%3E%3Ctext x='28' y='98' font-family='DM Sans, Arial, sans-serif' font-weight='600' font-size='10' fill='%238A6D14' letter-spacing='2'%3EGATE CS %26amp; IT%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 260px 160px;
+}
+
+.dark .cbt-question-watermark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='160' viewBox='0 0 260 160'%3E%3Cg transform='rotate(-24 130 80)' opacity='0.065'%3E%3Ctext x='24' y='78' font-family='Plus Jakarta Sans, Arial, sans-serif' font-weight='800' font-size='26' fill='%23FFFFFF' letter-spacing='1.5'%3EGateArena%3C/text%3E%3Ctext x='28' y='98' font-family='DM Sans, Arial, sans-serif' font-weight='600' font-size='10' fill='%23D4AF37' letter-spacing='2'%3EGATE CS %26amp; IT%3C/text%3E%3C/g%3E%3C/svg%3E");
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
