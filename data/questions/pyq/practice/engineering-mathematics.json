@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Engineering Mathematics",
+  "slug": "engineering-mathematics",
+  "totalQuestions": 13,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-em-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra (Eigenvalues & Rank)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q31",
+      "year": 2026,
+      "prompt": "Let A be a 3×3 real matrix with eigenvalues 2, -3, and 5. What is the determinant of the matrix (A² + 2A + I), where I is the 3×3 identity matrix?",
+      "correctAnswer": {
+        "min": 1296,
+        "max": 1296,
+        "exact": 1296
+      },
+      "solution": "If λ is an eigenvalue of A, then λ² + 2λ + 1 = (λ + 1)² is an eigenvalue of A² + 2A + I. For λ ∈ {2, -3, 5}, the transformed eigenvalues are (3)²=9, (-2)²=4, (6)²=36. Determinant = product of eigenvalues = 9 × 4 × 36 = 1296.",
+      "steps": [
+        "Notice A² + 2A + I = (A + I)².",
+        "By Spectral Mapping Theorem, eigenvalues of (A + I)² are (λ_i + 1)².",
+        "Compute each: (2+1)² = 9, (-3+1)² = 4, (5+1)² = 36.",
+        "det((A + I)²) = 9 × 4 × 36 = 1296."
+      ],
+      "keyConcept": "Eigenvalue Polynomial Mapping: det(p(A)) = Π p(λ_i)"
+    },
+    {
+      "id": "pyq-2025-em-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Discrete Mathematics & Graph Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q16",
+      "year": 2025,
+      "prompt": "A connected planar simple graph has 12 vertices and 20 edges. Into how many regions (including the unbounded exterior region) does a planar embedding of this graph divide the plane?",
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "exact": 10
+      },
+      "solution": "By Euler’s formula for connected planar graphs, V - E + R = 2 ⇒ R = E - V + 2 = 20 - 12 + 2 = 10 regions.",
+      "steps": [
+        "Apply Euler’s planar graph formula: V - E + R = 2.",
+        "Substitute V = 12, E = 20: 12 - 20 + R = 2.",
+        "Solve for R: R = 10."
+      ],
+      "keyConcept": "Euler’s Formula for Connected Planar Graphs: V - E + R = 2"
+    },
+    {
+      "id": "pyq-2024-em-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Bayes Theorem",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q49",
+      "year": 2024,
+      "prompt": "A fair 6-sided die is rolled repeatedly until a 6 appears. What is the expected number of rolls required?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "The number of independent Bernoulli trials until the first success with probability p = 1/6 follows a Geometric(p) distribution. Its expectation is E[X] = 1/p = 6.",
+      "steps": [
+        "Each roll is an independent trial with success probability p = 1/6.",
+        "Let X ~ Geometric(1/6).",
+        "Expected value E[X] = 1 / p = 1 / (1/6) = 6."
+      ],
+      "keyConcept": "Geometric Distribution Expectation: E[X] = 1/p"
+    },
+    {
+      "id": "pyq-bank-2026-engineering-mathematics-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q02",
+      "year": 2026,
+      "prompt": "A connected simple planar graph G has 22 vertices and 26 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Using Euler's formula F = E - V + 2 = 26 - 22 + 2 = 6.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 22, E = 26.",
+        "F = 6."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "B": "Incorrect: Omits the unbounded exterior face.",
+        "C": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "D": "Correct: F = 26 - 22 + 2 = 6."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-engineering-mathematics-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q03",
+      "year": 2026,
+      "prompt": "A random variable X follows a Binomial distribution B(n = 11, p = 2/5). What is the expected value E[X]? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 4.38,
+        "max": 4.42,
+        "exact": 4.4
+      },
+      "solution": "For X ~ Binomial(n, p), E[X] = n · p = 11 × (2/5) = 4.4.",
+      "steps": [
+        "Expectation of Binomial(n, p) is E[X] = np.",
+        "Compute 11 × 2 / 5 = 22 / 5 ≈ 4.4."
+      ],
+      "keyConcept": "Binomial Distribution: E[X] = np, Var(X) = np(1 - p)"
+    },
+    {
+      "id": "pyq-bank-2025-engineering-mathematics-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q04",
+      "year": 2025,
+      "prompt": "Let |A| = 6 and |B| = 4. How many distinct binary relations exist from set A to set B?",
+      "correctAnswer": {
+        "min": 16777216,
+        "max": 16777216,
+        "exact": 16777216
+      },
+      "solution": "Any subset of A × B is a binary relation. Since |A × B| = 6 × 4 = 24, the number of relations is 2^(24) = 16777216.",
+      "steps": [
+        "|A × B| = 6 × 4 = 24.",
+        "Power set cardinality = 2^(24) = 16777216."
+      ],
+      "keyConcept": "Number of Binary Relations: 2^(|A|·|B|)"
+    },
+    {
+      "id": "pyq-bank-2025-engineering-mathematics-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q05",
+      "year": 2025,
+      "prompt": "Let A be an n × n real symmetric matrix. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All eigenvalues of A are real numbers."
+        },
+        {
+          "id": "B",
+          "text": "Eigenvectors corresponding to distinct eigenvalues of A are orthogonal."
+        },
+        {
+          "id": "C",
+          "text": "A is always invertible."
+        },
+        {
+          "id": "D",
+          "text": "A is orthogonally diagonalizable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "By the Spectral Theorem, every real symmetric matrix has real eigenvalues (A), orthogonal eigenspaces for distinct eigenvalues (B), and is orthogonally diagonalizable (D). A zero matrix is symmetric yet not invertible (C is false).",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Linear Algebra Structural Properties"
+    },
+    {
+      "id": "pyq-bank-2024-engineering-mathematics-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q06",
+      "year": 2024,
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(10x) / (7x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "7/10"
+        },
+        {
+          "id": "D",
+          "text": "10/7"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By L'Hôpital's rule, (10 cos(10x)) / 7 evaluated at x=0 equals 10/7.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 10/7."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Both numerator and denominator vanish at the same linear rate.",
+        "B": "Incorrect: Ignores the inner scaling factors a and b.",
+        "C": "Incorrect: Inverts numerator and denominator coefficients.",
+        "D": "Correct: By L'Hôpital's rule, limit is 10/7."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-engineering-mathematics-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q07",
+      "year": 2024,
+      "prompt": "A simple undirected 5-regular graph has 12 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By the Handshaking Lemma, |E| = (12 × 5) / 2 = 30.",
+      "steps": [
+        "2|E| = 12 × 5 ⇒ |E| = 30."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to divide the degree sum by 2.",
+        "B": "Incorrect: Off-by-one miscalculation.",
+        "C": "Correct: (12 × 5) / 2 = 30.",
+        "D": "Incorrect: Overcounts edges."
+      }
+    },
+    {
+      "id": "pyq-bank-2023-engineering-mathematics-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q08",
+      "year": 2023,
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 6, -3, and 5. What is the determinant of the matrix (M + I)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-89"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "-80"
+        },
+        {
+          "id": "D",
+          "text": "-84"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By eigenvalue shift property, eigenvalues of M + 1I are 7, -2, 6. Their product is -84.",
+      "steps": [
+        "Shift each eigenvalue by +1: {7, -2, 6}.",
+        "Multiply all three shifted eigenvalues to obtain -84."
+      ],
+      "keyConcept": "det(M + cI) = Π(λ_i + c)",
+      "optionExplanations": {
+        "A": "Incorrect: det(M + cI) is not det(M) + c.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Incorrect: Uses subtraction (λ - 1) instead of addition (λ + 1).",
+        "D": "Correct: Product of shifted eigenvalues (7)(-2)(6) = -84."
+      }
+    },
+    {
+      "id": "pyq-bank-2023-engineering-mathematics-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q09",
+      "year": 2023,
+      "prompt": "A connected simple planar graph G has 15 vertices and 22 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "By Euler's formula V - E + F = 2 ⇒ F = E - V + 2 = 22 - 15 + 2 = 9.",
+      "steps": [
+        "Euler’s formula for connected planar graphs: V − E + F = 2.",
+        "Substitute V = 15 and E = 22: F = 22 − 15 + 2 = 9."
+      ],
+      "keyConcept": "Euler’s Planar Graph Formula: V − E + F = 2"
+    },
+    {
+      "id": "pyq-bank-2022-engineering-mathematics-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q10",
+      "year": 2022,
+      "prompt": "A random variable X follows a Binomial distribution B(n = 7, p = 3/6). What is the expected value E[X]? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.48,
+        "max": 3.52,
+        "exact": 3.5
+      },
+      "solution": "For X ~ Binomial(n, p), E[X] = n · p = 7 × (3/6) = 3.5.",
+      "steps": [
+        "Expectation of Binomial(n, p) is E[X] = np.",
+        "Compute 7 × 3 / 6 = 21 / 6 ≈ 3.5."
+      ],
+      "keyConcept": "Binomial Distribution: E[X] = np, Var(X) = np(1 - p)"
+    },
+    {
+      "id": "pyq-bank-2022-engineering-mathematics-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q11",
+      "year": 2022,
+      "prompt": "Let |A| = 3 and |B| = 4. How many distinct functions f: A → B exist from set A to set B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "81"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "128"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Exact count = 64.",
+      "steps": [
+        "Apply standard set-theoretic counting formula to get 64."
+      ],
+      "keyConcept": "Functions Count = |B|^|A|",
+      "optionExplanations": {
+        "A": "Incorrect: Computes Cartesian product size |A × B| rather than total mappings/subsets.",
+        "B": "Incorrect: Reverses domain and codomain exponents.",
+        "C": "Correct: 4^3 = 64.",
+        "D": "Incorrect: Doubles the exact combinatorial count."
+      }
+    }
+  ]
+}

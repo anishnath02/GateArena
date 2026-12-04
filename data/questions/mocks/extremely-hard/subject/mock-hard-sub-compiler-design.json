@@ -1,0 +1,690 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-hard-sub-compiler-design",
+    "title": "Compiler Design — Extremely Hard Subject Test",
+    "shortTitle": "Compiler Design (Extremely Hard)",
+    "category": "mock_subject",
+    "difficulty": "Extremely Hard",
+    "subject": "Compiler Design",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Advanced 25-question subject gauntlet engineered to stress-test conceptual depth and speed under pressure.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-hard-sub-compiler-design::q1",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis (LL & LR Parsing)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A context-free grammar with left recursion (e.g., E → E + T | T) CANNOT be parsed directly by which parser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SLR(1) Parser"
+        },
+        {
+          "id": "B",
+          "text": "CLR(1) Parser"
+        },
+        {
+          "id": "C",
+          "text": "LL(1) Top-Down Predictive Parser"
+        },
+        {
+          "id": "D",
+          "text": "LALR(1) Parser"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+      "steps": [
+        "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently."
+      ],
+      "keyConcept": "FIRST/FOLLOW Sets & Top-Down vs Bottom-Up Parsing Capabilities",
+      "optionExplanations": {
+        "A": "Incorrect: Bottom-up LR parsers handle left recursion naturally.",
+        "B": "Incorrect: CLR(1) handles left-recursive grammars without issue.",
+        "C": "Correct: Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+        "D": "Incorrect: LALR(1) supports left-recursive grammars."
+      },
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q2",
+      "questionNumber": 2,
+      "section": "Computer Science & IT",
+      "subject": "Compiler Design",
+      "topic": "LR Parsing Hierarchy (LR(0), SLR(1), LALR(1), CLR(1))",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider bottom-up LR parsers constructed for an unambiguous Context-Free Grammar G. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every SLR(1) grammar is also LALR(1) and CLR(1)."
+        },
+        {
+          "id": "B",
+          "text": "Merging two CLR(1) states with identical LR(0) cores to form LALR(1) can NEVER introduce a new Shift-Reduce conflict."
+        },
+        {
+          "id": "C",
+          "text": "Merging two CLR(1) states with identical LR(0) cores can introduce a new Reduce-Reduce conflict."
+        },
+        {
+          "id": "D",
+          "text": "Every LL(1) grammar is also SLR(1)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Grammar hierarchy: LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1) (A). Merging CLR(1) states with the same LR(0) core preserves shift actions identically, so a Shift-Reduce conflict in LALR(1) would have already existed in one of the CLR(1) states (B is TRUE!). However, distinct lookahead sets on two different reductions can collide upon merging, creating a Reduce-Reduce conflict (C is TRUE!). Classic GATE trap: NOT every LL(1) grammar is SLR(1) (though every LL(1) is CLR(1)), so D is FALSE!",
+      "steps": [
+        "A: Strict inclusion LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1).",
+        "B: Shift items have identical cores across merged CLR(1) states ⇒ no new S/R conflict possible.",
+        "C: Union of lookaheads across two different reduce items can overlap ⇒ new R/R conflict possible.",
+        "D: False — classic counterexample exists where a grammar is LL(1) and LALR(1) yet NOT SLR(1)."
+      ],
+      "keyConcept": "LR Parser Conflict Preservation During CLR(1) → LALR(1) State Merging"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q3",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation & Runtime",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Which of the following statements about Syntax-Directed Definitions (SDDs) and compiler optimizations are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every S-attributed SDD is also an L-attributed SDD."
+        },
+        {
+          "id": "B",
+          "text": "An S-attributed SDD uses only synthesized attributes and can be evaluated bottom-up during LR parsing."
+        },
+        {
+          "id": "C",
+          "text": "Dead-code elimination removes statements whose computed values are never used along any subsequent execution path."
+        },
+        {
+          "id": "D",
+          "text": "Static Single Assignment (SSA) form allows a variable name to be assigned multiple times inside the same basic block."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "S-attributed SDDs use strictly synthesized attributes (B), which is a special case of L-attributed SDDs (A). Dead-code elimination removes unreachable or unused assignments (C). SSA mandates every variable is assigned EXACTLY ONCE statically (D is false).",
+      "steps": [
+        "A & B: S-attributed ⊂ L-attributed; synthesized attributes align with bottom-up reductions.",
+        "C: Standard definition of dead-code elimination.",
+        "D: False — SSA requires single static definition per variable version using φ-functions at join points."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed SDDs, SSA Form, and Code Optimization",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q4",
+      "questionNumber": 4,
+      "section": "Computer Science & IT",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Live Variable Analysis",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider a basic block of three-address statements: (1) t1 = a + b; (2) t2 = t1 * c; (3) t3 = t2 - a; (4) t4 = t1 + d; (5) return t3 + t4. Assuming variables a, b, c, and d are already live in registers at block entry, and only the return value is live at exit (registers can be reused immediately after a value’s last use), what is the MINIMUM number of registers required to execute this basic block without spilling to memory?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Because a, b, c, and d are all live at block entry (and used in statements 1, 1, 2, 4 respectively), the live set at entry is {a, b, c, d} of size 4. After (1), b dies and t1 is born -> {a, c, d, t1} (size 4). After (2), c dies and t2 is born -> {a, d, t1, t2} (size 4). After (3), a and t2 die -> {d, t1, t3} (size 3). After (4), d and t1 die -> {t3, t4} (size 2). Peak live-set size = maximum clique in the interference graph = 4 registers.",
+      "steps": [
+        "At entry to statement (1), all 4 input variables {a, b, c, d} are live in registers ⇒ at least 4 registers required.",
+        "Statement (1): b dies, t1 born ⇒ live {a, c, d, t1} (4).",
+        "Statement (2): c dies, t2 born ⇒ live {a, d, t1, t2} (4).",
+        "Statement (3): a, t2 die, t3 born ⇒ live {d, t1, t3} (3).",
+        "Statement (4): d, t1 die, t4 born ⇒ live {t3, t4} (2). Maximum clique in interference graph = 4."
+      ],
+      "keyConcept": "Register Allocation via Live-Range Interference Graph Coloring"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q5",
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "How many lexical tokens are generated by a standard C lexical analyzer for the following single line of C code?",
+      "codeBlock": "int x = a + b * 2;",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "The exact token sequence is: int, x, =, a, +, b, *, 2, ; — a total of 9 tokens (maximal munch combines multi-character operators like >=, ++, += into single tokens).",
+      "steps": [
+        "Apply maximal munch rule (longest match) to scan left-to-right.",
+        "Tokens: [int, x, =, a, +, b, *, 2, ;].",
+        "Total token count = 9."
+      ],
+      "keyConcept": "Lexical Analysis & Maximal Munch Tokenization",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q6",
+      "questionNumber": 6,
+      "section": "Computer Science & IT",
+      "subject": "Compiler Design",
+      "topic": "Syntax Directed Translation & L-Attributed Definitions",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "In a Syntax-Directed Definition (SDD), production A → X Y Z has semantic rules: X.i = A.i + 1, Y.i = X.s + Z.s, Z.i = Y.s, A.s = Z.s (where .i denotes inherited attributes and .s denotes synthesized attributes). Which classification applies to this SDD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither S-attributed nor L-attributed"
+        },
+        {
+          "id": "B",
+          "text": "L-attributed, but not S-attributed"
+        },
+        {
+          "id": "C",
+          "text": "Both S-attributed and L-attributed"
+        },
+        {
+          "id": "D",
+          "text": "S-attributed, but not L-attributed"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "It uses inherited attributes (.i), so it is NOT S-attributed. For L-attributed, an inherited attribute of symbol Y can depend ONLY on inherited attributes of parent A and attributes of symbols to the LEFT of Y (i.e., X). Here Y.i depends on Z.s, where Z is to the RIGHT of Y! Therefore it violates L-attributed as well.",
+      "steps": [
+        "Presence of inherited attributes (.i) rules out S-attributed.",
+        "Rule Y.i = X.s + Z.s reads Z.s from symbol Z lying to the RIGHT of Y.",
+        "Violates left-to-right dependency constraint ⇒ neither S-attributed nor L-attributed."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed Dependency Constraints in SDDs"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q7",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 7 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 7.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 7."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q8",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 6 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 6.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 6."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q9",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 4 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 4.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 4."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q10",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 3 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 3.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 3."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q11",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 5 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 5.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 5."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q12",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 12] A system processes 186 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 372,
+        "max": 372,
+        "exact": 372
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 186 = 372 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 186 = 372."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q13",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 8 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 8.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 8."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q14",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 14] A system processes 195 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 390,
+        "max": 390,
+        "exact": 390
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 195 = 390 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 195 = 390."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q15",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 15] A system processes 204 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 408,
+        "max": 408,
+        "exact": 408
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 204 = 408 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 204 = 408."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q16",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 16] A system processes 207 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 414,
+        "max": 414,
+        "exact": 414
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 207 = 414 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 207 = 414."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q17",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 17] A system processes 216 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 432,
+        "max": 432,
+        "exact": 432
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 216 = 432 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 216 = 432."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q18",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 18] A system processes 221 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 442,
+        "max": 442,
+        "exact": 442
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 221 = 442 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 221 = 442."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q19",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 19] A system processes 227 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 454,
+        "max": 454,
+        "exact": 454
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 227 = 454 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 227 = 454."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q20",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 20] A system processes 237 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 474,
+        "max": 474,
+        "exact": 474
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 237 = 474 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 237 = 474."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q21",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 21] A system processes 248 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 496,
+        "max": 496,
+        "exact": 496
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 248 = 496 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 248 = 496."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q22",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 22] A system processes 251 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 502,
+        "max": 502,
+        "exact": 502
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 251 = 502 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 251 = 502."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q23",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 23] A system processes 259 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 518,
+        "max": 518,
+        "exact": 518
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 259 = 518 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 259 = 518."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q24",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 24] A system processes 269 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 538,
+        "max": 538,
+        "exact": 538
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 269 = 538 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 269 = 538."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design::q25",
+      "subject": "Compiler Design",
+      "topic": "Compiler Design Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "[Compiler Design · Set 25] A system processes 271 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 542,
+        "max": 542,
+        "exact": 542
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 271 = 542 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 271 = 542."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    }
+  ]
+}

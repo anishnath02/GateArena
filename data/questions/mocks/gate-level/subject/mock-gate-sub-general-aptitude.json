@@ -1,0 +1,894 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-gate-sub-general-aptitude",
+    "title": "General Aptitude — GATE Level Subject Test",
+    "shortTitle": "General Aptitude (GATE Level)",
+    "category": "mock_subject",
+    "difficulty": "GATE Level",
+    "subject": "General Aptitude",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "recommended": false,
+    "description": "Exam-standard 25-question, 30-mark GATE CS subject assessment featuring balanced MCQ, MSQ, and NAT problems.",
+    "sections": [
+      {
+        "name": "General Aptitude",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-gate-sub-general-aptitude::q1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 20% and subsequently discounted by 20%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4% decrease"
+        },
+        {
+          "id": "B",
+          "text": "9% decrease"
+        },
+        {
+          "id": "C",
+          "text": "+40% increase"
+        },
+        {
+          "id": "D",
+          "text": "+0% increase"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Net change = 20 - 20 - (20×20)/100 = -4%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 4% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Correct: Net change = 20 - 20 - (20×20)/100 = -4%.",
+        "B": "Incorrect: Arithmetic miscalculation.",
+        "C": "Incorrect: Adds instead of applying a discount.",
+        "D": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100."
+      },
+      "questionNumber": 1,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q2",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 120 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 59.95,
+        "max": 60.05,
+        "exact": 60
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 120) / (40 + 120) = 60 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/120.",
+        "Average speed = 2D / (D/40 + D/120) = 2(40)(120) / (40+120) ≈ 60 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 2,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q3",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Choose the word CLOSEST in meaning to \"PRAGMATIC\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "B",
+          "text": "Arbitrary"
+        },
+        {
+          "id": "C",
+          "text": "Fanciful"
+        },
+        {
+          "id": "D",
+          "text": "Practical"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+      "steps": [
+        "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Dogmatic means rigidly adhering to unproven doctrine.",
+        "B": "Incorrect: Arbitrary means based on random choice.",
+        "C": "Incorrect: Fanciful means over-imaginative and unrealistic.",
+        "D": "Correct: Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      },
+      "questionNumber": 3,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q4",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 2, 8, 16, 26, 38, ___",
+      "correctAnswer": {
+        "min": 52,
+        "max": 52,
+        "exact": 52
+      },
+      "solution": "Consecutive differences are 6, 8, 10, 12 (increasing by +2 each step). Next difference = 14, so next term = 38 + 14 = 52.",
+      "steps": [
+        "Compute first differences: 6, 8, 10, 12.",
+        "Second difference is constant (+2), so next increment is 14.",
+        "Next term = 38 + 14 = 52."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 4,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q5",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 3 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 times"
+        },
+        {
+          "id": "B",
+          "text": "6 times"
+        },
+        {
+          "id": "C",
+          "text": "9 times"
+        },
+        {
+          "id": "D",
+          "text": "27 times"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "V_new = π(3r)²h = 9·πr²h = 9·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 3r multiplies volume by 3² = 9."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Volume depends on r², not linearly on r.",
+        "B": "Incorrect: Confuses 2r with r².",
+        "C": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 3² = 9 times.",
+        "D": "Incorrect: r³ applies to a sphere or when height also scales by the same factor."
+      },
+      "questionNumber": 5,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q6",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 25% and subsequently discounted by 25%. What is the net percentage change in price? (Enter negative value for decrease, e.g. -4)",
+      "correctAnswer": {
+        "min": -6.3,
+        "max": -6.2,
+        "exact": -6.25
+      },
+      "solution": "Successive percentage change = +25 - 25 - (25×25)/100 = -6.25%.",
+      "steps": [
+        "Start with base 100: after +25% → 125.",
+        "After -25% discount: 125 × 0.75 = 93.75.",
+        "Net percentage change = -6.25%."
+      ],
+      "keyConcept": "Successive Percentage Formula: a + b + (ab)/100",
+      "questionNumber": 6,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q7",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 60 km/h and returns along the same route at 60 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 59.95,
+        "max": 60.05,
+        "exact": 60
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 60 × 60) / (60 + 60) = 60 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/60 + D/60.",
+        "Average speed = 2D / (D/60 + D/60) = 2(60)(60) / (60+60) ≈ 60 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 7,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q8",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Choose the grammatically correct sentence to complete the academic statement: \"Neither the teaching assistants nor the chief invigilator ____ aware of the timetable revision.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "was"
+        },
+        {
+          "id": "B",
+          "text": "have been"
+        },
+        {
+          "id": "C",
+          "text": "were"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+      "steps": [
+        "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Correct: Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+        "B": "Incorrect: Plural auxiliary disagrees with \"chief invigilator\".",
+        "C": "Incorrect: With \"neither...nor\", the verb agrees with the nearer subject (\"chief invigilator\", singular).",
+        "D": "Incorrect: Plural verb does not agree with singular nearer subject."
+      },
+      "questionNumber": 8,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q9",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 4, 9, 16, 25, 36, ___",
+      "correctAnswer": {
+        "min": 49,
+        "max": 49,
+        "exact": 49
+      },
+      "solution": "Consecutive differences are 5, 7, 9, 11 (increasing by +2 each step). Next difference = 13, so next term = 36 + 13 = 49.",
+      "steps": [
+        "Compute first differences: 5, 7, 9, 11.",
+        "Second difference is constant (+2), so next increment is 13.",
+        "Next term = 36 + 13 = 49."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 9,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q10",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Select the pair of words that expresses the SAME relationship as \"COMPILER : SOURCE CODE\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hammer : Nail"
+        },
+        {
+          "id": "B",
+          "text": "Translator : Manuscript"
+        },
+        {
+          "id": "C",
+          "text": "Clock : Seconds"
+        },
+        {
+          "id": "D",
+          "text": "Library : Librarian"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language.",
+      "steps": [
+        "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Physical impact tool rather than language/representation transformation.",
+        "B": "Correct: A compiler transforms source code into another target language, just as a translator converts a manuscript into another language.",
+        "C": "Incorrect: Instrument-to-unit measurement relationship.",
+        "D": "Incorrect: Place-to-person relationship."
+      },
+      "questionNumber": 10,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q11",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 20% and subsequently discounted by 10%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13% decrease"
+        },
+        {
+          "id": "B",
+          "text": "+10% increase"
+        },
+        {
+          "id": "C",
+          "text": "+8% increase"
+        },
+        {
+          "id": "D",
+          "text": "+30% increase"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Net change = 20 - 10 - (20×10)/100 = 8%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ +8% increase."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Arithmetic miscalculation.",
+        "B": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "C": "Correct: Net change = 20 - 10 - (20×10)/100 = 8%.",
+        "D": "Incorrect: Adds instead of applying a discount."
+      },
+      "questionNumber": 11,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q12",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 60 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 47.95,
+        "max": 48.05,
+        "exact": 48
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/60.",
+        "Average speed = 2D / (D/40 + D/60) = 2(40)(60) / (40+60) ≈ 48 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 12,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q13",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 10% and subsequently discounted by 10%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6% decrease"
+        },
+        {
+          "id": "B",
+          "text": "1% decrease"
+        },
+        {
+          "id": "C",
+          "text": "+20% increase"
+        },
+        {
+          "id": "D",
+          "text": "+0% increase"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Net change = 10 - 10 - (10×10)/100 = -1%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 1% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Arithmetic miscalculation.",
+        "B": "Correct: Net change = 10 - 10 - (10×10)/100 = -1%.",
+        "C": "Incorrect: Adds instead of applying a discount.",
+        "D": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100."
+      },
+      "questionNumber": 13,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q14",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 7, 10, 15, 22, 31, ___",
+      "correctAnswer": {
+        "min": 42,
+        "max": 42,
+        "exact": 42
+      },
+      "solution": "Consecutive differences are 3, 5, 7, 9 (increasing by +2 each step). Next difference = 11, so next term = 31 + 11 = 42.",
+      "steps": [
+        "Compute first differences: 3, 5, 7, 9.",
+        "Second difference is constant (+2), so next increment is 11.",
+        "Next term = 31 + 11 = 42."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 14,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q15",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 4 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "64 times"
+        },
+        {
+          "id": "B",
+          "text": "4 times"
+        },
+        {
+          "id": "C",
+          "text": "8 times"
+        },
+        {
+          "id": "D",
+          "text": "16 times"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "V_new = π(4r)²h = 16·πr²h = 16·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 4r multiplies volume by 4² = 16."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "B": "Incorrect: Volume depends on r², not linearly on r.",
+        "C": "Incorrect: Confuses 2r with r².",
+        "D": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 4² = 16 times."
+      },
+      "questionNumber": 15,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q16",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 30% and subsequently discounted by 20%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+10% increase"
+        },
+        {
+          "id": "B",
+          "text": "+50% increase"
+        },
+        {
+          "id": "C",
+          "text": "+4% increase"
+        },
+        {
+          "id": "D",
+          "text": "9% decrease"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Net change = 30 - 20 - (30×20)/100 = 4%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ +4% increase."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "B": "Incorrect: Adds instead of applying a discount.",
+        "C": "Correct: Net change = 30 - 20 - (30×20)/100 = 4%.",
+        "D": "Incorrect: Arithmetic miscalculation."
+      },
+      "questionNumber": 16,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q17",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 80 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 53.28,
+        "max": 53.38,
+        "exact": 53.33
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 80) / (40 + 80) = 53.33 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/80.",
+        "Average speed = 2D / (D/40 + D/80) = 2(40)(80) / (40+80) ≈ 53.33 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 17,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q18",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 5, 10, 17, 26, 37, ___",
+      "correctAnswer": {
+        "min": 50,
+        "max": 50,
+        "exact": 50
+      },
+      "solution": "Consecutive differences are 5, 7, 9, 11 (increasing by +2 each step). Next difference = 13, so next term = 37 + 13 = 50.",
+      "steps": [
+        "Compute first differences: 5, 7, 9, 11.",
+        "Second difference is constant (+2), so next increment is 13.",
+        "Next term = 37 + 13 = 50."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 18,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q19",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 2, 7, 14, 23, 34, ___",
+      "correctAnswer": {
+        "min": 47,
+        "max": 47,
+        "exact": 47
+      },
+      "solution": "Consecutive differences are 5, 7, 9, 11 (increasing by +2 each step). Next difference = 13, so next term = 34 + 13 = 47.",
+      "steps": [
+        "Compute first differences: 5, 7, 9, 11.",
+        "Second difference is constant (+2), so next increment is 13.",
+        "Next term = 34 + 13 = 47."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 19,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q20",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 20% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10% decrease"
+        },
+        {
+          "id": "B",
+          "text": "5% decrease"
+        },
+        {
+          "id": "C",
+          "text": "+45% increase"
+        },
+        {
+          "id": "D",
+          "text": "15% decrease"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Net change = 20 - 25 - (20×25)/100 = -10%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 10% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Correct: Net change = 20 - 25 - (20×25)/100 = -10%.",
+        "B": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "C": "Incorrect: Adds instead of applying a discount.",
+        "D": "Incorrect: Arithmetic miscalculation."
+      },
+      "questionNumber": 20,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q21",
+      "questionNumber": 21,
+      "section": "General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Combinatorics & Probability",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "In how many distinct ways can 6 identical gold coins be distributed among 4 distinct boxes such that every box receives AT LEAST one coin?",
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "exact": 10
+      },
+      "solution": "Stars-and-bars with positive integer constraint x1 + x2 + x3 + x4 = 6 (x_i ≥ 1): C(6 − 1, 4 − 1) = C(5, 3) = 10.",
+      "steps": [
+        "Place 1 coin in each of the 4 boxes first; 2 identical coins remain.",
+        "Distribute remaining 2 coins freely among 4 boxes: C(2 + 4 − 1, 4 − 1) = C(5, 3) = 10."
+      ],
+      "keyConcept": "Stars and Bars (Positive Integer Compositions): C(n − 1, k − 1)"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q22",
+      "questionNumber": 22,
+      "section": "General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Analytical & Quantitative Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "What is the acute angle (in degrees) between the hour hand and the minute hand of a standard analog clock at 3:20? (Enter an exact number)",
+      "correctAnswer": {
+        "min": 20,
+        "max": 20,
+        "exact": 20
+      },
+      "solution": "Angle = |30H − 5.5M| = |30(3) − 5.5(20)| = |90 − 110| = 20 degrees.",
+      "steps": [
+        "Minute hand at 20 min = 20 × 6° = 120°.",
+        "Hour hand at 3:20 = 3 × 30° + 20 × 0.5° = 100°.",
+        "Acute angle = |120° − 100°| = 20°."
+      ],
+      "keyConcept": "Clock Hand Angle Formula: θ = |30H − 5.5M|"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q23",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 10% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15% decrease"
+        },
+        {
+          "id": "B",
+          "text": "+35% increase"
+        },
+        {
+          "id": "C",
+          "text": "22.5% decrease"
+        },
+        {
+          "id": "D",
+          "text": "17.5% decrease"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Net change = 10 - 25 - (10×25)/100 = -17.5%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 17.5% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "B": "Incorrect: Adds instead of applying a discount.",
+        "C": "Incorrect: Arithmetic miscalculation.",
+        "D": "Correct: Net change = 10 - 25 - (10×25)/100 = -17.5%."
+      },
+      "questionNumber": 23,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q24",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 5, 8, 13, 20, 29, ___",
+      "correctAnswer": {
+        "min": 40,
+        "max": 40,
+        "exact": 40
+      },
+      "solution": "Consecutive differences are 3, 5, 7, 9 (increasing by +2 each step). Next difference = 11, so next term = 29 + 11 = 40.",
+      "steps": [
+        "Compute first differences: 3, 5, 7, 9.",
+        "Second difference is constant (+2), so next increment is 11.",
+        "Next term = 29 + 11 = 40."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 24,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude::q25",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 30% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.5% decrease"
+        },
+        {
+          "id": "B",
+          "text": "+5% increase"
+        },
+        {
+          "id": "C",
+          "text": "7.5% decrease"
+        },
+        {
+          "id": "D",
+          "text": "+55% increase"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Net change = 30 - 25 - (30×25)/100 = -2.5%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 2.5% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Correct: Net change = 30 - 25 - (30×25)/100 = -2.5%.",
+        "B": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "C": "Incorrect: Arithmetic miscalculation.",
+        "D": "Incorrect: Adds instead of applying a discount."
+      },
+      "questionNumber": 25,
+      "section": "General Aptitude"
+    }
+  ]
+}

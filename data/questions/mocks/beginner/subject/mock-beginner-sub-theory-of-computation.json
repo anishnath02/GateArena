@@ -1,0 +1,701 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-sub-theory-of-computation",
+    "title": "Theory of Computation — Beginner Subject Test",
+    "shortTitle": "Theory of Computation (Beginner)",
+    "category": "mock_subject",
+    "difficulty": "Beginner",
+    "subject": "Theory of Computation",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Introductory 25-question subject drill designed to establish core GATE fundamentals without heavy multi-topic traps.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q1",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 1 modulo 7 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 6} modulo 7 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 7 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 7 for r ∈ {0, ..., 6}.",
+        "All 7 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 7."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q2",
+      "subject": "Theory of Computation",
+      "topic": "Chomsky Hierarchy & Languages",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Classify the language L = { a^n b^n c^n | n ≥ 0 } into the TIGHTEST (most restrictive) class in the Chomsky Hierarchy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Context-Free but not Regular"
+        },
+        {
+          "id": "B",
+          "text": "Regular"
+        },
+        {
+          "id": "C",
+          "text": "Recursively Enumerable but not Recursive"
+        },
+        {
+          "id": "D",
+          "text": "Context-Sensitive but not Context-Free"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Requires matching three unbounded counts; fails Pumping Lemma for CFLs. Thus the tightest class is Context-Sensitive but not Context-Free.",
+      "steps": [
+        "Test against DFA, PDA, and LBA capabilities.",
+        "Tightest class: Context-Sensitive but not Context-Free."
+      ],
+      "keyConcept": "Chomsky Hierarchy: Regular ⊂ DCFL ⊂ CFL ⊂ CSL ⊂ Recursive ⊂ RE",
+      "optionExplanations": {
+        "A": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "B": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "C": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "D": "Correct: Requires matching three unbounded counts; fails Pumping Lemma for CFLs."
+      },
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q3",
+      "subject": "Theory of Computation",
+      "topic": "Closure Properties",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following closure properties hold for the class of Context-Free Languages (CFLs)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed under Union"
+        },
+        {
+          "id": "B",
+          "text": "Closed under Intersection with a Regular Language"
+        },
+        {
+          "id": "C",
+          "text": "Closed under Complement"
+        },
+        {
+          "id": "D",
+          "text": "Closed under Kleene Star (*)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "CFLs are closed under Union (A), Concatenation, Kleene Star (D), and Intersection with Regular Languages (B). CFLs are NOT closed under general intersection or complement (C is false).",
+      "steps": [
+        "Union & Kleene Star: Simple CFG start-symbol constructions.",
+        "Intersection with Regular: Product construction of PDA and DFA.",
+        "Complement: Not closed (since union + complement would imply intersection closure, contradicting {a^n b^n c^n} = {a^n b^n c^*} ∩ {a^* b^n c^n})."
+      ],
+      "keyConcept": "CFL Closure Table: Closed under {∪, ·, *, ∩ Regular}, Not Closed under {∩, Complement}",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q4",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 27,
+        "max": 27,
+        "exact": 27
+      },
+      "solution": "Each of the 3 positions can independently choose any of 3 symbols ⇒ 3^3 = 27.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 3^3 = 27."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q5",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 6 modulo 8 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 7} modulo 8 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 8 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 8 for r ∈ {0, ..., 7}.",
+        "All 8 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 8."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q6",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 3 modulo 9 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 8} modulo 9 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 9 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 9 for r ∈ {0, ..., 8}.",
+        "All 9 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 9."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q7",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 9 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 8} modulo 9 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 9 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 9 for r ∈ {0, ..., 8}.",
+        "All 9 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 9."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q8",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 4 exist in Σ*?",
+      "correctAnswer": {
+        "min": 81,
+        "max": 81,
+        "exact": 81
+      },
+      "solution": "Each of the 4 positions can independently choose any of 3 symbols ⇒ 3^4 = 81.",
+      "steps": [
+        "|Σ^4| = |Σ|^4 = 3^4 = 81."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q9",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 3 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 2} modulo 3 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 3 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 3 for r ∈ {0, ..., 2}.",
+        "All 3 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 3."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q10",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 2 modulo 9 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 8} modulo 9 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 9 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 9 for r ∈ {0, ..., 8}.",
+        "All 9 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 9."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q11",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 8 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 7} modulo 8 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 8 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 8 for r ∈ {0, ..., 7}.",
+        "All 8 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 8."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q12",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 2, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each of the 3 positions can independently choose any of 2 symbols ⇒ 2^3 = 8.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 2^3 = 8."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q13",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 4 modulo 6 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 5} modulo 6 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 6 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 6 for r ∈ {0, ..., 5}.",
+        "All 6 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 6."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q14",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 2 modulo 3 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 2} modulo 3 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 3 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 3 for r ∈ {0, ..., 2}.",
+        "All 3 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 3."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q15",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 5 exist in Σ*?",
+      "correctAnswer": {
+        "min": 243,
+        "max": 243,
+        "exact": 243
+      },
+      "solution": "Each of the 5 positions can independently choose any of 3 symbols ⇒ 3^5 = 243.",
+      "steps": [
+        "|Σ^5| = |Σ|^5 = 3^5 = 243."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q16",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 1 modulo 3 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 2} modulo 3 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 3 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 3 for r ∈ {0, ..., 2}.",
+        "All 3 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 3."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q17",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 2 modulo 4 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 3} modulo 4 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 4 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 4 for r ∈ {0, ..., 3}.",
+        "All 4 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 4."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q18",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 4 exist in Σ*?",
+      "correctAnswer": {
+        "min": 256,
+        "max": 256,
+        "exact": 256
+      },
+      "solution": "Each of the 4 positions can independently choose any of 4 symbols ⇒ 4^4 = 256.",
+      "steps": [
+        "|Σ^4| = |Σ|^4 = 4^4 = 256."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q19",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 4 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 3} modulo 4 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 4 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 4 for r ∈ {0, ..., 3}.",
+        "All 4 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 4."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q20",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 5 exist in Σ*?",
+      "correctAnswer": {
+        "min": 1024,
+        "max": 1024,
+        "exact": 1024
+      },
+      "solution": "Each of the 5 positions can independently choose any of 4 symbols ⇒ 4^5 = 1024.",
+      "steps": [
+        "|Σ^5| = |Σ|^5 = 4^5 = 1024."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q21",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 4 modulo 9 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 8} modulo 9 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 9 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 9 for r ∈ {0, ..., 8}.",
+        "All 9 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 9."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q22",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 3 modulo 7 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 6} modulo 7 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 7 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 7 for r ∈ {0, ..., 6}.",
+        "All 7 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 7."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q23",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 1 modulo 4 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 3} modulo 4 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 4 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 4 for r ∈ {0, ..., 3}.",
+        "All 4 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 4."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q24",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 1 modulo 8 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 7} modulo 8 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 8 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 8 for r ∈ {0, ..., 7}.",
+        "All 8 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 8."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation::q25",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 6 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 5} modulo 6 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 6 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 6 for r ∈ {0, ..., 5}.",
+        "All 6 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 6."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

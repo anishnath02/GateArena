@@ -1,0 +1,824 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-hard-sub-programming-and-data-structures",
+    "title": "Programming and Data Structures — Extremely Hard Subject Test",
+    "shortTitle": "Programming and Data Structures (Extremely Hard)",
+    "category": "mock_subject",
+    "difficulty": "Extremely Hard",
+    "subject": "Programming and Data Structures",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Advanced 25-question subject gauntlet engineered to stress-test conceptual depth and speed under pressure.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q1",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "What integer value does the following C function return when invoked as compute(4)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 1);\n}",
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "exact": 10
+      },
+      "solution": "The recursive calls sum terms starting at 4 decreasing by 1 until ≤ 0, totaling 10.",
+      "steps": [
+        "Trace recursive arguments from 4 down by 1 while > 0.",
+        "Add returned values: total = 10."
+      ],
+      "keyConcept": "Linear Recursion Call Stack Evaluation",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q2",
+      "questionNumber": 2,
+      "section": "Computer Science & IT",
+      "subject": "Programming and Data Structures",
+      "topic": "AVL Trees & Minimum Nodes at Height h",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Define the height of a single-node tree as 0. What is the MINIMUM number of nodes in an AVL tree of height 6?",
+      "correctAnswer": {
+        "min": 33,
+        "max": 33,
+        "exact": 33
+      },
+      "solution": "Recurrence for minimum nodes N(h) in an AVL tree of height h: N(0)=1, N(1)=2, N(h) = N(h−1) + N(h−2) + 1. Compute: N(2)=4, N(3)=7, N(4)=12, N(5)=20, N(6)=33.",
+      "steps": [
+        "N(0) = 1, N(1) = 2.",
+        "N(2) = 2 + 1 + 1 = 4; N(3) = 4 + 2 + 1 = 7; N(4) = 7 + 4 + 1 = 12.",
+        "N(5) = 12 + 7 + 1 = 20; N(6) = 20 + 12 + 1 = 33."
+      ],
+      "keyConcept": "AVL Tree Fibonacci Recurrence: N(h) = N(h−1) + N(h−2) + 1"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q3",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"6 2 1 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Postfix \"6 2 1 * + 2 *\" evaluates to (6 + 2×1) × 2 = 16.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 16."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Arithmetic error in final multiplication.",
+        "B": "Incorrect: Does not multiply a by d.",
+        "C": "Incorrect: Exact computed value appears among the options.",
+        "D": "Correct: (6 + 2×1) × 2 = 16."
+      },
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q4",
+      "questionNumber": 4,
+      "section": "Computer Science & IT",
+      "subject": "Programming and Data Structures",
+      "topic": "C Static Variables & Recursion",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "What value is returned by calling f(5) in the following C function?",
+      "codeBlock": "int f(int n) {\n    static int r = 0;\n    if (n <= 0) return 1;\n    if (n > 3) {\n        r = n;\n        return f(n - 2) + 2;\n    }\n    return f(n - 1) + r;\n}",
+      "correctAnswer": {
+        "min": 18,
+        "max": 18,
+        "exact": 18
+      },
+      "solution": "Trace call stack carefully (note static r is shared and updated BEFORE returning!): f(5): n=5>3 ⇒ r=5, returns f(3)+2. f(3): n=3≤3 ⇒ returns f(2)+r. f(2) ⇒ returns f(1)+r. f(1) ⇒ returns f(0)+r. f(0) ⇒ returns 1. Unwinding with r=5: f(1)=1+5=6; f(2)=6+5=11; f(3)=11+5=16; f(5)=16+2=18.",
+      "steps": [
+        "f(5) sets static r = 5 and calls f(3) + 2.",
+        "f(3) → f(2) → f(1) → f(0) = 1, none modifying r (r stays 5).",
+        "Unwind: f(1) = 6, f(2) = 11, f(3) = 16, f(5) = 16 + 2 = 18."
+      ],
+      "keyConcept": "Static Storage Duration Across Recursive Activations in C"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q5",
+      "subject": "Programming and Data Structures",
+      "topic": "Binary Search Trees & Heaps",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Which of the following statements about Binary Search Trees (BSTs) and Binary Heaps are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of any valid BST visits keys in non-decreasing sorted order."
+        },
+        {
+          "id": "B",
+          "text": "Finding the minimum element in a binary max-heap with n elements requires Ω(n) time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "Preorder and Postorder traversals uniquely determine any arbitrary binary tree with distinct keys."
+        },
+        {
+          "id": "D",
+          "text": "A single circular linked list with a tail pointer supports O(1) enqueue and O(1) dequeue for a FIFO queue."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Inorder of a BST yields sorted order (A). In a max-heap, the minimum can be at any of the ceil(n/2) leaves ⇒ Ω(n) (B). Preorder+Postorder only uniquely identify FULL binary trees, not arbitrary binary trees (C is false). Circular linked list with tail pointer accesses both head (tail->next) and tail in O(1) (D).",
+      "steps": [
+        "A: BST invariant left ≤ root ≤ right ensures sorted inorder traversal.",
+        "B: Max-heap guarantees no ordering among leaves, requiring scanning all ceil(n/2) leaves.",
+        "C: Counterexample — a 2-node tree with root A and single child B (left vs right) shares preorder AB and postorder BA.",
+        "D: Tail pointer gives O(1) insertion at rear and O(1) deletion at tail->next (front)."
+      ],
+      "keyConcept": "BST Traversals, Heap Extremal Search, and Linked List Queue Complexity",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q6",
+      "questionNumber": 6,
+      "section": "Computer Science & IT",
+      "subject": "Programming and Data Structures",
+      "topic": "C Pointers, Pointer Arithmetic & Strings",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "What integer value is printed by the following standard C program?",
+      "codeBlock": "#include <stdio.h>\nint main() {\n    int arr[] = {10, 20, 30, 40, 50, 60};\n    int *p[] = {arr, arr + 1, arr + 2, arr + 3, arr + 4, arr + 5};\n    int **pp = p;\n    pp++;\n    printf(\"%d\", (int)(pp - p) + (*pp - arr) + (**pp));\n    return 0;\n}",
+      "correctAnswer": {
+        "min": 22,
+        "max": 22,
+        "exact": 22
+      },
+      "solution": "Initially pp = &p[0]. After pp++, pp = &p[1]. Therefore: (pp - p) = 1; *pp = p[1] = arr + 1 so (*pp - arr) = 1; **pp = *(arr + 1) = arr[1] = 20. Sum = 1 + 1 + 20 = 22.",
+      "steps": [
+        "pp++ advances pp from &p[0] to &p[1].",
+        "pp − p = 1 (pointer difference in units of int*).",
+        "*pp = arr + 1 ⇒ *pp − arr = 1.",
+        "**pp = arr[1] = 20 ⇒ total = 1 + 1 + 20 = 22."
+      ],
+      "keyConcept": "Multi-Level C Pointer Arithmetic & Indirection"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q7",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 17 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 18,
+        "max": 18,
+        "exact": 18
+      },
+      "solution": "In any full binary tree, L = I + 1 = 18 leaves, and total nodes = I + L = 2I + 1 = 35.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 18.",
+        "Therefore L = 18."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q8",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"3 4 5 * + 3 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "63"
+        },
+        {
+          "id": "B",
+          "text": "69"
+        },
+        {
+          "id": "C",
+          "text": "105"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Postfix \"3 4 5 * + 3 *\" evaluates to (3 + 4×5) × 3 = 69.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 69."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Does not multiply a by d.",
+        "B": "Correct: (3 + 4×5) × 3 = 69.",
+        "C": "Incorrect: Evaluates (a + b) before b * c.",
+        "D": "Incorrect: Arithmetic error in final multiplication."
+      },
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q9",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 2D array A[12][12] (0-indexed) is stored in row-major order starting at base address 1000. If each element occupies 8 bytes, what is the memory address of A[7][9]?",
+      "correctAnswer": {
+        "min": 1744,
+        "max": 1744,
+        "exact": 1744
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 1000 + (7 × 12 + 9) × 8 = 1000 + 744 = 1744.",
+      "steps": [
+        "Elements preceding A[7][9] in row-major order = 7 × 12 + 9 = 93.",
+        "Byte offset = 93 × 8 = 744.",
+        "Address = 1000 + 744 = 1744."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q10",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 5 4 * + 3 *\"",
+      "correctAnswer": {
+        "min": 81,
+        "max": 81,
+        "exact": 81
+      },
+      "solution": "Stack trace: push 7, 5, 4 → '*' gives 20 → '+' gives 27 → push 3 → '*' gives 81.",
+      "steps": [
+        "Read 7, 5, 4 onto stack.",
+        "Apply '*': 5 × 4 = 20. Stack: [7, 20].",
+        "Apply '+': 7 + 20 = 27. Push 3.",
+        "Apply '*': 27 × 3 = 81."
+      ],
+      "keyConcept": "Stack-Based Postfix Expression Evaluation",
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q11",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 2D array A[12][13] (0-indexed) is stored in row-major order starting at base address 2000. If each element occupies 4 bytes, what is the memory address of A[6][3]?",
+      "correctAnswer": {
+        "min": 2324,
+        "max": 2324,
+        "exact": 2324
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 2000 + (6 × 13 + 3) × 4 = 2000 + 324 = 2324.",
+      "steps": [
+        "Elements preceding A[6][3] in row-major order = 6 × 13 + 3 = 81.",
+        "Byte offset = 81 × 4 = 324.",
+        "Address = 2000 + 324 = 2324."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q12",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 19 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 39,
+        "max": 39,
+        "exact": 39
+      },
+      "solution": "In any full binary tree, L = I + 1 = 20 leaves, and total nodes = I + L = 2I + 1 = 39.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 20.",
+        "Total nodes = I + L = 19 + 20 = 39."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q13",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 6 3 * + 4 *\"",
+      "correctAnswer": {
+        "min": 100,
+        "max": 100,
+        "exact": 100
+      },
+      "solution": "Stack trace: push 7, 6, 3 → '*' gives 18 → '+' gives 25 → push 4 → '*' gives 100.",
+      "steps": [
+        "Read 7, 6, 3 onto stack.",
+        "Apply '*': 6 × 3 = 18. Stack: [7, 18].",
+        "Apply '+': 7 + 18 = 25. Push 4.",
+        "Apply '*': 25 × 4 = 100."
+      ],
+      "keyConcept": "Stack-Based Postfix Expression Evaluation",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q14",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 2D array A[6][10] (0-indexed) is stored in row-major order starting at base address 4000. If each element occupies 4 bytes, what is the memory address of A[1][8]?",
+      "correctAnswer": {
+        "min": 4072,
+        "max": 4072,
+        "exact": 4072
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 4000 + (1 × 10 + 8) × 4 = 4000 + 72 = 4072.",
+      "steps": [
+        "Elements preceding A[1][8] in row-major order = 1 × 10 + 8 = 18.",
+        "Byte offset = 18 × 4 = 72.",
+        "Address = 4000 + 72 = 4072."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q15",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"3 4 2 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Postfix \"3 4 2 * + 2 *\" evaluates to (3 + 4×2) × 2 = 22.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 22."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Does not multiply a by d.",
+        "B": "Incorrect: Evaluates (a + b) before b * c.",
+        "C": "Incorrect: Arithmetic error in final multiplication.",
+        "D": "Correct: (3 + 4×2) × 2 = 22."
+      },
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q16",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "What integer value does the following C function return when invoked as compute(8)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 2);\n}",
+      "correctAnswer": {
+        "min": 20,
+        "max": 20,
+        "exact": 20
+      },
+      "solution": "The recursive calls sum terms starting at 8 decreasing by 2 until ≤ 0, totaling 20.",
+      "steps": [
+        "Trace recursive arguments from 8 down by 2 while > 0.",
+        "Add returned values: total = 20."
+      ],
+      "keyConcept": "Linear Recursion Call Stack Evaluation",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q17",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 12 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 13,
+        "max": 13,
+        "exact": 13
+      },
+      "solution": "In any full binary tree, L = I + 1 = 13 leaves, and total nodes = I + L = 2I + 1 = 25.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 13.",
+        "Therefore L = 13."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q18",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"4 3 4 * + 4 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "68"
+        },
+        {
+          "id": "D",
+          "text": "112"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Postfix \"4 3 4 * + 4 *\" evaluates to (4 + 3×4) × 4 = 64.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 64."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Correct: (4 + 3×4) × 4 = 64.",
+        "B": "Incorrect: Does not multiply a by d.",
+        "C": "Incorrect: Arithmetic error in final multiplication.",
+        "D": "Incorrect: Evaluates (a + b) before b * c."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q19",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 2D array A[8][14] (0-indexed) is stored in row-major order starting at base address 1000. If each element occupies 8 bytes, what is the memory address of A[6][3]?",
+      "correctAnswer": {
+        "min": 1696,
+        "max": 1696,
+        "exact": 1696
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 1000 + (6 × 14 + 3) × 8 = 1000 + 696 = 1696.",
+      "steps": [
+        "Elements preceding A[6][3] in row-major order = 6 × 14 + 3 = 87.",
+        "Byte offset = 87 × 8 = 696.",
+        "Address = 1000 + 696 = 1696."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q20",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"4 2 5 * + 3 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "90"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Postfix \"4 2 5 * + 3 *\" evaluates to (4 + 2×5) × 3 = 42.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 42."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Evaluates (a + b) before b * c.",
+        "B": "Correct: (4 + 2×5) × 3 = 42.",
+        "C": "Incorrect: Arithmetic error in final multiplication.",
+        "D": "Incorrect: Does not multiply a by d."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q21",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "What integer value does the following C function return when invoked as compute(5)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 1);\n}",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Summing the sequence down by 1 from 5 gives 15.",
+      "steps": [
+        "Trace compute(5) to base case 0 ⇒ returns 15."
+      ],
+      "keyConcept": "Recursive Function Tracing in C",
+      "optionExplanations": {
+        "A": "Incorrect: Off-by-step base case error.",
+        "B": "Incorrect: Omits the top-level term n.",
+        "C": "Correct: Sum of recursive sequence = 15.",
+        "D": "Incorrect: Multiplies n and step instead of summing."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q22",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 10 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 21,
+        "max": 21,
+        "exact": 21
+      },
+      "solution": "In any full binary tree, L = I + 1 = 11 leaves, and total nodes = I + L = 2I + 1 = 21.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 11.",
+        "Total nodes = I + L = 10 + 11 = 21."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q23",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"3 5 3 * + 4 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "96"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "76"
+        },
+        {
+          "id": "D",
+          "text": "63"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Postfix \"3 5 3 * + 4 *\" evaluates to (3 + 5×3) × 4 = 72.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 72."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Evaluates (a + b) before b * c.",
+        "B": "Correct: (3 + 5×3) × 4 = 72.",
+        "C": "Incorrect: Arithmetic error in final multiplication.",
+        "D": "Incorrect: Does not multiply a by d."
+      },
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q24",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 2D array A[8][8] (0-indexed) is stored in row-major order starting at base address 4000. If each element occupies 8 bytes, what is the memory address of A[4][6]?",
+      "correctAnswer": {
+        "min": 4304,
+        "max": 4304,
+        "exact": 4304
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 4000 + (4 × 8 + 6) × 8 = 4000 + 304 = 4304.",
+      "steps": [
+        "Elements preceding A[4][6] in row-major order = 4 × 8 + 6 = 38.",
+        "Byte offset = 38 × 8 = 304.",
+        "Address = 4000 + 304 = 4304."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures::q25",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 2 5 * + 2 *\"",
+      "correctAnswer": {
+        "min": 34,
+        "max": 34,
+        "exact": 34
+      },
+      "solution": "Stack trace: push 7, 2, 5 → '*' gives 10 → '+' gives 17 → push 2 → '*' gives 34.",
+      "steps": [
+        "Read 7, 2, 5 onto stack.",
+        "Apply '*': 2 × 5 = 10. Stack: [7, 10].",
+        "Apply '+': 7 + 10 = 17. Push 2.",
+        "Apply '*': 17 × 2 = 34."
+      ],
+      "keyConcept": "Stack-Based Postfix Expression Evaluation",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

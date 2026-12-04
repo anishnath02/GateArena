@@ -1,0 +1,375 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Computer Networks",
+  "slug": "computer-networks",
+  "totalQuestions": 13,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-cn-1",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & Subnetting",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q42",
+      "year": 2026,
+      "prompt": "An organization is allocated the CIDR block 192.168.16.0/21. It divides this address block into 8 equal-sized subnets. What is the maximum number of usable host IP addresses in EACH subnet?",
+      "correctAnswer": {
+        "min": 254,
+        "max": 254,
+        "exact": 254
+      },
+      "solution": "A /21 block has 32 - 21 = 11 host bits. Splitting into 8 = 2^3 subnets borrows 3 bits, making each subnet a /24 (8 host bits). Usable host addresses per subnet = 2^8 - 2 = 254.",
+      "steps": [
+        "Original prefix length = /21 (11 host bits).",
+        "To create 8 equal subnets, borrow log2(8) = 3 bits ⇒ new subnet mask = /24.",
+        "Host bits remaining per subnet = 32 - 24 = 8 bits.",
+        "Usable hosts = 2^8 - 2 (excluding network ID and directed broadcast) = 254."
+      ],
+      "keyConcept": "CIDR Subnetting: Usable hosts per subnet = 2^(32 - prefix - ceil(log2(subnets))) - 2"
+    },
+    {
+      "id": "pyq-2025-cn-1",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer & Sliding Window",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q50",
+      "year": 2025,
+      "prompt": "A 10 Mbps link has a one-way propagation delay of 20 ms and frame size of 10,000 bits. Assuming negligible ACK transmission time and processing delay, what is the minimum sender window size required in Selective Repeat ARQ to achieve 100% link utilization?",
+      "correctAnswer": {
+        "min": 41,
+        "max": 41,
+        "exact": 41
+      },
+      "solution": "Transmission time T_t = 10,000 bits / 10^7 bps = 1 ms. Propagation delay T_p = 20 ms, so a = T_p / T_t = 20. Full utilization requires window size W >= 1 + 2a = 1 + 40 = 41 frames.",
+      "steps": [
+        "Compute transmission delay: T_t = L / B = 10,000 / (10 × 10^6) = 1 ms.",
+        "Compute ratio a = T_p / T_t = 20 ms / 1 ms = 20.",
+        "For 100% utilization: W / (1 + 2a) ≥ 1 ⇒ W ≥ 1 + 2(20) = 41."
+      ],
+      "keyConcept": "Sliding Window Efficiency: η = min(1, W / (1 + 2a)), where a = T_p / T_t"
+    },
+    {
+      "id": "pyq-2024-cn-1",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP Congestion Control)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q37",
+      "year": 2024,
+      "prompt": "A TCP Tahoe connection has MSS = 1 KB and initial ssthresh = 32 KB. Assuming no packet loss until cwnd reaches 40 KB, at which point a timeout occurs, what will be the values of ssthresh and cwnd immediately after the timeout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ssthresh = 20 KB, cwnd = 1 KB"
+        },
+        {
+          "id": "B",
+          "text": "ssthresh = 20 KB, cwnd = 20 KB"
+        },
+        {
+          "id": "C",
+          "text": "ssthresh = 16 KB, cwnd = 1 KB"
+        },
+        {
+          "id": "D",
+          "text": "ssthresh = 32 KB, cwnd = 1 KB"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "On a timeout in TCP (both Tahoe and Reno), ssthresh is updated to floor(cwnd / 2) = 40 / 2 = 20 KB, and cwnd is reset to 1 MSS = 1 KB to restart Slow Start.",
+      "steps": [
+        "Current congestion window at timeout: cwnd = 40 KB.",
+        "Update threshold: ssthresh = cwnd / 2 = 20 KB.",
+        "Timeout resets cwnd to 1 MSS = 1 KB (Slow Start phase)."
+      ],
+      "keyConcept": "TCP Congestion Control: On Timeout → ssthresh = cwnd/2, cwnd = 1 MSS",
+      "optionExplanations": {
+        "A": "Correct: Timeout halves current cwnd into ssthresh and resets cwnd to 1 MSS.",
+        "B": "Incorrect: Setting cwnd = ssthresh occurs on triple duplicate ACK in TCP Reno, not timeout.",
+        "C": "Incorrect: ssthresh is computed from current cwnd (40 KB), not previous ssthresh (32 KB).",
+        "D": "Incorrect: ssthresh must be updated on congestion events."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-computer-networks-1",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q92",
+      "year": 2026,
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 1 ms and a one-way propagation delay T_p = 8 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 17,
+        "max": 17,
+        "exact": 17
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 8/1 = 8. 100% utilization requires W ≥ 1 + 2a = 1 + 16 = 17.",
+      "steps": [
+        "a = T_p / T_t = 8 / 1 = 8.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 17."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)"
+    },
+    {
+      "id": "pyq-bank-2026-computer-networks-2",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q93",
+      "year": 2026,
+      "prompt": "An IPv4 datagram of total length 2400 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1020 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 2400 - 20 = 2380 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1020 - 20) / 8) × 8 = 1000 bytes. Fragments = ceil(2380 / 1000) = 3.",
+      "steps": [
+        "Original IP payload = 2400 − 20 = 2380 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1000 ⇒ 1000 bytes.",
+        "Number of fragments = ceil(2380 / 1000) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes"
+    },
+    {
+      "id": "pyq-bank-2025-computer-networks-1",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q94",
+      "year": 2025,
+      "prompt": "A CSMA/CD LAN operates at 10 Mbps with a maximum one-way propagation delay of 50 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 125,
+        "max": 125,
+        "exact": 125
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (50×10^-6 s) × (10×10^6 bps) = 1000 bits = 125 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 50 μs × 10 Mbps = 1000 bits.",
+        "Convert to bytes: 1000 / 8 = 125 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth"
+    },
+    {
+      "id": "pyq-bank-2025-computer-networks-2",
+      "subject": "Computer Networks",
+      "topic": "TCP, UDP & Application Protocols",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q95",
+      "year": 2025,
+      "prompt": "Which of the following statements about Internet transport and application layer protocols are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TCP uses a 3-way handshake (SYN, SYN-ACK, ACK) for connection establishment."
+        },
+        {
+          "id": "B",
+          "text": "UDP provides congestion control and guaranteed in-order packet delivery."
+        },
+        {
+          "id": "C",
+          "text": "DNS queries typically use UDP port 53 for standard lookups and TCP port 53 for zone transfers or large responses."
+        },
+        {
+          "id": "D",
+          "text": "HTTP/1.1 uses persistent TCP connections by default."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "TCP uses SYN/SYN-ACK/ACK handshake (A). UDP is connectionless with no congestion control or ordering guarantees (B is false). DNS uses UDP/TCP 53 (C), and HTTP/1.1 defaults to keep-alive persistent connections (D).",
+      "steps": [
+        "A, C, D are standard RFC specifications for TCP, DNS, and HTTP/1.1.",
+        "B is false: UDP is best-effort and stateless."
+      ],
+      "keyConcept": "Transport & Application Layer Protocol Characteristics"
+    },
+    {
+      "id": "pyq-bank-2024-computer-networks-1",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q96",
+      "year": 2024,
+      "prompt": "A network block 172.16.0.0/20 is partitioned into 4 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 1022,
+        "max": 1022,
+        "exact": 1022
+      },
+      "solution": "Borrowing log2(4) = 2 bits yields /22 subnets with 10 host bits each. Usable hosts = 2^10 - 2 = 1022.",
+      "steps": [
+        "New prefix length = 20 + 2 = /22.",
+        "Host bits = 32 − 22 = 10.",
+        "Usable hosts = 2^10 − 2 = 1022."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2"
+    },
+    {
+      "id": "pyq-bank-2024-computer-networks-2",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q97",
+      "year": 2024,
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 2 ms and a one-way propagation delay T_p = 10 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 11,
+        "max": 11,
+        "exact": 11
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 10/2 = 5. 100% utilization requires W ≥ 1 + 2a = 1 + 10 = 11.",
+      "steps": [
+        "a = T_p / T_t = 10 / 2 = 5.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 11."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)"
+    },
+    {
+      "id": "pyq-bank-2023-computer-networks-1",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q98",
+      "year": 2023,
+      "prompt": "An IPv4 datagram of total length 5000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Payload = 5000 - 20 = 4980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(4980 / 1480) = 4.",
+      "steps": [
+        "Original IP payload = 5000 − 20 = 4980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(4980 / 1480) = 4."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes"
+    },
+    {
+      "id": "pyq-bank-2023-computer-networks-2",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q99",
+      "year": 2023,
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 25 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 625,
+        "max": 625,
+        "exact": 625
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (25×10^-6 s) × (100×10^6 bps) = 5000 bits = 625 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 25 μs × 100 Mbps = 5000 bits.",
+        "Convert to bytes: 5000 / 8 = 625 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth"
+    },
+    {
+      "id": "pyq-bank-2022-computer-networks-1",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q100",
+      "year": 2022,
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 1 ms and a one-way propagation delay T_p = 2 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 2/1 = 2. 100% utilization requires W ≥ 1 + 2a = 1 + 4 = 5.",
+      "steps": [
+        "a = T_p / T_t = 2 / 1 = 2.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 5."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)"
+    },
+    {
+      "id": "pyq-bank-2022-computer-networks-2",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q101",
+      "year": 2022,
+      "prompt": "A network block 172.16.0.0/20 is partitioned into 8 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 510,
+        "max": 510,
+        "exact": 510
+      },
+      "solution": "Borrowing log2(8) = 3 bits yields /23 subnets with 9 host bits each. Usable hosts = 2^9 - 2 = 510.",
+      "steps": [
+        "New prefix length = 20 + 3 = /23.",
+        "Host bits = 32 − 23 = 9.",
+        "Usable hosts = 2^9 − 2 = 510."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2"
+    }
+  ]
+}

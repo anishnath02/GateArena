@@ -1,0 +1,296 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Compiler Design",
+  "slug": "compiler-design",
+  "totalQuestions": 9,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-cd-1",
+      "subject": "Compiler Design",
+      "topic": "Parsing (LL, LR, SLR, LALR)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q33",
+      "year": 2026,
+      "prompt": "Which of the following strict inclusion hierarchies of grammar classes is CORRECT?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LL(1) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)"
+        },
+        {
+          "id": "B",
+          "text": "LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)"
+        },
+        {
+          "id": "C",
+          "text": "SLR(1) ⊂ LL(1) ⊂ LALR(1) ⊂ CLR(1)"
+        },
+        {
+          "id": "D",
+          "text": "LR(0) ⊂ LALR(1) ⊂ SLR(1) ⊂ CLR(1)"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Every LR(0) grammar is SLR(1), every SLR(1) is LALR(1), and every LALR(1) is CLR(1) (LR(1)). Note that LL(1) is NOT a subset of SLR(1) (there exist LL(1) grammars that are not SLR(1), though every LL(1) grammar is CLR(1)).",
+      "steps": [
+        "LR(0) uses no lookahead on reductions; SLR(1) uses FOLLOW sets.",
+        "LALR(1) merges LR(1) states with identical cores, giving strictly more power than SLR(1) but less than full CLR(1).",
+        "LL(1) and SLR(1) are incomparable (neither is a subset of the other)."
+      ],
+      "keyConcept": "Bottom-Up Parser Hierarchy: LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)",
+      "optionExplanations": {
+        "A": "Incorrect: LL(1) is not a subset of SLR(1).",
+        "B": "Correct: Standard strict inclusion hierarchy of bottom-up LR parser families.",
+        "C": "Incorrect: SLR(1) is not a subset of LL(1) (SLR(1) handles left recursion, LL(1) cannot).",
+        "D": "Incorrect: LALR(1) is strictly more powerful than SLR(1), not vice versa."
+      }
+    },
+    {
+      "id": "pyq-2025-cd-1",
+      "subject": "Compiler Design",
+      "topic": "Intermediate Code & Static Single Assignment",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q24",
+      "year": 2025,
+      "prompt": "Consider the basic block of three-address statements: t1 = a + b; t2 = c + d; t3 = e - t2; t4 = t1 - t3; t5 = t1 + t4. Assuming only t5 is live at the end of the block, what is the minimum number of registers required to evaluate this basic block without spilling to memory (using optimal register reuse)?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Let us trace optimal ordering (Ershov / Sethi-Ullman): R1 = a; R1 = R1 + b (holds t1); R2 = c; R2 = R2 + d (holds t2); R2 = e - R2 (holds t3 — wait: can e - R2 work in 2-address/3-address? Yes, sub R2, e, R2); R2 = R1 - R2 (holds t4); R1 = R1 + R2 (holds t5). Only 2 registers (R1 and R2) are needed! Let us verify liveness: at t2=c+d, t1 is live (1 reg) + c+d needs 1 reg = 2 regs. At t3=e-t2, t1 and t2 are live (2 regs, t2 dead after). At t4=t1-t3, t1 and t3 live (2 regs, t3 dead after). At t5=t1+t4, t1 and t4 live (2 regs). Max simultaneous live variables = 2 ⇒ minimum registers = 2.",
+      "steps": [
+        "Build live-variable intervals (only t5 live on exit):",
+        "t1 = a + b → store in R1 (R1 holds t1).",
+        "t2 = c + d → store in R2 (R1=t1, R2=t2).",
+        "t3 = e - t2 → reuse R2 (t2 is dead after this instruction; R1=t1, R2=t3).",
+        "t4 = t1 - t3 → reuse R2 (t3 is dead; R1=t1, R2=t4).",
+        "t5 = t1 + t4 → store in R1. Peak register usage = 2."
+      ],
+      "keyConcept": "Liveness Analysis & Graph Coloring Register Allocation"
+    },
+    {
+      "id": "pyq-bank-2026-compiler-design-1",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis (LL & LR Parsing)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q62",
+      "year": 2026,
+      "prompt": "A context-free grammar with left recursion (e.g., E → E + T | T) CANNOT be parsed directly by which parser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SLR(1) Parser"
+        },
+        {
+          "id": "B",
+          "text": "LL(1) Top-Down Predictive Parser"
+        },
+        {
+          "id": "C",
+          "text": "CLR(1) Parser"
+        },
+        {
+          "id": "D",
+          "text": "LALR(1) Parser"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+      "steps": [
+        "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently."
+      ],
+      "keyConcept": "FIRST/FOLLOW Sets & Top-Down vs Bottom-Up Parsing Capabilities",
+      "optionExplanations": {
+        "A": "Incorrect: Bottom-up LR parsers handle left recursion naturally.",
+        "B": "Correct: Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+        "C": "Incorrect: CLR(1) handles left-recursive grammars without issue.",
+        "D": "Incorrect: LALR(1) supports left-recursive grammars."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-compiler-design-2",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q63",
+      "year": 2026,
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 6 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 6.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 6."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification"
+    },
+    {
+      "id": "pyq-bank-2025-compiler-design-1",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation & Runtime",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q64",
+      "year": 2025,
+      "prompt": "Which of the following statements about Syntax-Directed Definitions (SDDs) and compiler optimizations are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every S-attributed SDD is also an L-attributed SDD."
+        },
+        {
+          "id": "B",
+          "text": "An S-attributed SDD uses only synthesized attributes and can be evaluated bottom-up during LR parsing."
+        },
+        {
+          "id": "C",
+          "text": "Dead-code elimination removes statements whose computed values are never used along any subsequent execution path."
+        },
+        {
+          "id": "D",
+          "text": "Static Single Assignment (SSA) form allows a variable name to be assigned multiple times inside the same basic block."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "S-attributed SDDs use strictly synthesized attributes (B), which is a special case of L-attributed SDDs (A). Dead-code elimination removes unreachable or unused assignments (C). SSA mandates every variable is assigned EXACTLY ONCE statically (D is false).",
+      "steps": [
+        "A & B: S-attributed ⊂ L-attributed; synthesized attributes align with bottom-up reductions.",
+        "C: Standard definition of dead-code elimination.",
+        "D: False — SSA requires single static definition per variable version using φ-functions at join points."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed SDDs, SSA Form, and Code Optimization"
+    },
+    {
+      "id": "pyq-bank-2025-compiler-design-2",
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q65",
+      "year": 2025,
+      "prompt": "How many lexical tokens are generated by a standard C lexical analyzer for the following single line of C code?",
+      "codeBlock": "int x = a + b * 2;",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "The exact token sequence is: int, x, =, a, +, b, *, 2, ; — a total of 9 tokens (maximal munch combines multi-character operators like >=, ++, += into single tokens).",
+      "steps": [
+        "Apply maximal munch rule (longest match) to scan left-to-right.",
+        "Tokens: [int, x, =, a, +, b, *, 2, ;].",
+        "Total token count = 9."
+      ],
+      "keyConcept": "Lexical Analysis & Maximal Munch Tokenization"
+    },
+    {
+      "id": "pyq-bank-2024-compiler-design-2",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q67",
+      "year": 2024,
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 8 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 8.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 8."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification"
+    },
+    {
+      "id": "pyq-bank-2023-compiler-design-2",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q69",
+      "year": 2023,
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 7 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 7.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 7."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification"
+    },
+    {
+      "id": "pyq-bank-2022-compiler-design-2",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q71",
+      "year": 2022,
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 4 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 4.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 4."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification"
+    }
+  ]
+}

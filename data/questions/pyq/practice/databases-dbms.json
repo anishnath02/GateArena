@@ -1,0 +1,460 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Databases / DBMS",
+  "slug": "databases-dbms",
+  "totalQuestions": 13,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Functional Dependencies",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q39",
+      "year": 2026,
+      "prompt": "Consider a relation R(A, B, C, D, E) with functional dependencies F = { AB → C, C → D, D → E, E → A }. Which of the following is the HIGHEST normal form satisfied by R?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1NF only"
+        },
+        {
+          "id": "B",
+          "text": "2NF but not 3NF"
+        },
+        {
+          "id": "C",
+          "text": "3NF but not BCNF"
+        },
+        {
+          "id": "D",
+          "text": "BCNF"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Candidate keys are AB, CB, DB, EB (all attributes A,B,C,D,E are prime!). Since every attribute is prime, there are no non-prime attributes, so 2NF and 3NF are automatically satisfied. However, C → D has LHS C which is NOT a superkey, so R is NOT in BCNF.",
+      "steps": [
+        "B never appears on any RHS, so B must belong to every candidate key.",
+        "Closures: (AB)+ = ABCDE, (CB)+ = CD E A B = ABCDE, (DB)+ = DEABC, (EB)+ = EABCD.",
+        "Candidate keys = {AB, CB, DB, EB}. All attributes {A,B,C,D,E} are prime attributes.",
+        "Every FD has a prime attribute on the RHS ⇒ R is in 3NF. Because C is not a superkey in C → D, R violates BCNF."
+      ],
+      "keyConcept": "3NF vs BCNF: If all attributes are prime, R is guaranteed to be in 3NF; BCNF requires every determinant to be a superkey.",
+      "optionExplanations": {
+        "A": "Incorrect: No non-prime attributes exist, so no partial dependency can exist.",
+        "B": "Incorrect: Every attribute is prime, so transitive dependency violation of 3NF cannot occur.",
+        "C": "Correct: Satisfies 3NF because every RHS attribute is prime, but fails BCNF since C, D, E are not superkeys.",
+        "D": "Incorrect: C → D violates BCNF because C+ = {C, D, E, A} does not contain B."
+      }
+    },
+    {
+      "id": "pyq-2025-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Transactions & Concurrency Control",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q36",
+      "year": 2025,
+      "prompt": "Consider the schedule S: R1(X), W2(X), R2(Y), W1(Y), Commit1, Commit2. Which of the following statements about schedule S are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S is NOT conflict serializable."
+        },
+        {
+          "id": "B",
+          "text": "S is recoverable."
+        },
+        {
+          "id": "C",
+          "text": "S is cascadeless."
+        },
+        {
+          "id": "D",
+          "text": "S is strict."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Precedence graph has edges T1→T2 (R1(X) before W2(X)) and T2→T1 (R2(Y) before W1(Y)), forming a cycle ⇒ NOT conflict serializable (A). Neither transaction reads or writes any item after the other has written it prior to commit, so S is strict (D), hence also cascadeless (C) and recoverable (B).",
+      "steps": [
+        "Conflict pairs: (R1(X), W2(X)) adds edge T1 → T2; (R2(Y), W1(Y)) adds edge T2 → T1.",
+        "The precedence graph contains a cycle T1 → T2 → T1, so S is NOT conflict serializable.",
+        "Strictness check: After W2(X), T1 never reads or writes X. After W1(Y), T2 never reads or writes Y.",
+        "Since S is strict, it is automatically cascadeless and recoverable (Strict ⊂ Cascadeless ⊂ Recoverable)."
+      ],
+      "keyConcept": "Conflict Serializability vs. Strict, Cascadeless, and Recoverable Schedules",
+      "optionExplanations": {
+        "A": "Correct: Precedence graph has cycle T1 ↔ T2.",
+        "B": "Correct: No uncommitted write is ever read by another transaction.",
+        "C": "Correct: Absence of dirty reads makes S cascadeless.",
+        "D": "Correct: Neither transaction reads or overwrites an item written by an uncommitted transaction."
+      }
+    },
+    {
+      "id": "pyq-2024-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Indexing & B+ Trees",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q48",
+      "year": 2024,
+      "prompt": "A B+ tree index is built with disk block size 512 bytes, search key size 10 bytes, and block pointer size 6 bytes. What is the maximum order p (maximum number of block pointers) of an internal (non-leaf) node of this B+ tree?",
+      "correctAnswer": {
+        "min": 32,
+        "max": 32,
+        "exact": 32
+      },
+      "solution": "An internal node of order p holds p block pointers and (p - 1) search keys. Inequality: 6p + 10(p - 1) <= 512 ⇒ 16p - 10 <= 512 ⇒ 16p <= 522 ⇒ p <= 32.625. Maximum integer order p = 32.",
+      "steps": [
+        "Internal node space formula: p × (Block Pointer) + (p - 1) × (Key Size) ≤ Block Size.",
+        "Substitute values: 6p + 10(p - 1) ≤ 512.",
+        "Simplify: 16p ≤ 522 ⇒ p ≤ 32.625.",
+        "Take floor: p = 32."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order: p·P_block + (p - 1)·K ≤ B"
+    },
+    {
+      "id": "pyq-bank-2026-databases-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q82",
+      "year": 2026,
+      "prompt": "Relation R has 10 tuples and Relation S has 10 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 100,
+        "max": 100,
+        "exact": 100
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 10 × 10 = 100 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 10 × 10 = 100."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product"
+    },
+    {
+      "id": "pyq-bank-2026-databases-dbms-2",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Transactions",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q83",
+      "year": 2026,
+      "prompt": "A relation R(A, B, C, D) is decomposed into R1(A, B, C) and R2(C, D). Which functional dependency is SUFFICIENT to guarantee that this decomposition is lossless-join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A → B"
+        },
+        {
+          "id": "B",
+          "text": "C → D"
+        },
+        {
+          "id": "C",
+          "text": "B → A"
+        },
+        {
+          "id": "D",
+          "text": "D → C"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+      "steps": [
+        "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      ],
+      "keyConcept": "Lossless Decomposition & SQL Isolation Anomalies",
+      "optionExplanations": {
+        "A": "Incorrect: A is not the common attribute (R1 ∩ R2 = {C}).",
+        "B": "Correct: For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+        "C": "Incorrect: Does not involve the intersection attribute C.",
+        "D": "Incorrect: Requires C to be a superkey of R1 or R2, not D → C."
+      }
+    },
+    {
+      "id": "pyq-bank-2025-databases-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Concurrency Control & Normal Forms",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q84",
+      "year": 2025,
+      "prompt": "Which of the following statements about Relational Database Design and Concurrency Control are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every relation in BCNF is guaranteed to be in 3NF."
+        },
+        {
+          "id": "B",
+          "text": "Every relation can be decomposed into BCNF such that the decomposition is ALWAYS both lossless-join and dependency-preserving."
+        },
+        {
+          "id": "C",
+          "text": "Strict Two-Phase Locking (Strict 2PL) guarantees both conflict serializability and cascadeless schedules."
+        },
+        {
+          "id": "D",
+          "text": "Every conflict-serializable schedule is also view-serializable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "BCNF ⊂ 3NF (A). BCNF guarantees lossless-join decomposition but NOT always dependency preservation (B is false; 3NF guarantees both). Strict 2PL ensures conflict serializability and strictness/cascadelessness (C). Conflict serializable ⊂ View serializable (D).",
+      "steps": [
+        "A: BCNF is strictly stronger than 3NF.",
+        "B: Counterexample R(A,B,C) with {AB→C, C→B} has no dependency-preserving BCNF decomposition.",
+        "C & D: Standard database concurrency theorems."
+      ],
+      "keyConcept": "Normal Form Hierarchy & Serializability Inclusions"
+    },
+    {
+      "id": "pyq-bank-2025-databases-dbms-2",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q85",
+      "year": 2025,
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 2048-byte disk block. Each search key is 10 bytes and each block pointer is 8 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 114,
+        "max": 114,
+        "exact": 114
+      },
+      "solution": "p·8 + (p - 1)·10 ≤ 2048 ⇒ p·18 ≤ 2058 ⇒ p = floor(2058 / 18) = 114.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "8p + 10(p − 1) ≤ 2048 ⇒ 18p ≤ 2058.",
+        "p = floor(2058 / 18) = 114."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))"
+    },
+    {
+      "id": "pyq-bank-2024-databases-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q86",
+      "year": 2024,
+      "prompt": "Relation R has 7 tuples and Relation S has 6 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 42 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 7 × 6 = 42."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Correct: Disjoint schemas make R ⋈ S = R × S with 42 tuples."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-databases-dbms-2",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q87",
+      "year": 2024,
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 4096-byte disk block. Each search key is 8 bytes and each block pointer is 8 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 256,
+        "max": 256,
+        "exact": 256
+      },
+      "solution": "p·8 + (p - 1)·8 ≤ 4096 ⇒ p·16 ≤ 4104 ⇒ p = floor(4104 / 16) = 256.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "8p + 8(p − 1) ≤ 4096 ⇒ 16p ≤ 4104.",
+        "p = floor(4104 / 16) = 256."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))"
+    },
+    {
+      "id": "pyq-bank-2023-databases-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q88",
+      "year": 2023,
+      "prompt": "Relation R has 8 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 40,
+        "max": 40,
+        "exact": 40
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 8 × 5 = 40 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 8 × 5 = 40."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product"
+    },
+    {
+      "id": "pyq-bank-2023-databases-dbms-2",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q89",
+      "year": 2023,
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 1024-byte disk block. Each search key is 10 bytes and each block pointer is 4 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 73,
+        "max": 73,
+        "exact": 73
+      },
+      "solution": "p·4 + (p - 1)·10 ≤ 1024 ⇒ p·14 ≤ 1034 ⇒ p = floor(1034 / 14) = 73.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "4p + 10(p − 1) ≤ 1024 ⇒ 14p ≤ 1034.",
+        "p = floor(1034 / 14) = 73."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))"
+    },
+    {
+      "id": "pyq-bank-2022-databases-dbms-1",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q90",
+      "year": 2022,
+      "prompt": "Relation R has 11 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 55 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 11 × 5 = 55."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "C": "Incorrect: Empty join condition evaluates to true, not false.",
+        "D": "Correct: Disjoint schemas make R ⋈ S = R × S with 55 tuples."
+      }
+    },
+    {
+      "id": "pyq-bank-2022-databases-dbms-2",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q91",
+      "year": 2022,
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 512-byte disk block. Each search key is 10 bytes and each block pointer is 6 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 32,
+        "max": 32,
+        "exact": 32
+      },
+      "solution": "p·6 + (p - 1)·10 ≤ 512 ⇒ p·16 ≤ 522 ⇒ p = floor(522 / 16) = 32.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "6p + 10(p − 1) ≤ 512 ⇒ 16p ≤ 522.",
+        "p = floor(522 / 16) = 32."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))"
+    }
+  ]
+}

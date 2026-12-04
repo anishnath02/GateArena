@@ -1,0 +1,370 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Theory of Computation",
+  "slug": "theory-of-computation",
+  "totalQuestions": 12,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-toc-1",
+      "subject": "Theory of Computation",
+      "topic": "Decidability & Closure Properties",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q35",
+      "year": 2026,
+      "prompt": "Which of the following decision problems are DECIDABLE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Given two DFAs M1 and M2, does L(M1) = L(M2)?"
+        },
+        {
+          "id": "B",
+          "text": "Given a Context-Free Grammar G, is L(G) = ∅?"
+        },
+        {
+          "id": "C",
+          "text": "Given two Context-Free Grammars G1 and G2, does L(G1) = L(G2)?"
+        },
+        {
+          "id": "D",
+          "text": "Given a Context-Free Grammar G and a string w, is w ∈ L(G)?"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Equivalence of DFAs is decidable via symmetric difference DFA emptiness (A). Emptiness and membership for CFGs are decidable (CYK / marking generating symbols) (B, D). Equivalence of arbitrary CFGs is UNDECIDABLE (C is false).",
+      "steps": [
+        "A: Decidable — construct DFA for (L1 ∩ L2^c) ∪ (L1^c ∩ L2) and test emptiness.",
+        "B: Decidable — bottom-up marking of generating non-terminals.",
+        "C: Undecidable — reduces from CFG universality (L(G) = Σ*), which is undecidable.",
+        "D: Decidable — CYK algorithm decides membership in O(|w|^3) time after CNF conversion."
+      ],
+      "keyConcept": "Decidability Matrix for Regular vs. Context-Free Languages",
+      "optionExplanations": {
+        "A": "Correct: Regular language equivalence is decidable.",
+        "B": "Correct: CFG emptiness is decidable.",
+        "C": "Incorrect: CFG equivalence is famously undecidable.",
+        "D": "Correct: CFG membership is decidable (CYK algorithm)."
+      }
+    },
+    {
+      "id": "pyq-2025-toc-1",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata & Regular Languages",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q19",
+      "year": 2025,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {a, b} that accepts all strings whose length is divisible by 3 and that end with the symbol \"a\"?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Only strings of length ≡ 0 (mod 3) can be accepted; at lengths ≡ 1 or ≡ 2 (mod 3), the last symbol is overwritten before the next multiple of 3. Thus only 4 Myhill-Nerode equivalence classes exist: q0 (len ≡ 0, not ending in a), q1 (len ≡ 1), q2 (len ≡ 2), and q3 (len ≡ 0, ending in a — accepting).",
+      "steps": [
+        "A naive product construction gives 3 × 2 = 6 states, but many states are equivalent.",
+        "Only strings of length ≡ 0 (mod 3) can be accepted; for lengths ≡ 1 or ≡ 2 (mod 3), the last symbol is overwritten before the next multiple of 3.",
+        "Equivalence classes: q0 (len ≡ 0, not ending in a / empty), q1 (len ≡ 1), q2 (len ≡ 2), q3 (len ≡ 0, ending in a, accepting).",
+        "Transitions: q0,q3 → q1 on {a,b}; q1 → q2 on {a,b}; q2 → q3 on a and q2 → q0 on b. All 4 states are distinguishable ⇒ minimum states = 4."
+      ],
+      "keyConcept": "Myhill-Nerode Theorem & Minimal DFA Construction (Avoiding Naive Product Overcounting)"
+    },
+    {
+      "id": "pyq-bank-2026-theory-of-computation-1",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q52",
+      "year": 2026,
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 5 exist in Σ*?",
+      "correctAnswer": {
+        "min": 243,
+        "max": 243,
+        "exact": 243
+      },
+      "solution": "Each of the 5 positions can independently choose any of 3 symbols ⇒ 3^5 = 243.",
+      "steps": [
+        "|Σ^5| = |Σ|^5 = 3^5 = 243."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k"
+    },
+    {
+      "id": "pyq-bank-2026-theory-of-computation-2",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q53",
+      "year": 2026,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 3 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 2} modulo 3 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 3 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 3 for r ∈ {0, ..., 2}.",
+        "All 3 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 3."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization"
+    },
+    {
+      "id": "pyq-bank-2025-theory-of-computation-1",
+      "subject": "Theory of Computation",
+      "topic": "Chomsky Hierarchy & Languages",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q54",
+      "year": 2025,
+      "prompt": "Classify the language L = { a^n b^n c^n | n ≥ 0 } into the TIGHTEST (most restrictive) class in the Chomsky Hierarchy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recursively Enumerable but not Recursive"
+        },
+        {
+          "id": "B",
+          "text": "Regular"
+        },
+        {
+          "id": "C",
+          "text": "Context-Free but not Regular"
+        },
+        {
+          "id": "D",
+          "text": "Context-Sensitive but not Context-Free"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Requires matching three unbounded counts; fails Pumping Lemma for CFLs. Thus the tightest class is Context-Sensitive but not Context-Free.",
+      "steps": [
+        "Test against DFA, PDA, and LBA capabilities.",
+        "Tightest class: Context-Sensitive but not Context-Free."
+      ],
+      "keyConcept": "Chomsky Hierarchy: Regular ⊂ DCFL ⊂ CFL ⊂ CSL ⊂ Recursive ⊂ RE",
+      "optionExplanations": {
+        "A": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "B": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "C": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "D": "Correct: Requires matching three unbounded counts; fails Pumping Lemma for CFLs."
+      }
+    },
+    {
+      "id": "pyq-bank-2025-theory-of-computation-2",
+      "subject": "Theory of Computation",
+      "topic": "Closure Properties",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q55",
+      "year": 2025,
+      "prompt": "Which of the following closure properties hold for the class of Context-Free Languages (CFLs)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed under Union"
+        },
+        {
+          "id": "B",
+          "text": "Closed under Intersection with a Regular Language"
+        },
+        {
+          "id": "C",
+          "text": "Closed under Complement"
+        },
+        {
+          "id": "D",
+          "text": "Closed under Kleene Star (*)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "CFLs are closed under Union (A), Concatenation, Kleene Star (D), and Intersection with Regular Languages (B). CFLs are NOT closed under general intersection or complement (C is false).",
+      "steps": [
+        "Union & Kleene Star: Simple CFG start-symbol constructions.",
+        "Intersection with Regular: Product construction of PDA and DFA.",
+        "Complement: Not closed (since union + complement would imply intersection closure, contradicting {a^n b^n c^n} = {a^n b^n c^*} ∩ {a^* b^n c^n})."
+      ],
+      "keyConcept": "CFL Closure Table: Closed under {∪, ·, *, ∩ Regular}, Not Closed under {∩, Complement}"
+    },
+    {
+      "id": "pyq-bank-2024-theory-of-computation-1",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q56",
+      "year": 2024,
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 4 exist in Σ*?",
+      "correctAnswer": {
+        "min": 256,
+        "max": 256,
+        "exact": 256
+      },
+      "solution": "Each of the 4 positions can independently choose any of 4 symbols ⇒ 4^4 = 256.",
+      "steps": [
+        "|Σ^4| = |Σ|^4 = 4^4 = 256."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k"
+    },
+    {
+      "id": "pyq-bank-2024-theory-of-computation-2",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q57",
+      "year": 2024,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 2 modulo 6 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 5} modulo 6 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 6 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 6 for r ∈ {0, ..., 5}.",
+        "All 6 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 6."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization"
+    },
+    {
+      "id": "pyq-bank-2023-theory-of-computation-1",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q58",
+      "year": 2023,
+      "prompt": "Over an alphabet Σ of size |Σ| = 2, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each of the 3 positions can independently choose any of 2 symbols ⇒ 2^3 = 8.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 2^3 = 8."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k"
+    },
+    {
+      "id": "pyq-bank-2023-theory-of-computation-2",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q59",
+      "year": 2023,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 3 modulo 6 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 5} modulo 6 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 6 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 6 for r ∈ {0, ..., 5}.",
+        "All 6 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 6."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization"
+    },
+    {
+      "id": "pyq-bank-2022-theory-of-computation-1",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q60",
+      "year": 2022,
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 64,
+        "max": 64,
+        "exact": 64
+      },
+      "solution": "Each of the 3 positions can independently choose any of 4 symbols ⇒ 4^3 = 64.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 4^3 = 64."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k"
+    },
+    {
+      "id": "pyq-bank-2022-theory-of-computation-2",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q61",
+      "year": 2022,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 1 modulo 4 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 3} modulo 4 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 4 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 4 for r ∈ {0, ..., 3}.",
+        "All 4 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 4."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Operating Systems",
+  "slug": "operating-systems",
+  "totalQuestions": 15,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-os-1",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q38",
+      "year": 2026,
+      "prompt": "A computer system uses a 48-bit virtual address space, 4 KB page size, and 8-byte page table entries. If multi-level paging is employed such that every level of the page table fits exactly inside one page frame, what is the minimum number of levels required in the page table?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each page is 4 KB = 2^12 bytes, leaving 48 - 12 = 36 bits for the virtual page number (VPN). One page frame holds 4 KB / 8 B = 512 = 2^9 page table entries, so each page table level indexes 9 bits. Therefore, minimum levels = ceil(36 / 9) = 4.",
+      "steps": [
+        "Page offset bits = log2(4 KB) = log2(2^12) = 12 bits.",
+        "Virtual Page Number (VPN) bits = 48 - 12 = 36 bits.",
+        "Entries per page table page = 4096 bytes / 8 bytes = 512 = 2^9 entries (9 index bits per level).",
+        "Minimum number of levels = ceil(36 / 9) = 4 levels."
+      ],
+      "keyConcept": "Multi-level Paging: Levels = ceil((VA bits - offset bits) / log2(Page Size / PTE Size))"
+    },
+    {
+      "id": "pyq-2025-os-1",
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q41",
+      "year": 2025,
+      "prompt": "Four processes P1, P2, P3, and P4 arrive at times 0, 1, 2, and 3 ms with CPU burst times 8, 4, 9, and 5 ms respectively. Under Shortest Remaining Time First (SRTF) preemptive scheduling, what is the average waiting time (in ms) across all four processes? (Answer up to 1 decimal place)",
+      "correctAnswer": {
+        "min": 6.4,
+        "max": 6.6,
+        "exact": 6.5
+      },
+      "solution": "Gantt chart: P1 (0-1), P2 (1-5, completes at 5), P4 (5-10, completes at 10), P1 (10-17, completes at 17), P3 (17-26, completes at 26). Waiting times: P1 = 17-0-8 = 9, P2 = 5-1-4 = 0, P3 = 26-2-9 = 15, P4 = 10-3-5 = 2. Average = (9 + 0 + 15 + 2) / 4 = 26 / 4 = 6.5 ms.",
+      "steps": [
+        "At t=0: P1 starts (rem=8). At t=1: P2 arrives (rem=4 < P1 rem=7), so P2 preempts P1.",
+        "P2 runs from t=1 to t=5 and finishes (CT=5). At t=5, remaining bursts are P1=7, P3=9, P4=5.",
+        "P4 has shortest remaining time (5), runs t=5 to t=10 (CT=10).",
+        "P1 runs t=10 to t=17 (CT=17), then P3 runs t=17 to t=26 (CT=26).",
+        "WT = CT - AT - BT: WT(P1)=9, WT(P2)=0, WT(P3)=15, WT(P4)=2. Average = 26/4 = 6.5 ms."
+      ],
+      "keyConcept": "SRTF Preemptive Scheduling: Waiting Time = Completion Time - Arrival Time - Burst Time"
+    },
+    {
+      "id": "pyq-2024-os-1",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks & Synchronization",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q31",
+      "year": 2024,
+      "prompt": "Which of the following statements about deadlocks and Banker’s algorithm in operating systems are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every safe state is guaranteed to be deadlock-free."
+        },
+        {
+          "id": "B",
+          "text": "Every unsafe state inevitably leads to a deadlock."
+        },
+        {
+          "id": "C",
+          "text": "In a single-instance resource allocation graph, a cycle is both necessary and sufficient for deadlock."
+        },
+        {
+          "id": "D",
+          "text": "Circular wait can be prevented by imposing a strict total ordering on all resource types."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "A safe state always admits a safe execution sequence (A is true). An unsafe state only implies deadlock is possible, not inevitable (B is false). For single-instance resources, a cycle in the RAG is both necessary and sufficient for deadlock (C is true). Resource ordering breaks circular wait (D is true).",
+      "steps": [
+        "Statement A: By definition, a safe state has at least one safe sequence finishing all processes without deadlock.",
+        "Statement B: False — processes in an unsafe state may release resources before requesting their maximum claim.",
+        "Statement C: True for single-instance resources; for multi-instance resources, a cycle is necessary but not sufficient.",
+        "Statement D: True — Havender’s ordered resource allocation eliminates the circular wait Coffman condition."
+      ],
+      "keyConcept": "Deadlock Characterization (Coffman Conditions) & Safe vs. Unsafe State Space",
+      "optionExplanations": {
+        "A": "Correct: Safe states guarantee at least one deadlock-free completion sequence.",
+        "B": "Incorrect: Unsafe states allow the possibility of deadlock, not certainty.",
+        "C": "Correct: Single-instance RAG cycles uniquely characterize deadlocks.",
+        "D": "Correct: Requesting resources in increasing global ID order makes a wait cycle impossible."
+      }
+    },
+    {
+      "id": "pyq-2023-os-1",
+      "subject": "Operating Systems",
+      "topic": "Memory Management & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Reference Q22",
+      "year": 2023,
+      "prompt": "A paging system has a TLB lookup time of 10 ns and a main memory access time of 100 ns. If the TLB hit ratio is 90% and the page table is stored in main memory (single-level paging, no page faults), what is the Effective Memory Access Time (EMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 120,
+        "max": 120,
+        "exact": 120
+      },
+      "solution": "EMAT = h * (TLB + Mem) + (1 - h) * (TLB + 2 * Mem) = 0.9 * (10 + 100) + 0.1 * (10 + 200) = 99 + 21 = 120 ns.",
+      "steps": [
+        "On a TLB hit (90%): 1 TLB access + 1 memory access = 10 + 100 = 110 ns.",
+        "On a TLB miss (10%): 1 TLB access + 1 page table memory access + 1 data memory access = 10 + 200 = 210 ns.",
+        "EMAT = 0.9 × 110 + 0.1 × 210 = 99 + 21 = 120 ns."
+      ],
+      "keyConcept": "TLB Effective Memory Access Time: EMAT = TLB + (2 - h) × Memory Access Time"
+    },
+    {
+      "id": "pyq-2022-os-1",
+      "subject": "Operating Systems",
+      "topic": "Disk Scheduling & File Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Reference Q17",
+      "year": 2022,
+      "prompt": "Which of the following page replacement algorithms can suffer from Belady’s Anomaly when the number of allocated physical page frames is increased?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Least Recently Used (LRU)"
+        },
+        {
+          "id": "B",
+          "text": "Optimal (OPT / Belady’s MIN)"
+        },
+        {
+          "id": "C",
+          "text": "First-In First-Out (FIFO)"
+        },
+        {
+          "id": "D",
+          "text": "Least Frequently Used with stack property"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "FIFO does not satisfy the stack (inclusion) property, so increasing frame count can increase page faults (e.g., reference string 1,2,3,4,1,2,5,1,2,3,4,5 gives 9 faults with 3 frames and 10 faults with 4 frames).",
+      "steps": [
+        "Stack algorithms maintain the inclusion property: pages in memory for k frames are always a subset of pages in memory for k+1 frames.",
+        "LRU and OPT are stack algorithms and are immune to Belady’s Anomaly.",
+        "FIFO violates the inclusion property and can incur more page faults with more frames."
+      ],
+      "keyConcept": "Stack Property & Belady’s Anomaly in Page Replacement Policies",
+      "optionExplanations": {
+        "A": "Incorrect: LRU is a stack algorithm and never exhibits Belady’s Anomaly.",
+        "B": "Incorrect: OPT is a stack algorithm and is provably optimal.",
+        "C": "Correct: FIFO lacks the inclusion property and exhibits Belady’s Anomaly.",
+        "D": "Incorrect: Any algorithm satisfying the stack property cannot exhibit Belady’s Anomaly."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-operating-systems-1",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q72",
+      "year": 2026,
+      "prompt": "A processor uses a 48-bit virtual address space, 16 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Offset = 14 bits ⇒ VPN = 34 bits. Each page holds 16KB / 4B = 2^12 entries. Levels = ceil(34 / 12) = 3.",
+      "steps": [
+        "Page offset bits = log2(16 KB) = 14.",
+        "VPN bits = 48 − 14 = 34.",
+        "Bits indexed per level = 14 − log2(4) = 12.",
+        "Levels = ceil(34 / 12) = 3."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation"
+    },
+    {
+      "id": "pyq-bank-2026-operating-systems-2",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q73",
+      "year": 2026,
+      "prompt": "A system has 3 concurrent processes, each requiring at most 4 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum resources = 3 × (4 - 1) + 1 = 10.",
+      "steps": [
+        "R_min = 3 × 3 + 1 = 10."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "B": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "C": "Correct: 3 × (4 - 1) + 1 = 10.",
+        "D": "Incorrect: Does not account for per-process holdings."
+      }
+    },
+    {
+      "id": "pyq-bank-2025-operating-systems-1",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q74",
+      "year": 2025,
+      "prompt": "A counting semaphore S is initialized to 13. Subsequently, 19 wait (P) operations and 14 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 13 - 19 + 14 = 8.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 13 − 19 + 14 = 8."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V"
+    },
+    {
+      "id": "pyq-bank-2025-operating-systems-2",
+      "subject": "Operating Systems",
+      "topic": "Processes, Threads & Scheduling",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q75",
+      "year": 2025,
+      "prompt": "Which of the following resources are SHARED among user-level or kernel-level threads belonging to the SAME process?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heap memory and global/static variables"
+        },
+        {
+          "id": "B",
+          "text": "Open file descriptors"
+        },
+        {
+          "id": "C",
+          "text": "CPU register set and Program Counter (PC)"
+        },
+        {
+          "id": "D",
+          "text": "Address space code (text) segment"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Threads within a process share the code segment (D), data/heap (A), and open file descriptors (B), while each thread maintains its own private stack, register state, and Program Counter (C is false).",
+      "steps": [
+        "Shared across sibling threads: Text, Data, Heap, Open files, Signals.",
+        "Private per thread: Stack, Registers, Program Counter, Thread ID."
+      ],
+      "keyConcept": "Thread Context vs. Process Address Space Sharing"
+    },
+    {
+      "id": "pyq-bank-2024-operating-systems-1",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q76",
+      "year": 2024,
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 15 ns, main memory access time of 100 ns, and TLB hit ratio of 90%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 124.9,
+        "max": 125.1,
+        "exact": 125
+      },
+      "solution": "EMAT = 0.9×(15+100) + 0.10×(15+200) = 125 ns.",
+      "steps": [
+        "TLB Hit cost = 15 + 100 = 115 ns (probability 0.9).",
+        "TLB Miss cost = 15 + 2×100 = 215 ns (probability 0.10).",
+        "EMAT = 125 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM"
+    },
+    {
+      "id": "pyq-bank-2024-operating-systems-2",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q77",
+      "year": 2024,
+      "prompt": "A processor uses a 40-bit virtual address space, 16 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Offset = 14 bits ⇒ VPN = 26 bits. Each page holds 16KB / 4B = 2^12 entries. Levels = ceil(26 / 12) = 3.",
+      "steps": [
+        "Page offset bits = log2(16 KB) = 14.",
+        "VPN bits = 40 − 14 = 26.",
+        "Bits indexed per level = 14 − log2(4) = 12.",
+        "Levels = ceil(26 / 12) = 3."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation"
+    },
+    {
+      "id": "pyq-bank-2023-operating-systems-1",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q78",
+      "year": 2023,
+      "prompt": "A system has 4 concurrent processes, each requiring at most 6 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum resources = 4 × (6 - 1) + 1 = 21.",
+      "steps": [
+        "R_min = 4 × 5 + 1 = 21."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "B": "Incorrect: Does not account for per-process holdings.",
+        "C": "Correct: 4 × (6 - 1) + 1 = 21.",
+        "D": "Incorrect: Sufficient, but strictly larger than the minimum required."
+      }
+    },
+    {
+      "id": "pyq-bank-2023-operating-systems-2",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q79",
+      "year": 2023,
+      "prompt": "A counting semaphore S is initialized to 16. Subsequently, 10 wait (P) operations and 12 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 18,
+        "max": 18,
+        "exact": 18
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 16 - 10 + 12 = 18.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 16 − 10 + 12 = 18."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V"
+    },
+    {
+      "id": "pyq-bank-2022-operating-systems-1",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q80",
+      "year": 2022,
+      "prompt": "A processor uses a 48-bit virtual address space, 4 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Offset = 12 bits ⇒ VPN = 36 bits. Each page holds 4KB / 4B = 2^10 entries. Levels = ceil(36 / 10) = 4.",
+      "steps": [
+        "Page offset bits = log2(4 KB) = 12.",
+        "VPN bits = 48 − 12 = 36.",
+        "Bits indexed per level = 12 − log2(4) = 10.",
+        "Levels = ceil(36 / 10) = 4."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation"
+    },
+    {
+      "id": "pyq-bank-2022-operating-systems-2",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q81",
+      "year": 2022,
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 15 ns, main memory access time of 120 ns, and TLB hit ratio of 90%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 146.9,
+        "max": 147.1,
+        "exact": 147
+      },
+      "solution": "EMAT = 0.9×(15+120) + 0.10×(15+240) = 147 ns.",
+      "steps": [
+        "TLB Hit cost = 15 + 120 = 135 ns (probability 0.9).",
+        "TLB Miss cost = 15 + 2×120 = 255 ns (probability 0.10).",
+        "EMAT = 147 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM"
+    }
+  ]
+}

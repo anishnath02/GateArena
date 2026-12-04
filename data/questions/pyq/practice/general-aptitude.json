@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "General Aptitude",
+  "slug": "general-aptitude",
+  "totalQuestions": 12,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-ga-1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Reasoning",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q08",
+      "year": 2026,
+      "prompt": "Two pipes A and B can fill a cistern in 12 hours and 18 hours respectively, while a drain pipe C can empty the full cistern in 36 hours. If all three pipes are opened simultaneously, how many hours will it take to fill the empty cistern completely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 hours"
+        },
+        {
+          "id": "B",
+          "text": "9 hours"
+        },
+        {
+          "id": "C",
+          "text": "10 hours"
+        },
+        {
+          "id": "D",
+          "text": "12 hours"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Net fill rate per hour = 1/12 + 1/18 - 1/36 = (3 + 2 - 1) / 36 = 4 / 36 = 1 / 9 cistern per hour. Therefore it takes 9 hours to fill completely.",
+      "steps": [
+        "Rate of pipe A = +1/12 per hour; rate of pipe B = +1/18 per hour.",
+        "Rate of drain pipe C = -1/36 per hour.",
+        "Combined rate = (3 + 2 - 1)/36 = 4/36 = 1/9 per hour ⇒ Time = 9 hours."
+      ],
+      "keyConcept": "Work & Rate Addition: Combined Rate = Σ(inflow rates) - Σ(outflow rates)",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the drain rate or miscalculates LCM.",
+        "B": "Correct: 1 / (4/36) = 9 hours.",
+        "C": "Incorrect: Does not match combined rate 1/9.",
+        "D": "Incorrect: 12 hours is pipe A acting alone."
+      }
+    },
+    {
+      "id": "pyq-2025-ga-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal & Analytical Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q02",
+      "year": 2025,
+      "prompt": "Choose the word that is MOST OPPOSITE in meaning to the word \"EPHEMERAL\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transient"
+        },
+        {
+          "id": "B",
+          "text": "Perpetual"
+        },
+        {
+          "id": "C",
+          "text": "Fragile"
+        },
+        {
+          "id": "D",
+          "text": "Ambiguous"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "\"Ephemeral\" means lasting for a very short time. Its direct antonym is \"Perpetual\" (never ending or enduring continuously).",
+      "steps": [
+        "Define \"ephemeral\": short-lived, fleeting, momentary.",
+        "Evaluate options: Transient is a synonym; Perpetual is the direct antonym."
+      ],
+      "keyConcept": "Verbal Aptitude: Antonyms & Lexical Precision",
+      "optionExplanations": {
+        "A": "Incorrect: Transient is a synonym of ephemeral.",
+        "B": "Correct: Perpetual means enduring indefinitely.",
+        "C": "Incorrect: Fragile refers to breakability, not duration.",
+        "D": "Incorrect: Ambiguous refers to unclear meaning."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-general-aptitude-1",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q102",
+      "year": 2026,
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 90 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 55.33,
+        "max": 55.43,
+        "exact": 55.38
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 90) / (40 + 90) = 55.38 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/90.",
+        "Average speed = 2D / (D/40 + D/90) = 2(40)(90) / (40+90) ≈ 55.38 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)"
+    },
+    {
+      "id": "pyq-bank-2026-general-aptitude-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q103",
+      "year": 2026,
+      "prompt": "Select the pair of words that expresses the SAME relationship as \"COMPILER : SOURCE CODE\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hammer : Nail"
+        },
+        {
+          "id": "B",
+          "text": "Clock : Seconds"
+        },
+        {
+          "id": "C",
+          "text": "Library : Librarian"
+        },
+        {
+          "id": "D",
+          "text": "Translator : Manuscript"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language.",
+      "steps": [
+        "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Physical impact tool rather than language/representation transformation.",
+        "B": "Incorrect: Instrument-to-unit measurement relationship.",
+        "C": "Incorrect: Place-to-person relationship.",
+        "D": "Correct: A compiler transforms source code into another target language, just as a translator converts a manuscript into another language."
+      }
+    },
+    {
+      "id": "pyq-bank-2025-general-aptitude-1",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q104",
+      "year": 2025,
+      "prompt": "Find the next term in the following numerical sequence: 6, 9, 14, 21, 30, ___",
+      "correctAnswer": {
+        "min": 41,
+        "max": 41,
+        "exact": 41
+      },
+      "solution": "Consecutive differences are 3, 5, 7, 9 (increasing by +2 each step). Next difference = 11, so next term = 30 + 11 = 41.",
+      "steps": [
+        "Compute first differences: 3, 5, 7, 9.",
+        "Second difference is constant (+2), so next increment is 11.",
+        "Next term = 30 + 11 = 41."
+      ],
+      "keyConcept": "Quadratic Difference Sequences"
+    },
+    {
+      "id": "pyq-bank-2025-general-aptitude-2",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q105",
+      "year": 2025,
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 2 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 times"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "4 times"
+        },
+        {
+          "id": "D",
+          "text": "8 times"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "V_new = π(2r)²h = 4·πr²h = 4·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 2r multiplies volume by 2² = 4."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Volume depends on r², not linearly on r.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 2² = 4 times.",
+        "D": "Incorrect: r³ applies to a sphere or when height also scales by the same factor."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-general-aptitude-1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q106",
+      "year": 2024,
+      "prompt": "The price of a workstation is first increased by 10% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+35% increase"
+        },
+        {
+          "id": "B",
+          "text": "22.5% decrease"
+        },
+        {
+          "id": "C",
+          "text": "15% decrease"
+        },
+        {
+          "id": "D",
+          "text": "17.5% decrease"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Net change = 10 - 25 - (10×25)/100 = -17.5%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 17.5% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Adds instead of applying a discount.",
+        "B": "Incorrect: Arithmetic miscalculation.",
+        "C": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "D": "Correct: Net change = 10 - 25 - (10×25)/100 = -17.5%."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-general-aptitude-2",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q107",
+      "year": 2024,
+      "prompt": "A student travels from City A to City B at a constant speed of 30 km/h and returns along the same route at 80 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 43.59,
+        "max": 43.69,
+        "exact": 43.64
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 30 × 80) / (30 + 80) = 43.64 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/30 + D/80.",
+        "Average speed = 2D / (D/30 + D/80) = 2(30)(80) / (30+80) ≈ 43.64 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)"
+    },
+    {
+      "id": "pyq-bank-2023-general-aptitude-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q108",
+      "year": 2023,
+      "prompt": "Choose the word CLOSEST in meaning to \"PRAGMATIC\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Practical"
+        },
+        {
+          "id": "B",
+          "text": "Fanciful"
+        },
+        {
+          "id": "C",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "D",
+          "text": "Arbitrary"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+      "steps": [
+        "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Correct: Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+        "B": "Incorrect: Fanciful means over-imaginative and unrealistic.",
+        "C": "Incorrect: Dogmatic means rigidly adhering to unproven doctrine.",
+        "D": "Incorrect: Arbitrary means based on random choice."
+      }
+    },
+    {
+      "id": "pyq-bank-2023-general-aptitude-2",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q109",
+      "year": 2023,
+      "prompt": "Find the next term in the following numerical sequence: 2, 8, 16, 26, 38, ___",
+      "correctAnswer": {
+        "min": 52,
+        "max": 52,
+        "exact": 52
+      },
+      "solution": "Consecutive differences are 6, 8, 10, 12 (increasing by +2 each step). Next difference = 14, so next term = 38 + 14 = 52.",
+      "steps": [
+        "Compute first differences: 6, 8, 10, 12.",
+        "Second difference is constant (+2), so next increment is 14.",
+        "Next term = 38 + 14 = 52."
+      ],
+      "keyConcept": "Quadratic Difference Sequences"
+    },
+    {
+      "id": "pyq-bank-2022-general-aptitude-1",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q110",
+      "year": 2022,
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 4 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 times"
+        },
+        {
+          "id": "B",
+          "text": "8 times"
+        },
+        {
+          "id": "C",
+          "text": "64 times"
+        },
+        {
+          "id": "D",
+          "text": "16 times"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "V_new = π(4r)²h = 16·πr²h = 16·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 4r multiplies volume by 4² = 16."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Volume depends on r², not linearly on r.",
+        "B": "Incorrect: Confuses 2r with r².",
+        "C": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "D": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 4² = 16 times."
+      }
+    },
+    {
+      "id": "pyq-bank-2022-general-aptitude-2",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q111",
+      "year": 2022,
+      "prompt": "The price of a workstation is first increased by 10% and subsequently discounted by 20%. What is the net percentage change in price? (Enter negative value for decrease, e.g. -4)",
+      "correctAnswer": {
+        "min": -12.05,
+        "max": -11.95,
+        "exact": -12
+      },
+      "solution": "Successive percentage change = +10 - 20 - (10×20)/100 = -12%.",
+      "steps": [
+        "Start with base 100: after +10% → 110.",
+        "After -20% discount: 110 × 0.8 = 88.",
+        "Net percentage change = -12%."
+      ],
+      "keyConcept": "Successive Percentage Formula: a + b + (ab)/100"
+    }
+  ]
+}

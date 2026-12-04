@@ -1,0 +1,614 @@
+{
+  "schemaVersion": "1.0",
+  "description": "GateArena static JSON question bank for all Mock Tests (Beginner, GATE Level, Extremely Hard), Full GATE Previous Year Papers (2022-2026), and Subject-wise PYQ Practice.",
+  "stats": {
+    "mockTestsCount": 40,
+    "pyqFullPapersCount": 5,
+    "pyqPracticeSubjectsCount": 11,
+    "totalMockQuestions": 1280,
+    "totalPyqPaperQuestions": 325,
+    "totalPyqPracticeQuestions": 138
+  },
+  "tests": [
+    {
+      "id": "mock-beginner-full-1",
+      "title": "Beginner Full-Length Mock Test 1",
+      "category": "mock_full",
+      "difficulty": "Beginner",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/beginner/full/mock-beginner-full-1.json"
+    },
+    {
+      "id": "mock-beginner-full-2",
+      "title": "Beginner Full-Length Mock Test 2",
+      "category": "mock_full",
+      "difficulty": "Beginner",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/beginner/full/mock-beginner-full-2.json"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics",
+      "title": "Engineering Mathematics — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Engineering Mathematics",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-engineering-mathematics.json"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic",
+      "title": "Digital Logic — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Digital Logic",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-digital-logic.json"
+    },
+    {
+      "id": "mock-beginner-sub-computer-organization-and-architecture",
+      "title": "Computer Organization and Architecture — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Computer Organization and Architecture",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-computer-organization-and-architecture.json"
+    },
+    {
+      "id": "mock-beginner-sub-programming-and-data-structures",
+      "title": "Programming and Data Structures — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Programming and Data Structures",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-programming-and-data-structures.json"
+    },
+    {
+      "id": "mock-beginner-sub-algorithms",
+      "title": "Algorithms — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Algorithms",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-algorithms.json"
+    },
+    {
+      "id": "mock-beginner-sub-theory-of-computation",
+      "title": "Theory of Computation — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Theory of Computation",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-theory-of-computation.json"
+    },
+    {
+      "id": "mock-beginner-sub-compiler-design",
+      "title": "Compiler Design — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Compiler Design",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-compiler-design.json"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems",
+      "title": "Operating Systems — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Operating Systems",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-operating-systems.json"
+    },
+    {
+      "id": "mock-beginner-sub-databases-dbms",
+      "title": "Databases / DBMS — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Databases / DBMS",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-databases-dbms.json"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks",
+      "title": "Computer Networks — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "Computer Networks",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-computer-networks.json"
+    },
+    {
+      "id": "mock-beginner-sub-general-aptitude",
+      "title": "General Aptitude — Beginner Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Beginner",
+      "subject": "General Aptitude",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/beginner/subject/mock-beginner-sub-general-aptitude.json"
+    },
+    {
+      "id": "mock-gate-full-1",
+      "title": "GATE Level Full-Length Mock Test 1",
+      "category": "mock_full",
+      "difficulty": "GATE Level",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/gate-level/full/mock-gate-full-1.json"
+    },
+    {
+      "id": "mock-gate-full-2",
+      "title": "GATE Level Full-Length Mock Test 2",
+      "category": "mock_full",
+      "difficulty": "GATE Level",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/gate-level/full/mock-gate-full-2.json"
+    },
+    {
+      "id": "mock-gate-full-3",
+      "title": "GATE Level Full-Length Mock Test 3",
+      "category": "mock_full",
+      "difficulty": "GATE Level",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/gate-level/full/mock-gate-full-3.json"
+    },
+    {
+      "id": "mock-gate-sub-engineering-mathematics",
+      "title": "Engineering Mathematics — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Engineering Mathematics",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-engineering-mathematics.json"
+    },
+    {
+      "id": "mock-gate-sub-digital-logic",
+      "title": "Digital Logic — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Digital Logic",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-digital-logic.json"
+    },
+    {
+      "id": "mock-gate-sub-computer-organization-and-architecture",
+      "title": "Computer Organization and Architecture — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Computer Organization and Architecture",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-computer-organization-and-architecture.json"
+    },
+    {
+      "id": "mock-gate-sub-programming-and-data-structures",
+      "title": "Programming and Data Structures — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Programming and Data Structures",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-programming-and-data-structures.json"
+    },
+    {
+      "id": "mock-gate-sub-algorithms",
+      "title": "Algorithms — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Algorithms",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-algorithms.json"
+    },
+    {
+      "id": "mock-gate-sub-theory-of-computation",
+      "title": "Theory of Computation — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Theory of Computation",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-theory-of-computation.json"
+    },
+    {
+      "id": "mock-gate-sub-compiler-design",
+      "title": "Compiler Design — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Compiler Design",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-compiler-design.json"
+    },
+    {
+      "id": "mock-gate-sub-operating-systems",
+      "title": "Operating Systems — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Operating Systems",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-operating-systems.json"
+    },
+    {
+      "id": "mock-gate-sub-databases-dbms",
+      "title": "Databases / DBMS — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Databases / DBMS",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-databases-dbms.json"
+    },
+    {
+      "id": "mock-gate-sub-computer-networks",
+      "title": "Computer Networks — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "Computer Networks",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-computer-networks.json"
+    },
+    {
+      "id": "mock-gate-sub-general-aptitude",
+      "title": "General Aptitude — GATE Level Subject Test",
+      "category": "mock_subject",
+      "difficulty": "GATE Level",
+      "subject": "General Aptitude",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/gate-level/subject/mock-gate-sub-general-aptitude.json"
+    },
+    {
+      "id": "mock-hard-full-1",
+      "title": "Extremely Hard Full-Length Mock Test 1",
+      "category": "mock_full",
+      "difficulty": "Extremely Hard",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/extremely-hard/full/mock-hard-full-1.json"
+    },
+    {
+      "id": "mock-hard-full-2",
+      "title": "Extremely Hard Full-Length Mock Test 2",
+      "category": "mock_full",
+      "difficulty": "Extremely Hard",
+      "subject": "All Subjects",
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "mocks/extremely-hard/full/mock-hard-full-2.json"
+    },
+    {
+      "id": "mock-hard-sub-engineering-mathematics",
+      "title": "Engineering Mathematics — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Engineering Mathematics",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-engineering-mathematics.json"
+    },
+    {
+      "id": "mock-hard-sub-digital-logic",
+      "title": "Digital Logic — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Digital Logic",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-digital-logic.json"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture",
+      "title": "Computer Organization and Architecture — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Computer Organization and Architecture",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-computer-organization-and-architecture.json"
+    },
+    {
+      "id": "mock-hard-sub-programming-and-data-structures",
+      "title": "Programming and Data Structures — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Programming and Data Structures",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-programming-and-data-structures.json"
+    },
+    {
+      "id": "mock-hard-sub-algorithms",
+      "title": "Algorithms — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Algorithms",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-algorithms.json"
+    },
+    {
+      "id": "mock-hard-sub-theory-of-computation",
+      "title": "Theory of Computation — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Theory of Computation",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-theory-of-computation.json"
+    },
+    {
+      "id": "mock-hard-sub-compiler-design",
+      "title": "Compiler Design — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Compiler Design",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-compiler-design.json"
+    },
+    {
+      "id": "mock-hard-sub-operating-systems",
+      "title": "Operating Systems — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Operating Systems",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-operating-systems.json"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms",
+      "title": "Databases / DBMS — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Databases / DBMS",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-databases-dbms.json"
+    },
+    {
+      "id": "mock-hard-sub-computer-networks",
+      "title": "Computer Networks — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "Computer Networks",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-computer-networks.json"
+    },
+    {
+      "id": "mock-hard-sub-general-aptitude",
+      "title": "General Aptitude — Extremely Hard Subject Test",
+      "category": "mock_subject",
+      "difficulty": "Extremely Hard",
+      "subject": "General Aptitude",
+      "totalQuestions": 25,
+      "maxMarks": 30,
+      "file": "mocks/extremely-hard/subject/mock-hard-sub-general-aptitude.json"
+    },
+    {
+      "id": "pyq-full-2026",
+      "title": "GATE 2026 Computer Science & IT Paper",
+      "category": "pyq_full",
+      "difficulty": "Official PYQ",
+      "subject": "All Subjects",
+      "year": 2026,
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "pyq/papers/pyq-full-2026.json"
+    },
+    {
+      "id": "pyq-full-2025",
+      "title": "GATE 2025 Computer Science & IT Paper",
+      "category": "pyq_full",
+      "difficulty": "Official PYQ",
+      "subject": "All Subjects",
+      "year": 2025,
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "pyq/papers/pyq-full-2025.json"
+    },
+    {
+      "id": "pyq-full-2024",
+      "title": "GATE 2024 Computer Science & IT Paper",
+      "category": "pyq_full",
+      "difficulty": "Official PYQ",
+      "subject": "All Subjects",
+      "year": 2024,
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "pyq/papers/pyq-full-2024.json"
+    },
+    {
+      "id": "pyq-full-2023",
+      "title": "GATE 2023 Computer Science & IT Paper",
+      "category": "pyq_full",
+      "difficulty": "Official PYQ",
+      "subject": "All Subjects",
+      "year": 2023,
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "pyq/papers/pyq-full-2023.json"
+    },
+    {
+      "id": "pyq-full-2022",
+      "title": "GATE 2022 Computer Science & IT Paper",
+      "category": "pyq_full",
+      "difficulty": "Official PYQ",
+      "subject": "All Subjects",
+      "year": 2022,
+      "totalQuestions": 65,
+      "maxMarks": 100,
+      "file": "pyq/papers/pyq-full-2022.json"
+    }
+  ],
+  "pyqPractice": [
+    {
+      "subject": "Engineering Mathematics",
+      "slug": "engineering-mathematics",
+      "totalQuestions": 13,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/engineering-mathematics.json"
+    },
+    {
+      "subject": "Digital Logic",
+      "slug": "digital-logic",
+      "totalQuestions": 12,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/digital-logic.json"
+    },
+    {
+      "subject": "Computer Organization and Architecture",
+      "slug": "computer-organization-and-architecture",
+      "totalQuestions": 12,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/computer-organization-and-architecture.json"
+    },
+    {
+      "subject": "Programming and Data Structures",
+      "slug": "programming-and-data-structures",
+      "totalQuestions": 13,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/programming-and-data-structures.json"
+    },
+    {
+      "subject": "Algorithms",
+      "slug": "algorithms",
+      "totalQuestions": 14,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/algorithms.json"
+    },
+    {
+      "subject": "Theory of Computation",
+      "slug": "theory-of-computation",
+      "totalQuestions": 12,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/theory-of-computation.json"
+    },
+    {
+      "subject": "Compiler Design",
+      "slug": "compiler-design",
+      "totalQuestions": 9,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/compiler-design.json"
+    },
+    {
+      "subject": "Operating Systems",
+      "slug": "operating-systems",
+      "totalQuestions": 15,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/operating-systems.json"
+    },
+    {
+      "subject": "Databases / DBMS",
+      "slug": "databases-dbms",
+      "totalQuestions": 13,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/databases-dbms.json"
+    },
+    {
+      "subject": "Computer Networks",
+      "slug": "computer-networks",
+      "totalQuestions": 13,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/computer-networks.json"
+    },
+    {
+      "subject": "General Aptitude",
+      "slug": "general-aptitude",
+      "totalQuestions": 12,
+      "years": [
+        2026,
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "file": "pyq/practice/general-aptitude.json"
+    }
+  ]
+}

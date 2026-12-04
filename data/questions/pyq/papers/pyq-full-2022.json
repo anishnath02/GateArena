@@ -1,0 +1,2361 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "pyq-full-2022",
+    "title": "GATE 2022 Computer Science & IT Paper",
+    "shortTitle": "GATE 2022 CS",
+    "category": "pyq_full",
+    "difficulty": "Official PYQ",
+    "subject": "All Subjects",
+    "year": 2022,
+    "totalQuestions": 65,
+    "maxMarks": 100,
+    "durationMinutes": 180,
+    "recommended": false,
+    "description": "CS & IT Complete Paper · Official Pattern. Timed 3-hour CBT simulation with 10 General Aptitude and 55 Technical CS questions.",
+    "sections": [
+      {
+        "name": "General Aptitude",
+        "questionCount": 10,
+        "maxMarks": 15,
+        "startIndex": 0,
+        "endIndex": 9
+      },
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 55,
+        "maxMarks": 85,
+        "startIndex": 10,
+        "endIndex": 64
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "pyq-full-2022::q1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q01",
+      "year": 2022,
+      "prompt": "The price of a workstation is first increased by 30% and subsequently discounted by 20%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+10% increase"
+        },
+        {
+          "id": "B",
+          "text": "+4% increase"
+        },
+        {
+          "id": "C",
+          "text": "9% decrease"
+        },
+        {
+          "id": "D",
+          "text": "+50% increase"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Net change = 30 - 20 - (30×20)/100 = 4%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ +4% increase."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "B": "Correct: Net change = 30 - 20 - (30×20)/100 = 4%.",
+        "C": "Incorrect: Arithmetic miscalculation.",
+        "D": "Incorrect: Adds instead of applying a discount."
+      },
+      "questionNumber": 1,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q2",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q02",
+      "year": 2022,
+      "prompt": "A student travels from City A to City B at a constant speed of 30 km/h and returns along the same route at 90 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 44.95,
+        "max": 45.05,
+        "exact": 45
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 30 × 90) / (30 + 90) = 45 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/30 + D/90.",
+        "Average speed = 2D / (D/30 + D/90) = 2(30)(90) / (30+90) ≈ 45 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 2,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q3",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q03",
+      "year": 2022,
+      "prompt": "Choose the word CLOSEST in meaning to \"PRAGMATIC\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "B",
+          "text": "Fanciful"
+        },
+        {
+          "id": "C",
+          "text": "Arbitrary"
+        },
+        {
+          "id": "D",
+          "text": "Practical"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+      "steps": [
+        "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Dogmatic means rigidly adhering to unproven doctrine.",
+        "B": "Incorrect: Fanciful means over-imaginative and unrealistic.",
+        "C": "Incorrect: Arbitrary means based on random choice.",
+        "D": "Correct: Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      },
+      "questionNumber": 3,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q4",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q04",
+      "year": 2022,
+      "prompt": "Find the next term in the following numerical sequence: 3, 7, 13, 21, 31, ___",
+      "correctAnswer": {
+        "min": 43,
+        "max": 43,
+        "exact": 43
+      },
+      "solution": "Consecutive differences are 4, 6, 8, 10 (increasing by +2 each step). Next difference = 12, so next term = 31 + 12 = 43.",
+      "steps": [
+        "Compute first differences: 4, 6, 8, 10.",
+        "Second difference is constant (+2), so next increment is 12.",
+        "Next term = 31 + 12 = 43."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 4,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q5",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q05",
+      "year": 2022,
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 3 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 times"
+        },
+        {
+          "id": "B",
+          "text": "9 times"
+        },
+        {
+          "id": "C",
+          "text": "3 times"
+        },
+        {
+          "id": "D",
+          "text": "27 times"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "V_new = π(3r)²h = 9·πr²h = 9·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 3r multiplies volume by 3² = 9."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Confuses 2r with r².",
+        "B": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 3² = 9 times.",
+        "C": "Incorrect: Volume depends on r², not linearly on r.",
+        "D": "Incorrect: r³ applies to a sphere or when height also scales by the same factor."
+      },
+      "questionNumber": 5,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q6",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q06",
+      "year": 2022,
+      "prompt": "The price of a workstation is first increased by 30% and subsequently discounted by 10%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+40% increase"
+        },
+        {
+          "id": "B",
+          "text": "22% decrease"
+        },
+        {
+          "id": "C",
+          "text": "+20% increase"
+        },
+        {
+          "id": "D",
+          "text": "+17% increase"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Net change = 30 - 10 - (30×10)/100 = 17%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ +17% increase."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Adds instead of applying a discount.",
+        "B": "Incorrect: Arithmetic miscalculation.",
+        "C": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "D": "Correct: Net change = 30 - 10 - (30×10)/100 = 17%."
+      },
+      "questionNumber": 6,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q7",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q07",
+      "year": 2022,
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 120 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 59.95,
+        "max": 60.05,
+        "exact": 60
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 120) / (40 + 120) = 60 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/120.",
+        "Average speed = 2D / (D/40 + D/120) = 2(40)(120) / (40+120) ≈ 60 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 7,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q8",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q08",
+      "year": 2022,
+      "prompt": "Choose the grammatically correct sentence to complete the academic statement: \"Neither the teaching assistants nor the chief invigilator ____ aware of the timetable revision.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "have been"
+        },
+        {
+          "id": "B",
+          "text": "were"
+        },
+        {
+          "id": "C",
+          "text": "are"
+        },
+        {
+          "id": "D",
+          "text": "was"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+      "steps": [
+        "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Plural auxiliary disagrees with \"chief invigilator\".",
+        "B": "Incorrect: With \"neither...nor\", the verb agrees with the nearer subject (\"chief invigilator\", singular).",
+        "C": "Incorrect: Plural verb does not agree with singular nearer subject.",
+        "D": "Correct: Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\"."
+      },
+      "questionNumber": 8,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q9",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q09",
+      "year": 2022,
+      "prompt": "A student travels from City A to City B at a constant speed of 30 km/h and returns along the same route at 60 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 39.95,
+        "max": 40.05,
+        "exact": 40
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/30 + D/60.",
+        "Average speed = 2D / (D/30 + D/60) = 2(30)(60) / (30+60) ≈ 40 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 9,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q10",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q10",
+      "year": 2022,
+      "prompt": "Select the pair of words that expresses the SAME relationship as \"COMPILER : SOURCE CODE\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Library : Librarian"
+        },
+        {
+          "id": "B",
+          "text": "Translator : Manuscript"
+        },
+        {
+          "id": "C",
+          "text": "Clock : Seconds"
+        },
+        {
+          "id": "D",
+          "text": "Hammer : Nail"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language.",
+      "steps": [
+        "A compiler transforms source code into another target language, just as a translator converts a manuscript into another language."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Place-to-person relationship.",
+        "B": "Correct: A compiler transforms source code into another target language, just as a translator converts a manuscript into another language.",
+        "C": "Incorrect: Instrument-to-unit measurement relationship.",
+        "D": "Incorrect: Physical impact tool rather than language/representation transformation."
+      },
+      "questionNumber": 10,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "pyq-full-2022::q11",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q11",
+      "year": 2022,
+      "prompt": "Let |A| = 4 and |B| = 3. How many distinct functions f: A → B exist from set A to set B?",
+      "correctAnswer": {
+        "min": 81,
+        "max": 81,
+        "exact": 81
+      },
+      "solution": "Each of the 4 elements in A independently maps to any of the 3 elements in B, yielding |B|^|A| = 3^4 = 81.",
+      "steps": [
+        "Number of functions from A to B = |B|^|A| = 3^4 = 81."
+      ],
+      "keyConcept": "Number of Functions: |B|^|A|",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q12",
+      "subject": "Engineering Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q12",
+      "year": 2022,
+      "prompt": "Which of the following propositional logic formulas are TAUTOLOGIES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "((P → Q) ∧ P) → Q"
+        },
+        {
+          "id": "B",
+          "text": "(P → Q) ↔ (¬Q → ¬P)"
+        },
+        {
+          "id": "C",
+          "text": "(P → Q) → (Q → P)"
+        },
+        {
+          "id": "D",
+          "text": "P → (Q → P)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Modus Ponens (A), Contrapositive equivalence (B), and Weakening P → (Q → P) (D) are valid tautologies. Converse implication (C) fails when P = False and Q = True.",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Propositional & First-Order Logic Structural Properties",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q13",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q13",
+      "year": 2022,
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(2x) / (8x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "8/2"
+        },
+        {
+          "id": "C",
+          "text": "2/8"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By L'Hôpital's rule, (2 cos(2x)) / 8 evaluated at x=0 equals 2/8.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 2/8."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Both numerator and denominator vanish at the same linear rate.",
+        "B": "Incorrect: Inverts numerator and denominator coefficients.",
+        "C": "Correct: By L'Hôpital's rule, limit is 2/8.",
+        "D": "Incorrect: Ignores the inner scaling factors a and b."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q14",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q14",
+      "year": 2022,
+      "prompt": "A simple undirected 3-regular graph has 28 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "84"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By the Handshaking Lemma, |E| = (28 × 3) / 2 = 42.",
+      "steps": [
+        "2|E| = 28 × 3 ⇒ |E| = 42."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to divide the degree sum by 2.",
+        "B": "Incorrect: Off-by-one miscalculation.",
+        "C": "Incorrect: Overcounts edges.",
+        "D": "Correct: (28 × 3) / 2 = 42."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q15",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q15",
+      "year": 2022,
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 4, -4, and 2. What is the determinant of the matrix (M + 3I)?",
+      "correctAnswer": {
+        "min": -35,
+        "max": -35,
+        "exact": -35
+      },
+      "solution": "Eigenvalues of M + 3I are λ_i + 3, namely 7, -1, and 5. Determinant = (7) × (-1) × (5) = -35.",
+      "steps": [
+        "If λ is an eigenvalue of M, then λ + 3 is an eigenvalue of M + 3I.",
+        "Shifted eigenvalues: 7, -1, 5.",
+        "Determinant equals the product of eigenvalues: (7)(-1)(5) = -35."
+      ],
+      "keyConcept": "Eigenvalue Shift Theorem: det(M + cI) = Π(λ_i + c)",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q16",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q16",
+      "year": 2022,
+      "prompt": "A connected simple planar graph G has 34 vertices and 46 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Using Euler's formula F = E - V + 2 = 46 - 34 + 2 = 14.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 34, E = 46.",
+        "F = 14."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "B": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "C": "Incorrect: Omits the unbounded exterior face.",
+        "D": "Correct: F = 46 - 34 + 2 = 14."
+      },
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q17",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q17",
+      "year": 2022,
+      "prompt": "A random variable X follows a Binomial distribution B(n = 4, p = 3/5). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.67"
+        },
+        {
+          "id": "B",
+          "text": "1.6"
+        },
+        {
+          "id": "C",
+          "text": "2.4"
+        },
+        {
+          "id": "D",
+          "text": "0.96"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "E[X] = np = 4 × (3/5) = 2.4.",
+      "steps": [
+        "E[X] = n · p = 2.4."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial.",
+        "B": "Incorrect: Computes n(1-p) instead of np.",
+        "C": "Correct: E[X] = np = 2.4.",
+        "D": "Incorrect: This is the variance np(1-p), not the expectation."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q18",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q18",
+      "year": 2022,
+      "prompt": "A synchronous MOD-12 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum flip-flops = 4; unused states = 4.",
+      "steps": [
+        "2^4 = 16 ≥ 12."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Incorrect: Does not apply the 2^k state bound.",
+        "B": "Correct: 2^4 - 12 = 4.",
+        "C": "Incorrect: Exceeds the minimum exact value by 1.",
+        "D": "Incorrect: Insufficient state count."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q19",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits (MUX)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q19",
+      "year": 2022,
+      "prompt": "Any arbitrary 6-variable Boolean function f(x1, ..., x6) can ALWAYS be implemented using a single N:1 multiplexer (with 5 select lines and at most one inverter for the remaining variable). What is the minimum value of N?",
+      "correctAnswer": {
+        "min": 32,
+        "max": 32,
+        "exact": 32
+      },
+      "solution": "With 5 variables connected to select lines, the MUX has 2^(5) = 32 data inputs, each fed by {0, 1, x_6, x_6'}.",
+      "steps": [
+        "An N:1 MUX with s select lines (N = 2^s) can implement any (s + 1)-variable Boolean function.",
+        "Here s + 1 = 6 ⇒ s = 5 ⇒ N = 2^5 = 32."
+      ],
+      "keyConcept": "Universal Logic Implementation with 2^(n-1):1 Multiplexer",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q20",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Logic Gates",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q20",
+      "year": 2022,
+      "prompt": "Which of the following sets of logic gates are FUNCTIONALLY COMPLETE (capable of realizing every Boolean function)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{ NAND }"
+        },
+        {
+          "id": "B",
+          "text": "{ NOR }"
+        },
+        {
+          "id": "C",
+          "text": "{ AND, OR }"
+        },
+        {
+          "id": "D",
+          "text": "{ XOR, AND, Constant 1 }"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "NAND (A) and NOR (B) are universal gates. {XOR, AND, 1} can synthesize NOT via (x XOR 1) and OR via De Morgan, making it functionally complete (D). {AND, OR} is monotonic and cannot produce NOT (C is false).",
+      "steps": [
+        "A & B: NAND and NOR each independently generate NOT, AND, and OR.",
+        "C: {AND, OR} preserves 0→0 and 1→1, so it cannot invert.",
+        "D: x ⊕ 1 = ¬x, and {AND, NOT} is functionally complete."
+      ],
+      "keyConcept": "Post’s Functional Completeness Theorem for Boolean Gate Sets",
+      "optionExplanations": {
+        "A": "Correct: NAND is a universal gate.",
+        "B": "Correct: NOR is a universal gate.",
+        "C": "Incorrect: Cannot construct complementation (NOT).",
+        "D": "Correct: Constant 1 + XOR creates NOT; combined with AND it is functionally complete."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q21",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q21",
+      "year": 2022,
+      "prompt": "What is the 10-bit 2's complement binary representation of the signed decimal integer -48?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1111010000"
+        },
+        {
+          "id": "B",
+          "text": "0000110000"
+        },
+        {
+          "id": "C",
+          "text": "1111001111"
+        },
+        {
+          "id": "D",
+          "text": "1000110000"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Invert all bits of +48 (0000110000) to get 1's complement (1111001111), then add 1 to obtain 1111010000.",
+      "steps": [
+        "+48 in 10-bit binary = 0000110000.",
+        "1's complement (bitwise invert) = 1111001111.",
+        "Add 1 to get 2's complement = 1111010000."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Correct: 2^10 - 48 = 976 = 1111010000₂.",
+        "B": "Incorrect: This represents +48, not -48.",
+        "C": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "D": "Incorrect: This is sign-magnitude representation, not 2’s complement."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q22",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q22",
+      "year": 2022,
+      "prompt": "A 6-stage instruction pipeline has stage latencies of 230, 100, 200, 200, 120, 130 ps respectively, with a pipeline buffer delay of 20 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.89,
+        "max": 3.95,
+        "exact": 3.92
+      },
+      "solution": "Non-pipelined time = 230 + 100 + 200 + 200 + 120 + 130 = 980 ps. Pipelined cycle = max(230, 100, 200, 200, 120, 130) + 20 = 250 ps. Speedup = 980 / 250 ≈ 3.92.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 980 ps.",
+        "T_pipelined = max(stage delays) + latch = 230 + 20 = 250 ps.",
+        "Speedup = 980 / 250 ≈ 3.92."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q23",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q23",
+      "year": 2022,
+      "prompt": "An L1 cache has a hit time of 2 ns, a hit rate of 85%, and a miss penalty of 50 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 9.45,
+        "max": 9.55,
+        "exact": 9.5
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 2 + 0.15 × 50 = 9.5 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.85 = 0.15.",
+        "AMAT = 2 + (0.15 × 50) = 9.5 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q24",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q24",
+      "year": 2022,
+      "prompt": "A pipelined processor has an ideal base CPI of 1.2. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 4 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.98,
+        "max": 2.02,
+        "exact": 2
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1.2 + 0.2 × 4 = 2.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 4 = 0.8.",
+        "Effective CPI = 1.2 + 0.8 = 2."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q25",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Pipeline Hazards & DMA",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q25",
+      "year": 2022,
+      "prompt": "Which of the following statements regarding CPU pipelining and I/O transfers are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operand forwarding (bypassing) can eliminate all RAW stalls caused by a load-use hazard in a classic 5-stage RISC pipeline."
+        },
+        {
+          "id": "B",
+          "text": "Register renaming eliminates WAR (anti-dependency) and WAW (output dependency) hazards."
+        },
+        {
+          "id": "C",
+          "text": "DMA (Direct Memory Access) reduces CPU intervention during bulk block transfers between I/O devices and main memory."
+        },
+        {
+          "id": "D",
+          "text": "A write-back cache requires a dirty bit per cache line to track modified blocks."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Load-use hazards still require 1 bubble even with forwarding in a classic 5-stage pipeline because data is only ready after MEM (A is false). Register renaming removes false dependencies WAR/WAW (B). DMA offloads bulk data movement from CPU (C). Write-back caches use dirty bits to avoid writing unmodified blocks on eviction (D).",
+      "steps": [
+        "A: False — Load produces data at end of MEM stage, whereas next instruction needs it at start of EX ⇒ 1 stall cycle unavoidable without scheduling.",
+        "B, C, D: Standard true architectural principles."
+      ],
+      "keyConcept": "Pipeline Hazards, Register Renaming, DMA, and Write-Back Cache Policies",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q26",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q26",
+      "year": 2022,
+      "prompt": "A byte-addressable system with a 40-bit physical address space uses a 16 KB 8-way set-associative cache with 128-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 bits"
+        },
+        {
+          "id": "B",
+          "text": "29 bits"
+        },
+        {
+          "id": "C",
+          "text": "4 bits"
+        },
+        {
+          "id": "D",
+          "text": "26 bits"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Tag bits = 40 - 4 - 7 = 29.",
+      "steps": [
+        "Tag = 40 - 4 (index) - 7 (offset) = 29 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to subtract block offset bits.",
+        "B": "Correct: 40 - 4 - 7 = 29 bits.",
+        "C": "Incorrect: This is the number of set index bits, not tag bits.",
+        "D": "Incorrect: Ignores associativity when computing set index bits."
+      },
+      "questionNumber": 26,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q27",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q27",
+      "year": 2022,
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 30 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 61,
+        "max": 61,
+        "exact": 61
+      },
+      "solution": "In any full binary tree, L = I + 1 = 31 leaves, and total nodes = I + L = 2I + 1 = 61.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 31.",
+        "Total nodes = I + L = 30 + 31 = 61."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 27,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q28",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q28",
+      "year": 2022,
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"2 4 2 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Postfix \"2 4 2 * + 2 *\" evaluates to (2 + 4×2) × 2 = 20.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 20."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Correct: (2 + 4×2) × 2 = 20.",
+        "B": "Incorrect: Arithmetic error in final multiplication.",
+        "C": "Incorrect: Does not multiply a by d.",
+        "D": "Incorrect: Evaluates (a + b) before b * c."
+      },
+      "questionNumber": 28,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q29",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q29",
+      "year": 2022,
+      "prompt": "A 2D array A[8][12] (0-indexed) is stored in row-major order starting at base address 2000. If each element occupies 8 bytes, what is the memory address of A[2][7]?",
+      "correctAnswer": {
+        "min": 2248,
+        "max": 2248,
+        "exact": 2248
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 2000 + (2 × 12 + 7) × 8 = 2000 + 248 = 2248.",
+      "steps": [
+        "Elements preceding A[2][7] in row-major order = 2 × 12 + 7 = 31.",
+        "Byte offset = 31 × 8 = 248.",
+        "Address = 2000 + 248 = 2248."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 29,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q30",
+      "subject": "Programming and Data Structures",
+      "topic": "Binary Search Trees & Heaps",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q30",
+      "year": 2022,
+      "prompt": "Which of the following statements about Binary Search Trees (BSTs) and Binary Heaps are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of any valid BST visits keys in non-decreasing sorted order."
+        },
+        {
+          "id": "B",
+          "text": "Finding the minimum element in a binary max-heap with n elements requires Ω(n) time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "Preorder and Postorder traversals uniquely determine any arbitrary binary tree with distinct keys."
+        },
+        {
+          "id": "D",
+          "text": "A single circular linked list with a tail pointer supports O(1) enqueue and O(1) dequeue for a FIFO queue."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Inorder of a BST yields sorted order (A). In a max-heap, the minimum can be at any of the ceil(n/2) leaves ⇒ Ω(n) (B). Preorder+Postorder only uniquely identify FULL binary trees, not arbitrary binary trees (C is false). Circular linked list with tail pointer accesses both head (tail->next) and tail in O(1) (D).",
+      "steps": [
+        "A: BST invariant left ≤ root ≤ right ensures sorted inorder traversal.",
+        "B: Max-heap guarantees no ordering among leaves, requiring scanning all ceil(n/2) leaves.",
+        "C: Counterexample — a 2-node tree with root A and single child B (left vs right) shares preorder AB and postorder BA.",
+        "D: Tail pointer gives O(1) insertion at rear and O(1) deletion at tail->next (front)."
+      ],
+      "keyConcept": "BST Traversals, Heap Extremal Search, and Linked List Queue Complexity",
+      "questionNumber": 30,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q31",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q31",
+      "year": 2022,
+      "prompt": "What integer value does the following C function return when invoked as compute(6)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 2);\n}",
+      "correctAnswer": {
+        "min": 12,
+        "max": 12,
+        "exact": 12
+      },
+      "solution": "The recursive calls sum terms starting at 6 decreasing by 2 until ≤ 0, totaling 12.",
+      "steps": [
+        "Trace recursive arguments from 6 down by 2 while > 0.",
+        "Add returned values: total = 12."
+      ],
+      "keyConcept": "Linear Recursion Call Stack Evaluation",
+      "questionNumber": 31,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q32",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q32",
+      "year": 2022,
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 37 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 38,
+        "max": 38,
+        "exact": 38
+      },
+      "solution": "In any full binary tree, L = I + 1 = 38 leaves, and total nodes = I + L = 2I + 1 = 75.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 38.",
+        "Therefore L = 38."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 32,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q33",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q33",
+      "year": 2022,
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 2 5 * + 4 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "72"
+        },
+        {
+          "id": "B",
+          "text": "180"
+        },
+        {
+          "id": "C",
+          "text": "47"
+        },
+        {
+          "id": "D",
+          "text": "68"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Postfix \"7 2 5 * + 4 *\" evaluates to (7 + 2×5) × 4 = 68.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 68."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Arithmetic error in final multiplication.",
+        "B": "Incorrect: Evaluates (a + b) before b * c.",
+        "C": "Incorrect: Does not multiply a by d.",
+        "D": "Correct: (7 + 2×5) × 4 = 68."
+      },
+      "questionNumber": 33,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q34",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q34",
+      "year": 2022,
+      "prompt": "In a sorted array of 16 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(16)) + 1 = 4 + 1 = 5.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 4 + 1 = 5."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 34,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q35",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & NP-Completeness",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q35",
+      "year": 2022,
+      "prompt": "Which of the following statements about graph algorithms and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dijkstra’s algorithm with a binary heap runs in O((V + E) log V) time for graphs with non-negative edge weights."
+        },
+        {
+          "id": "B",
+          "text": "Bellman-Ford algorithm can detect negative-weight cycles reachable from the source vertex."
+        },
+        {
+          "id": "C",
+          "text": "Every problem in NP can be solved in polynomial time if P = NP."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always computes correct shortest paths when negative edge weights exist (even without negative cycles)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Dijkstra’s binary heap complexity is O((V+E) log V) for non-negative weights (A). Bellman-Ford detects reachable negative cycles on the V-th relaxation pass (B). If P = NP, every NP problem has a polynomial-time algorithm (C). Dijkstra fails on negative edges even without cycles (D is false).",
+      "steps": [
+        "A, B, C are foundational theorems in CLRS.",
+        "D is false because greedy extraction of minimum tentative distance breaks when a future negative edge reduces a finalized vertex distance."
+      ],
+      "keyConcept": "Shortest Path Algorithms & P vs NP",
+      "questionNumber": 35,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q36",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q36",
+      "year": 2022,
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 9T(n/3) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "n^(log_3 9) = n² matches f(n) = n² (Case 2). Therefore T(n) = Θ(n² log n).",
+      "steps": [
+        "Identify a = 9, b = 3, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_3 9) = n² matches f(n) = n² (Case 2). ⇒ T(n) = Θ(n² log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Underestimates recursion tree work.",
+        "B": "Incorrect: Does not match critical exponent comparison.",
+        "C": "Correct: n^(log_3 9) = n² matches f(n) = n² (Case 2).",
+        "D": "Incorrect: Does not match Master Theorem case."
+      },
+      "questionNumber": 36,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q37",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q37",
+      "year": 2022,
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 40?",
+      "correctAnswer": {
+        "min": 200,
+        "max": 200,
+        "exact": 200
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 40 in descending ratio order yields maximum profit = 200.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 40.",
+        "Total maximum profit = 200."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 37,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q38",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q38",
+      "year": 2022,
+      "prompt": "Characters appear in a message with frequencies {10, 15, 20, 25, 30} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 225,
+        "max": 225,
+        "exact": 225
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 225 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 225 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights",
+      "questionNumber": 38,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q39",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q39",
+      "year": 2022,
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 20?",
+      "correctAnswer": {
+        "min": 110,
+        "max": 110,
+        "exact": 110
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 20 in descending ratio order yields maximum profit = 110.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 20.",
+        "Total maximum profit = 110."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 39,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q40",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q40",
+      "year": 2022,
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 64,
+        "max": 64,
+        "exact": 64
+      },
+      "solution": "Each of the 3 positions can independently choose any of 4 symbols ⇒ 4^3 = 64.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 4^3 = 64."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 40,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q41",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q41",
+      "year": 2022,
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 3 modulo 4 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 3} modulo 4 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 4 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 4 for r ∈ {0, ..., 3}.",
+        "All 4 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 4."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 41,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q42",
+      "subject": "Theory of Computation",
+      "topic": "Chomsky Hierarchy & Languages",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q42",
+      "year": 2022,
+      "prompt": "Classify the language L = { a^n b^n c^n | n ≥ 0 } into the TIGHTEST (most restrictive) class in the Chomsky Hierarchy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Context-Free but not Regular"
+        },
+        {
+          "id": "B",
+          "text": "Regular"
+        },
+        {
+          "id": "C",
+          "text": "Context-Sensitive but not Context-Free"
+        },
+        {
+          "id": "D",
+          "text": "Recursively Enumerable but not Recursive"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Requires matching three unbounded counts; fails Pumping Lemma for CFLs. Thus the tightest class is Context-Sensitive but not Context-Free.",
+      "steps": [
+        "Test against DFA, PDA, and LBA capabilities.",
+        "Tightest class: Context-Sensitive but not Context-Free."
+      ],
+      "keyConcept": "Chomsky Hierarchy: Regular ⊂ DCFL ⊂ CFL ⊂ CSL ⊂ Recursive ⊂ RE",
+      "optionExplanations": {
+        "A": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "B": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "C": "Correct: Requires matching three unbounded counts; fails Pumping Lemma for CFLs.",
+        "D": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }."
+      },
+      "questionNumber": 42,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q43",
+      "subject": "Theory of Computation",
+      "topic": "Closure Properties",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q43",
+      "year": 2022,
+      "prompt": "Which of the following closure properties hold for the class of Context-Free Languages (CFLs)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed under Union"
+        },
+        {
+          "id": "B",
+          "text": "Closed under Intersection with a Regular Language"
+        },
+        {
+          "id": "C",
+          "text": "Closed under Complement"
+        },
+        {
+          "id": "D",
+          "text": "Closed under Kleene Star (*)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "CFLs are closed under Union (A), Concatenation, Kleene Star (D), and Intersection with Regular Languages (B). CFLs are NOT closed under general intersection or complement (C is false).",
+      "steps": [
+        "Union & Kleene Star: Simple CFG start-symbol constructions.",
+        "Intersection with Regular: Product construction of PDA and DFA.",
+        "Complement: Not closed (since union + complement would imply intersection closure, contradicting {a^n b^n c^n} = {a^n b^n c^*} ∩ {a^* b^n c^n})."
+      ],
+      "keyConcept": "CFL Closure Table: Closed under {∪, ·, *, ∩ Regular}, Not Closed under {∩, Complement}",
+      "questionNumber": 43,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q44",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q44",
+      "year": 2022,
+      "prompt": "Over an alphabet Σ of size |Σ| = 4, how many distinct strings of length exactly 5 exist in Σ*?",
+      "correctAnswer": {
+        "min": 1024,
+        "max": 1024,
+        "exact": 1024
+      },
+      "solution": "Each of the 5 positions can independently choose any of 4 symbols ⇒ 4^5 = 1024.",
+      "steps": [
+        "|Σ^5| = |Σ|^5 = 4^5 = 1024."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 44,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q45",
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q45",
+      "year": 2022,
+      "prompt": "How many lexical tokens are generated by a standard C lexical analyzer for the following single line of C code?",
+      "codeBlock": "int x = a + b * 2;",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "The exact token sequence is: int, x, =, a, +, b, *, 2, ; — a total of 9 tokens (maximal munch combines multi-character operators like >=, ++, += into single tokens).",
+      "steps": [
+        "Apply maximal munch rule (longest match) to scan left-to-right.",
+        "Tokens: [int, x, =, a, +, b, *, 2, ;].",
+        "Total token count = 9."
+      ],
+      "keyConcept": "Lexical Analysis & Maximal Munch Tokenization",
+      "questionNumber": 45,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q46",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis (LL & LR Parsing)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q46",
+      "year": 2022,
+      "prompt": "A context-free grammar with left recursion (e.g., E → E + T | T) CANNOT be parsed directly by which parser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CLR(1) Parser"
+        },
+        {
+          "id": "B",
+          "text": "SLR(1) Parser"
+        },
+        {
+          "id": "C",
+          "text": "LL(1) Top-Down Predictive Parser"
+        },
+        {
+          "id": "D",
+          "text": "LALR(1) Parser"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+      "steps": [
+        "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently."
+      ],
+      "keyConcept": "FIRST/FOLLOW Sets & Top-Down vs Bottom-Up Parsing Capabilities",
+      "optionExplanations": {
+        "A": "Incorrect: CLR(1) handles left-recursive grammars without issue.",
+        "B": "Incorrect: Bottom-up LR parsers handle left recursion naturally.",
+        "C": "Correct: Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+        "D": "Incorrect: LALR(1) supports left-recursive grammars."
+      },
+      "questionNumber": 46,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q47",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q47",
+      "year": 2022,
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 4 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 4.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 4."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 47,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q48",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation & Runtime",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q48",
+      "year": 2022,
+      "prompt": "Which of the following statements about Syntax-Directed Definitions (SDDs) and compiler optimizations are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every S-attributed SDD is also an L-attributed SDD."
+        },
+        {
+          "id": "B",
+          "text": "An S-attributed SDD uses only synthesized attributes and can be evaluated bottom-up during LR parsing."
+        },
+        {
+          "id": "C",
+          "text": "Dead-code elimination removes statements whose computed values are never used along any subsequent execution path."
+        },
+        {
+          "id": "D",
+          "text": "Static Single Assignment (SSA) form allows a variable name to be assigned multiple times inside the same basic block."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "S-attributed SDDs use strictly synthesized attributes (B), which is a special case of L-attributed SDDs (A). Dead-code elimination removes unreachable or unused assignments (C). SSA mandates every variable is assigned EXACTLY ONCE statically (D is false).",
+      "steps": [
+        "A & B: S-attributed ⊂ L-attributed; synthesized attributes align with bottom-up reductions.",
+        "C: Standard definition of dead-code elimination.",
+        "D: False — SSA requires single static definition per variable version using φ-functions at join points."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed SDDs, SSA Form, and Code Optimization",
+      "questionNumber": 48,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q49",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q49",
+      "year": 2022,
+      "prompt": "A counting semaphore S is initialized to 18. Subsequently, 11 wait (P) operations and 12 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 19,
+        "max": 19,
+        "exact": 19
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 18 - 11 + 12 = 19.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 18 − 11 + 12 = 19."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 49,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q50",
+      "subject": "Operating Systems",
+      "topic": "Processes, Threads & Scheduling",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q50",
+      "year": 2022,
+      "prompt": "Which of the following resources are SHARED among user-level or kernel-level threads belonging to the SAME process?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heap memory and global/static variables"
+        },
+        {
+          "id": "B",
+          "text": "Open file descriptors"
+        },
+        {
+          "id": "C",
+          "text": "CPU register set and Program Counter (PC)"
+        },
+        {
+          "id": "D",
+          "text": "Address space code (text) segment"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Threads within a process share the code segment (D), data/heap (A), and open file descriptors (B), while each thread maintains its own private stack, register state, and Program Counter (C is false).",
+      "steps": [
+        "Shared across sibling threads: Text, Data, Heap, Open files, Signals.",
+        "Private per thread: Stack, Registers, Program Counter, Thread ID."
+      ],
+      "keyConcept": "Thread Context vs. Process Address Space Sharing",
+      "questionNumber": 50,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q51",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q51",
+      "year": 2022,
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 20 ns, main memory access time of 150 ns, and TLB hit ratio of 80%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 199.9,
+        "max": 200.1,
+        "exact": 200
+      },
+      "solution": "EMAT = 0.8×(20+150) + 0.20×(20+300) = 200 ns.",
+      "steps": [
+        "TLB Hit cost = 20 + 150 = 170 ns (probability 0.8).",
+        "TLB Miss cost = 20 + 2×150 = 320 ns (probability 0.20).",
+        "EMAT = 200 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 51,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q52",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q52",
+      "year": 2022,
+      "prompt": "A processor uses a 40-bit virtual address space, 8 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Offset = 13 bits ⇒ VPN = 27 bits. Each page holds 8KB / 4B = 2^11 entries. Levels = ceil(27 / 11) = 3.",
+      "steps": [
+        "Page offset bits = log2(8 KB) = 13.",
+        "VPN bits = 40 − 13 = 27.",
+        "Bits indexed per level = 13 − log2(4) = 11.",
+        "Levels = ceil(27 / 11) = 3."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 52,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q53",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q53",
+      "year": 2022,
+      "prompt": "A system has 5 concurrent processes, each requiring at most 4 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum resources = 5 × (4 - 1) + 1 = 16.",
+      "steps": [
+        "R_min = 5 × 3 + 1 = 16."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Does not account for per-process holdings.",
+        "B": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "C": "Correct: 5 × (4 - 1) + 1 = 16.",
+        "D": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock."
+      },
+      "questionNumber": 53,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q54",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q54",
+      "year": 2022,
+      "prompt": "A counting semaphore S is initialized to 17. Subsequently, 20 wait (P) operations and 9 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 17 - 20 + 9 = 6.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 17 − 20 + 9 = 6."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 54,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q55",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Transactions",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q55",
+      "year": 2022,
+      "prompt": "A relation R(A, B, C, D) is decomposed into R1(A, B, C) and R2(C, D). Which functional dependency is SUFFICIENT to guarantee that this decomposition is lossless-join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B → A"
+        },
+        {
+          "id": "B",
+          "text": "C → D"
+        },
+        {
+          "id": "C",
+          "text": "A → B"
+        },
+        {
+          "id": "D",
+          "text": "D → C"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+      "steps": [
+        "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      ],
+      "keyConcept": "Lossless Decomposition & SQL Isolation Anomalies",
+      "optionExplanations": {
+        "A": "Incorrect: Does not involve the intersection attribute C.",
+        "B": "Correct: For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+        "C": "Incorrect: A is not the common attribute (R1 ∩ R2 = {C}).",
+        "D": "Incorrect: Requires C to be a superkey of R1 or R2, not D → C."
+      },
+      "questionNumber": 55,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q56",
+      "subject": "Databases / DBMS",
+      "topic": "Concurrency Control & Normal Forms",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q56",
+      "year": 2022,
+      "prompt": "Which of the following statements about Relational Database Design and Concurrency Control are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every relation in BCNF is guaranteed to be in 3NF."
+        },
+        {
+          "id": "B",
+          "text": "Every relation can be decomposed into BCNF such that the decomposition is ALWAYS both lossless-join and dependency-preserving."
+        },
+        {
+          "id": "C",
+          "text": "Strict Two-Phase Locking (Strict 2PL) guarantees both conflict serializability and cascadeless schedules."
+        },
+        {
+          "id": "D",
+          "text": "Every conflict-serializable schedule is also view-serializable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "BCNF ⊂ 3NF (A). BCNF guarantees lossless-join decomposition but NOT always dependency preservation (B is false; 3NF guarantees both). Strict 2PL ensures conflict serializability and strictness/cascadelessness (C). Conflict serializable ⊂ View serializable (D).",
+      "steps": [
+        "A: BCNF is strictly stronger than 3NF.",
+        "B: Counterexample R(A,B,C) with {AB→C, C→B} has no dependency-preserving BCNF decomposition.",
+        "C & D: Standard database concurrency theorems."
+      ],
+      "keyConcept": "Normal Form Hierarchy & Serializability Inclusions",
+      "questionNumber": 56,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q57",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q57",
+      "year": 2022,
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 1024-byte disk block. Each search key is 12 bytes and each block pointer is 4 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 64,
+        "max": 64,
+        "exact": 64
+      },
+      "solution": "p·4 + (p - 1)·12 ≤ 1024 ⇒ p·16 ≤ 1036 ⇒ p = floor(1036 / 16) = 64.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "4p + 12(p − 1) ≤ 1024 ⇒ 16p ≤ 1036.",
+        "p = floor(1036 / 16) = 64."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 57,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q58",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q58",
+      "year": 2022,
+      "prompt": "Relation R has 10 tuples and Relation S has 7 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 70 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 10 × 7 = 70."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 70 tuples.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "D": "Incorrect: Adds tuple counts instead of multiplying."
+      },
+      "questionNumber": 58,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q59",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q59",
+      "year": 2022,
+      "prompt": "Relation R has 7 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 35,
+        "max": 35,
+        "exact": 35
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 7 × 5 = 35 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 7 × 5 = 35."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product",
+      "questionNumber": 59,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q60",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q60",
+      "year": 2022,
+      "prompt": "Relation R has 11 tuples and Relation S has 6 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "66"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 66 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 11 × 6 = 66."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 66 tuples.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 60,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q61",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q61",
+      "year": 2022,
+      "prompt": "A network block 172.16.0.0/23 is partitioned into 2 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 254,
+        "max": 254,
+        "exact": 254
+      },
+      "solution": "Borrowing log2(2) = 1 bits yields /24 subnets with 8 host bits each. Usable hosts = 2^8 - 2 = 254.",
+      "steps": [
+        "New prefix length = 23 + 1 = /24.",
+        "Host bits = 32 − 24 = 8.",
+        "Usable hosts = 2^8 − 2 = 254."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 61,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q62",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q62",
+      "year": 2022,
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 4 ms and a one-way propagation delay T_p = 2 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 2/4 = 0.5. 100% utilization requires W ≥ 1 + 2a = 1 + 1 = 2.",
+      "steps": [
+        "a = T_p / T_t = 2 / 4 = 0.5.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 2."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 62,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q63",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q63",
+      "year": 2022,
+      "prompt": "An IPv4 datagram of total length 4000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 4000 - 20 = 3980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(3980 / 1480) = 3.",
+      "steps": [
+        "Original IP payload = 4000 − 20 = 3980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(3980 / 1480) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 63,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q64",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q64",
+      "year": 2022,
+      "prompt": "A CSMA/CD LAN operates at 10 Mbps with a maximum one-way propagation delay of 20 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 50,
+        "max": 50,
+        "exact": 50
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (20×10^-6 s) × (10×10^6 bps) = 400 bits = 50 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 20 μs × 10 Mbps = 400 bits.",
+        "Convert to bytes: 400 / 8 = 50 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 64,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "pyq-full-2022::q65",
+      "subject": "Computer Networks",
+      "topic": "TCP, UDP & Application Protocols",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q65",
+      "year": 2022,
+      "prompt": "Which of the following statements about Internet transport and application layer protocols are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TCP uses a 3-way handshake (SYN, SYN-ACK, ACK) for connection establishment."
+        },
+        {
+          "id": "B",
+          "text": "UDP provides congestion control and guaranteed in-order packet delivery."
+        },
+        {
+          "id": "C",
+          "text": "DNS queries typically use UDP port 53 for standard lookups and TCP port 53 for zone transfers or large responses."
+        },
+        {
+          "id": "D",
+          "text": "HTTP/1.1 uses persistent TCP connections by default."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "TCP uses SYN/SYN-ACK/ACK handshake (A). UDP is connectionless with no congestion control or ordering guarantees (B is false). DNS uses UDP/TCP 53 (C), and HTTP/1.1 defaults to keep-alive persistent connections (D).",
+      "steps": [
+        "A, C, D are standard RFC specifications for TCP, DNS, and HTTP/1.1.",
+        "B is false: UDP is best-effort and stateless."
+      ],
+      "keyConcept": "Transport & Application Layer Protocol Characteristics",
+      "questionNumber": 65,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

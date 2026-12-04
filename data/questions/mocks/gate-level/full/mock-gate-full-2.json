@@ -1,0 +1,2398 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-gate-full-2",
+    "title": "GATE Level Full-Length Mock Test 2",
+    "shortTitle": "GATE Level Full Mock 2",
+    "category": "mock_full",
+    "difficulty": "GATE Level",
+    "subject": "All Subjects",
+    "totalQuestions": 65,
+    "maxMarks": 100,
+    "durationMinutes": 180,
+    "recommended": false,
+    "description": "Exam-standard 65-question, 100-mark GATE CS & IT mock modeled on IIT question complexity, marking scheme, and section pacing.",
+    "sections": [
+      {
+        "name": "General Aptitude",
+        "questionCount": 10,
+        "maxMarks": 15,
+        "startIndex": 0,
+        "endIndex": 9
+      },
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 55,
+        "maxMarks": 85,
+        "startIndex": 10,
+        "endIndex": 64
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-gate-full-2::q1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "The price of a workstation is first increased by 20% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5% decrease"
+        },
+        {
+          "id": "B",
+          "text": "+45% increase"
+        },
+        {
+          "id": "C",
+          "text": "15% decrease"
+        },
+        {
+          "id": "D",
+          "text": "10% decrease"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Net change = 20 - 25 - (20×25)/100 = -10%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 10% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "B": "Incorrect: Adds instead of applying a discount.",
+        "C": "Incorrect: Arithmetic miscalculation.",
+        "D": "Correct: Net change = 20 - 25 - (20×25)/100 = -10%."
+      },
+      "questionNumber": 1,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q2",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 80 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 53.28,
+        "max": 53.38,
+        "exact": 53.33
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 80) / (40 + 80) = 53.33 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/80.",
+        "Average speed = 2D / (D/40 + D/80) = 2(40)(80) / (40+80) ≈ 53.33 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 2,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q3",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Choose the word CLOSEST in meaning to \"PRAGMATIC\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fanciful"
+        },
+        {
+          "id": "B",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "C",
+          "text": "Arbitrary"
+        },
+        {
+          "id": "D",
+          "text": "Practical"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+      "steps": [
+        "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Fanciful means over-imaginative and unrealistic.",
+        "B": "Incorrect: Dogmatic means rigidly adhering to unproven doctrine.",
+        "C": "Incorrect: Arbitrary means based on random choice.",
+        "D": "Correct: Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      },
+      "questionNumber": 3,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q4",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 2, 7, 14, 23, 34, ___",
+      "correctAnswer": {
+        "min": 47,
+        "max": 47,
+        "exact": 47
+      },
+      "solution": "Consecutive differences are 5, 7, 9, 11 (increasing by +2 each step). Next difference = 13, so next term = 34 + 13 = 47.",
+      "steps": [
+        "Compute first differences: 5, 7, 9, 11.",
+        "Second difference is constant (+2), so next increment is 13.",
+        "Next term = 34 + 13 = 47."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 4,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q5",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 2 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 times"
+        },
+        {
+          "id": "B",
+          "text": "4 times"
+        },
+        {
+          "id": "C",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "D",
+          "text": "2 times"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "V_new = π(2r)²h = 4·πr²h = 4·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 2r multiplies volume by 2² = 4."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "B": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 2² = 4 times.",
+        "C": "Incorrect: Exact computed value appears among the options.",
+        "D": "Incorrect: Volume depends on r², not linearly on r."
+      },
+      "questionNumber": 5,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q6",
+      "questionNumber": 6,
+      "section": "General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Analytical & Quantitative Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "What is the acute angle (in degrees) between the hour hand and the minute hand of a standard analog clock at 3:20? (Enter an exact number)",
+      "correctAnswer": {
+        "min": 20,
+        "max": 20,
+        "exact": 20
+      },
+      "solution": "Angle = |30H − 5.5M| = |30(3) − 5.5(20)| = |90 − 110| = 20 degrees.",
+      "steps": [
+        "Minute hand at 20 min = 20 × 6° = 120°.",
+        "Hour hand at 3:20 = 3 × 30° + 20 × 0.5° = 100°.",
+        "Acute angle = |120° − 100°| = 20°."
+      ],
+      "keyConcept": "Clock Hand Angle Formula: θ = |30H − 5.5M|"
+    },
+    {
+      "id": "mock-gate-full-2::q7",
+      "questionNumber": 7,
+      "section": "General Aptitude",
+      "subject": "General Aptitude",
+      "topic": "Combinatorics & Probability",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "In how many distinct ways can 6 identical gold coins be distributed among 4 distinct boxes such that every box receives AT LEAST one coin?",
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "exact": 10
+      },
+      "solution": "Stars-and-bars with positive integer constraint x1 + x2 + x3 + x4 = 6 (x_i ≥ 1): C(6 − 1, 4 − 1) = C(5, 3) = 10.",
+      "steps": [
+        "Place 1 coin in each of the 4 boxes first; 2 identical coins remain.",
+        "Distribute remaining 2 coins freely among 4 boxes: C(2 + 4 − 1, 4 − 1) = C(5, 3) = 10."
+      ],
+      "keyConcept": "Stars and Bars (Positive Integer Compositions): C(n − 1, k − 1)"
+    },
+    {
+      "id": "mock-gate-full-2::q8",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Choose the grammatically correct sentence to complete the academic statement: \"Neither the teaching assistants nor the chief invigilator ____ aware of the timetable revision.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "were"
+        },
+        {
+          "id": "B",
+          "text": "was"
+        },
+        {
+          "id": "C",
+          "text": "have been"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+      "steps": [
+        "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: With \"neither...nor\", the verb agrees with the nearer subject (\"chief invigilator\", singular).",
+        "B": "Correct: Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+        "C": "Incorrect: Plural auxiliary disagrees with \"chief invigilator\".",
+        "D": "Incorrect: Plural verb does not agree with singular nearer subject."
+      },
+      "questionNumber": 8,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q9",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Find the next term in the following numerical sequence: 3, 8, 15, 24, 35, ___",
+      "correctAnswer": {
+        "min": 48,
+        "max": 48,
+        "exact": 48
+      },
+      "solution": "Consecutive differences are 5, 7, 9, 11 (increasing by +2 each step). Next difference = 13, so next term = 35 + 13 = 48.",
+      "steps": [
+        "Compute first differences: 5, 7, 9, 11.",
+        "Second difference is constant (+2), so next increment is 13.",
+        "Next term = 35 + 13 = 48."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 9,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q10",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 3 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 times"
+        },
+        {
+          "id": "B",
+          "text": "27 times"
+        },
+        {
+          "id": "C",
+          "text": "9 times"
+        },
+        {
+          "id": "D",
+          "text": "3 times"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "V_new = π(3r)²h = 9·πr²h = 9·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 3r multiplies volume by 3² = 9."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Confuses 2r with r².",
+        "B": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "C": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 3² = 9 times.",
+        "D": "Incorrect: Volume depends on r², not linearly on r."
+      },
+      "questionNumber": 10,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-gate-full-2::q11",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Let |A| = 4 and |B| = 2. How many distinct functions f: A → B exist from set A to set B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Exact count = 16.",
+      "steps": [
+        "Apply standard set-theoretic counting formula to get 16."
+      ],
+      "keyConcept": "Functions Count = |B|^|A|",
+      "optionExplanations": {
+        "A": "Incorrect: Computes Cartesian product size |A × B| rather than total mappings/subsets.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Incorrect: Doubles the exact combinatorial count.",
+        "D": "Correct: 2^4 = 16."
+      },
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q12",
+      "subject": "Engineering Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following propositional logic formulas are TAUTOLOGIES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "((P → Q) ∧ P) → Q"
+        },
+        {
+          "id": "B",
+          "text": "(P → Q) ↔ (¬Q → ¬P)"
+        },
+        {
+          "id": "C",
+          "text": "(P → Q) → (Q → P)"
+        },
+        {
+          "id": "D",
+          "text": "P → (Q → P)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Modus Ponens (A), Contrapositive equivalence (B), and Weakening P → (Q → P) (D) are valid tautologies. Converse implication (C) fails when P = False and Q = True.",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Propositional & First-Order Logic Structural Properties",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q13",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(7x) / (9x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/7"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "7/9"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By L'Hôpital's rule, (7 cos(7x)) / 9 evaluated at x=0 equals 7/9.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 7/9."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Inverts numerator and denominator coefficients.",
+        "B": "Incorrect: Both numerator and denominator vanish at the same linear rate.",
+        "C": "Incorrect: Ignores the inner scaling factors a and b.",
+        "D": "Correct: By L'Hôpital's rule, limit is 7/9."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q14",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A simple undirected 4-regular graph has 18 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By the Handshaking Lemma, |E| = (18 × 4) / 2 = 36.",
+      "steps": [
+        "2|E| = 18 × 4 ⇒ |E| = 36."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Incorrect: Off-by-one miscalculation.",
+        "B": "Incorrect: Forgets to divide the degree sum by 2.",
+        "C": "Incorrect: Overcounts edges.",
+        "D": "Correct: (18 × 4) / 2 = 36."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q15",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 6, -3, and 5. What is the determinant of the matrix (M + 2I)?",
+      "correctAnswer": {
+        "min": -56,
+        "max": -56,
+        "exact": -56
+      },
+      "solution": "Eigenvalues of M + 2I are λ_i + 2, namely 8, -1, and 7. Determinant = (8) × (-1) × (7) = -56.",
+      "steps": [
+        "If λ is an eigenvalue of M, then λ + 2 is an eigenvalue of M + 2I.",
+        "Shifted eigenvalues: 8, -1, 7.",
+        "Determinant equals the product of eigenvalues: (8)(-1)(7) = -56."
+      ],
+      "keyConcept": "Eigenvalue Shift Theorem: det(M + cI) = Π(λ_i + c)",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q16",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A connected simple planar graph G has 22 vertices and 39 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Using Euler's formula F = E - V + 2 = 39 - 22 + 2 = 19.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 22, E = 39.",
+        "F = 19."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Correct: F = 39 - 22 + 2 = 19.",
+        "B": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "C": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "D": "Incorrect: Omits the unbounded exterior face."
+      },
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q17",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 4, p = 3/7). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.71"
+        },
+        {
+          "id": "B",
+          "text": "2.33"
+        },
+        {
+          "id": "C",
+          "text": "2.29"
+        },
+        {
+          "id": "D",
+          "text": "0.98"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "E[X] = np = 4 × (3/7) = 1.71.",
+      "steps": [
+        "E[X] = n · p = 1.71."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Correct: E[X] = np = 1.71.",
+        "B": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial.",
+        "C": "Incorrect: Computes n(1-p) instead of np.",
+        "D": "Incorrect: This is the variance np(1-p), not the expectation."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q18",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A synchronous MOD-100 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "correctAnswer": {
+        "min": 28,
+        "max": 28,
+        "exact": 28
+      },
+      "solution": "Minimum flip-flops k = ceil(log2(100)) = 7, providing 2^7 = 128 total states. Unused states = 128 - 100 = 28.",
+      "steps": [
+        "Find smallest k such that 2^k ≥ 100: k = 7 (since 2^7 = 128).",
+        "Unused states = 2^7 − 100 = 28."
+      ],
+      "keyConcept": "MOD-N Counter: k = ceil(log2 N) flip-flops, Unused states = 2^k - N",
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q19",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits (MUX)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Any arbitrary 4-variable Boolean function f(x1, ..., x4) can ALWAYS be implemented using a single N:1 multiplexer (with 3 select lines and at most one inverter for the remaining variable). What is the minimum value of N?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "With 3 variables connected to select lines, the MUX has 2^(3) = 8 data inputs, each fed by {0, 1, x_4, x_4'}.",
+      "steps": [
+        "An N:1 MUX with s select lines (N = 2^s) can implement any (s + 1)-variable Boolean function.",
+        "Here s + 1 = 4 ⇒ s = 3 ⇒ N = 2^3 = 8."
+      ],
+      "keyConcept": "Universal Logic Implementation with 2^(n-1):1 Multiplexer",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q20",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Logic Gates",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following sets of logic gates are FUNCTIONALLY COMPLETE (capable of realizing every Boolean function)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{ NAND }"
+        },
+        {
+          "id": "B",
+          "text": "{ NOR }"
+        },
+        {
+          "id": "C",
+          "text": "{ AND, OR }"
+        },
+        {
+          "id": "D",
+          "text": "{ XOR, AND, Constant 1 }"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "NAND (A) and NOR (B) are universal gates. {XOR, AND, 1} can synthesize NOT via (x XOR 1) and OR via De Morgan, making it functionally complete (D). {AND, OR} is monotonic and cannot produce NOT (C is false).",
+      "steps": [
+        "A & B: NAND and NOR each independently generate NOT, AND, and OR.",
+        "C: {AND, OR} preserves 0→0 and 1→1, so it cannot invert.",
+        "D: x ⊕ 1 = ¬x, and {AND, NOT} is functionally complete."
+      ],
+      "keyConcept": "Post’s Functional Completeness Theorem for Boolean Gate Sets",
+      "optionExplanations": {
+        "A": "Correct: NAND is a universal gate.",
+        "B": "Correct: NOR is a universal gate.",
+        "C": "Incorrect: Cannot construct complementation (NOT).",
+        "D": "Correct: Constant 1 + XOR creates NOT; combined with AND it is functionally complete."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q21",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "What is the 8-bit 2's complement binary representation of the signed decimal integer -64?",
+      "options": [
+        {
+          "id": "A",
+          "text": "01000000"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "10111111"
+        },
+        {
+          "id": "D",
+          "text": "11000000"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Invert all bits of +64 (01000000) to get 1's complement (10111111), then add 1 to obtain 11000000.",
+      "steps": [
+        "+64 in 8-bit binary = 01000000.",
+        "1's complement (bitwise invert) = 10111111.",
+        "Add 1 to get 2's complement = 11000000."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Incorrect: This represents +64, not -64.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "D": "Correct: 2^8 - 64 = 192 = 11000000₂."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q22",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A 4-stage instruction pipeline has stage latencies of 130, 150, 130, 130 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.35,
+        "max": 3.41,
+        "exact": 3.38
+      },
+      "solution": "Non-pipelined time = 130 + 150 + 130 + 130 = 540 ps. Pipelined cycle = max(130, 150, 130, 130) + 10 = 160 ps. Speedup = 540 / 160 ≈ 3.38.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 540 ps.",
+        "T_pipelined = max(stage delays) + latch = 150 + 10 = 160 ps.",
+        "Speedup = 540 / 160 ≈ 3.38."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q23",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "An L1 cache has a hit time of 2 ns, a hit rate of 85%, and a miss penalty of 100 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16.7 ns"
+        },
+        {
+          "id": "B",
+          "text": "17 ns"
+        },
+        {
+          "id": "C",
+          "text": "102 ns"
+        },
+        {
+          "id": "D",
+          "text": "87 ns"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "AMAT = 2 + 0.15 × 100 = 17 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 17 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Omits L1 lookup time on cache misses.",
+        "B": "Correct: 2 + 0.15 × 100 = 17 ns.",
+        "C": "Incorrect: Assumes 100% miss rate.",
+        "D": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate."
+      },
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q24",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A pipelined processor has an ideal base CPI of 1.5. Conditional branch instructions account for 25% of all executed instructions, and every branch incurs a penalty of 3 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 2.23,
+        "max": 2.27,
+        "exact": 2.25
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1.5 + 0.25 × 3 = 2.25.",
+      "steps": [
+        "Stall cycles per instruction = 25% × 3 = 0.75.",
+        "Effective CPI = 1.5 + 0.75 = 2.25."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q25",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Pipeline Hazards & DMA",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements regarding CPU pipelining and I/O transfers are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operand forwarding (bypassing) can eliminate all RAW stalls caused by a load-use hazard in a classic 5-stage RISC pipeline."
+        },
+        {
+          "id": "B",
+          "text": "Register renaming eliminates WAR (anti-dependency) and WAW (output dependency) hazards."
+        },
+        {
+          "id": "C",
+          "text": "DMA (Direct Memory Access) reduces CPU intervention during bulk block transfers between I/O devices and main memory."
+        },
+        {
+          "id": "D",
+          "text": "A write-back cache requires a dirty bit per cache line to track modified blocks."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Load-use hazards still require 1 bubble even with forwarding in a classic 5-stage pipeline because data is only ready after MEM (A is false). Register renaming removes false dependencies WAR/WAW (B). DMA offloads bulk data movement from CPU (C). Write-back caches use dirty bits to avoid writing unmodified blocks on eviction (D).",
+      "steps": [
+        "A: False — Load produces data at end of MEM stage, whereas next instruction needs it at start of EX ⇒ 1 stall cycle unavoidable without scheduling.",
+        "B, C, D: Standard true architectural principles."
+      ],
+      "keyConcept": "Pipeline Hazards, Register Renaming, DMA, and Write-Back Cache Policies",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q26",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A byte-addressable system with a 36-bit physical address space uses a 128 KB 8-way set-associative cache with 64-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 bits"
+        },
+        {
+          "id": "B",
+          "text": "28 bits"
+        },
+        {
+          "id": "C",
+          "text": "22 bits"
+        },
+        {
+          "id": "D",
+          "text": "19 bits"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Tag bits = 36 - 8 - 6 = 22.",
+      "steps": [
+        "Tag = 36 - 8 (index) - 6 (offset) = 22 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Incorrect: This is the number of set index bits, not tag bits.",
+        "B": "Incorrect: Forgets to subtract block offset bits.",
+        "C": "Correct: 36 - 8 - 6 = 22 bits.",
+        "D": "Incorrect: Ignores associativity when computing set index bits."
+      },
+      "questionNumber": 26,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q27",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 26 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 53,
+        "max": 53,
+        "exact": 53
+      },
+      "solution": "In any full binary tree, L = I + 1 = 27 leaves, and total nodes = I + L = 2I + 1 = 53.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 27.",
+        "Total nodes = I + L = 26 + 27 = 53."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 27,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q28",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"6 4 1 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Postfix \"6 4 1 * + 2 *\" evaluates to (6 + 4×1) × 2 = 20.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 20."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Correct: (6 + 4×1) × 2 = 20.",
+        "B": "Incorrect: Does not multiply a by d.",
+        "C": "Incorrect: Exact computed value appears among the options.",
+        "D": "Incorrect: Arithmetic error in final multiplication."
+      },
+      "questionNumber": 28,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q29",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A 2D array A[9][9] (0-indexed) is stored in row-major order starting at base address 4000. If each element occupies 4 bytes, what is the memory address of A[1][6]?",
+      "correctAnswer": {
+        "min": 4060,
+        "max": 4060,
+        "exact": 4060
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 4000 + (1 × 9 + 6) × 4 = 4000 + 60 = 4060.",
+      "steps": [
+        "Elements preceding A[1][6] in row-major order = 1 × 9 + 6 = 15.",
+        "Byte offset = 15 × 4 = 60.",
+        "Address = 4000 + 60 = 4060."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 29,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q30",
+      "subject": "Programming and Data Structures",
+      "topic": "Binary Search Trees & Heaps",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about Binary Search Trees (BSTs) and Binary Heaps are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of any valid BST visits keys in non-decreasing sorted order."
+        },
+        {
+          "id": "B",
+          "text": "Finding the minimum element in a binary max-heap with n elements requires Ω(n) time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "Preorder and Postorder traversals uniquely determine any arbitrary binary tree with distinct keys."
+        },
+        {
+          "id": "D",
+          "text": "A single circular linked list with a tail pointer supports O(1) enqueue and O(1) dequeue for a FIFO queue."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Inorder of a BST yields sorted order (A). In a max-heap, the minimum can be at any of the ceil(n/2) leaves ⇒ Ω(n) (B). Preorder+Postorder only uniquely identify FULL binary trees, not arbitrary binary trees (C is false). Circular linked list with tail pointer accesses both head (tail->next) and tail in O(1) (D).",
+      "steps": [
+        "A: BST invariant left ≤ root ≤ right ensures sorted inorder traversal.",
+        "B: Max-heap guarantees no ordering among leaves, requiring scanning all ceil(n/2) leaves.",
+        "C: Counterexample — a 2-node tree with root A and single child B (left vs right) shares preorder AB and postorder BA.",
+        "D: Tail pointer gives O(1) insertion at rear and O(1) deletion at tail->next (front)."
+      ],
+      "keyConcept": "BST Traversals, Heap Extremal Search, and Linked List Queue Complexity",
+      "questionNumber": 30,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q31",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "What integer value does the following C function return when invoked as compute(4)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 1);\n}",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Summing the sequence down by 1 from 4 gives 10.",
+      "steps": [
+        "Trace compute(4) to base case 0 ⇒ returns 10."
+      ],
+      "keyConcept": "Recursive Function Tracing in C",
+      "optionExplanations": {
+        "A": "Incorrect: Omits the top-level term n.",
+        "B": "Correct: Sum of recursive sequence = 10.",
+        "C": "Incorrect: Off-by-step base case error.",
+        "D": "Incorrect: Multiplies n and step instead of summing."
+      },
+      "questionNumber": 31,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q32",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 13 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 14,
+        "max": 14,
+        "exact": 14
+      },
+      "solution": "In any full binary tree, L = I + 1 = 14 leaves, and total nodes = I + L = 2I + 1 = 27.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 14.",
+        "Therefore L = 14."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 32,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q33",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"5 3 3 * + 2 *\"",
+      "correctAnswer": {
+        "min": 28,
+        "max": 28,
+        "exact": 28
+      },
+      "solution": "Stack trace: push 5, 3, 3 → '*' gives 9 → '+' gives 14 → push 2 → '*' gives 28.",
+      "steps": [
+        "Read 5, 3, 3 onto stack.",
+        "Apply '*': 3 × 3 = 9. Stack: [5, 9].",
+        "Apply '+': 5 + 9 = 14. Push 2.",
+        "Apply '*': 14 × 2 = 28."
+      ],
+      "keyConcept": "Stack-Based Postfix Expression Evaluation",
+      "questionNumber": 33,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q34",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 16 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(16)) + 1 = 4 + 1 = 5.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 4 + 1 = 5."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 34,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q35",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & NP-Completeness",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about graph algorithms and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dijkstra’s algorithm with a binary heap runs in O((V + E) log V) time for graphs with non-negative edge weights."
+        },
+        {
+          "id": "B",
+          "text": "Bellman-Ford algorithm can detect negative-weight cycles reachable from the source vertex."
+        },
+        {
+          "id": "C",
+          "text": "Every problem in NP can be solved in polynomial time if P = NP."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always computes correct shortest paths when negative edge weights exist (even without negative cycles)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Dijkstra’s binary heap complexity is O((V+E) log V) for non-negative weights (A). Bellman-Ford detects reachable negative cycles on the V-th relaxation pass (B). If P = NP, every NP problem has a polynomial-time algorithm (C). Dijkstra fails on negative edges even without cycles (D is false).",
+      "steps": [
+        "A, B, C are foundational theorems in CLRS.",
+        "D is false because greedy extraction of minimum tentative distance breaks when a future negative edge reduces a finalized vertex distance."
+      ],
+      "keyConcept": "Shortest Path Algorithms & P vs NP",
+      "questionNumber": 35,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q36",
+      "questionNumber": 36,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "NP-Completeness & Complexity Classes",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Assuming P ≠ NP, which of the following statements about decision problems and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2-SAT is solvable in polynomial time (in P), whereas 3-SAT is NP-Complete."
+        },
+        {
+          "id": "B",
+          "text": "If language L1 is polynomial-time reducible to L2 (L1 ≤_p L2) and L1 is NP-Complete, then L2 is guaranteed to be NP-Hard."
+        },
+        {
+          "id": "C",
+          "text": "0/1 Knapsack is solvable in polynomial time in the input bit-length."
+        },
+        {
+          "id": "D",
+          "text": "Every language in P is polynomial-time reducible to any non-trivial language in NP (other than ∅ and Σ*)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "2-SAT is solved in linear time via implication-graph SCCs while 3-SAT is NP-Complete (A). If NP-Complete L1 ≤_p L2, every problem in NP reduces to L1 and transitively to L2, so L2 is NP-Hard (B). 0/1 Knapsack DP runs in O(nW), which is PSEUDO-polynomial (exponential in log W bit-length), so C is false. Any L ∈ P can be decided during the reduction and mapped to a fixed \"yes\" or \"no\" instance of any non-trivial language (D).",
+      "steps": [
+        "A: 2-SAT ∈ P (SCC linear algorithm); 3-SAT ∈ NPC.",
+        "B: Transitivity of ≤_p guarantees L2 is NP-Hard (though not necessarily in NP).",
+        "C: False — O(nW) is pseudo-polynomial; 0/1 Knapsack is weakly NP-Complete.",
+        "D: Decide x ∈ L in poly-time and output fixed y_yes ∈ B or y_no ∉ B."
+      ],
+      "keyConcept": "Polynomial-Time Reductions, Pseudo-Polynomial Time & P vs NP Structure"
+    },
+    {
+      "id": "mock-gate-full-2::q37",
+      "questionNumber": 37,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "Dynamic Programming & Matrix Chain Multiplication",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Four matrices M1 (10 × 5), M2 (5 × 20), M3 (20 × 10), and M4 (10 × 5) are multiplied. What is the MINIMUM number of scalar multiplications required to compute M1 × M2 × M3 × M4?",
+      "correctAnswer": {
+        "min": 1500,
+        "max": 1500,
+        "exact": 1500
+      },
+      "solution": "Dimensions p = [10, 5, 20, 10, 5]. Try parenthesizations: M1 × ((M2 × M3) × M4): M2×M3 = 5×20×10 = 1000 (gives 5×10); (M2M3)×M4 = 5×10×5 = 250 (gives 5×5); M1×(...) = 10×5×5 = 250. Total = 1000 + 250 + 250 = 1500. Check M1 × (M2 × (M3 × M4)): M3×M4 = 20×10×5 = 1000; M2×(M3M4) = 5×20×5 = 500; M1×(...) = 10×5×5 = 250 -> 1750. Check ((M1×M2)×M3)×M4 = 1000 + 2000 + 500 = 3500. Minimum = 1500.",
+      "steps": [
+        "p0=10, p1=5, p2=20, p3=10, p4=5.",
+        "Compute M2×M3 (5×20×10 = 1000) → result 5×10.",
+        "Multiply by M4 (5×10×5 = 250) → result 5×5.",
+        "Multiply M1 by result (10×5×5 = 250).",
+        "Minimum scalar multiplications = 1000 + 250 + 250 = 1500."
+      ],
+      "keyConcept": "Matrix Chain Multiplication Optimal Substructure DP"
+    },
+    {
+      "id": "mock-gate-full-2::q38",
+      "questionNumber": 38,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & Reweighting",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Let G = (V, E, w) be a directed weighted graph with no negative-weight cycles, and let c > 0 be a constant added to EVERY edge weight to form w′(e) = w(e) + c. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Minimum Spanning Tree of an undirected version of G remains an MST under w′."
+        },
+        {
+          "id": "B",
+          "text": "Every shortest path from s to t in G remains a shortest path from s to t under w′."
+        },
+        {
+          "id": "C",
+          "text": "If all edge weights in G are distinct, the undirected version of G has a unique MST."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always produces correct shortest paths on G if only edges leaving source s have negative weights (and no other negative edges exist)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "Every spanning tree has exactly |V|−1 edges, so adding c adds (|V|−1)c uniformly -> MST unchanged (A). Shortest paths can have different edge counts, so adding c penalizes paths with more edges -> shortest path CAN change (B is FALSE!). Distinct weights guarantee a unique MST by the cut property (C). If ONLY edges out of source s are negative, once s is popped first and its neighbors relaxed, all remaining edges are non-negative, so Dijkstra’s greedy invariant holds strictly (D)!",
+      "steps": [
+        "A: Every spanning tree has |V|−1 edges ⇒ constant shift preserves relative order.",
+        "B: False counterexample — path s→u→t (weights 1+1=2) vs direct s→t (weight 3): adding c=5 makes s→u→t = 12 > s→t = 8.",
+        "C: Standard Cut Property theorem for distinct edge weights.",
+        "D: Source s is finalized first; all subsequent relaxations traverse only non-negative edges ⇒ Dijkstra succeeds!"
+      ],
+      "keyConcept": "Sensitivity of MST & Shortest Paths to Uniform Weight Shifts & Dijkstra Edge Cases"
+    },
+    {
+      "id": "mock-gate-full-2::q39",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 256 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(256)) + 1 = 8 + 1 = 9.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 8 + 1 = 9."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 39,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q40",
+      "questionNumber": 40,
+      "section": "Computer Science & IT",
+      "subject": "Theory of Computation",
+      "topic": "Context-Free Languages & Chomsky Hierarchy",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider the language L = { a^i b^j c^k | i, j, k ≥ 0 and (i = j OR j = k) } and its complement L′ = {a, b, c}* − L. Which statement accurately characterizes L and L′?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L is Context-Free, but L′ is NOT Context-Free."
+        },
+        {
+          "id": "B",
+          "text": "Both L and L′ are Context-Free."
+        },
+        {
+          "id": "C",
+          "text": "Neither L nor L′ is Context-Free."
+        },
+        {
+          "id": "D",
+          "text": "L is Deterministic Context-Free, and L′ is Deterministic Context-Free."
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "L = {a^i b^i c^k} ∪ {a^i b^j c^j} is the union of two CFLs, hence L is CFL. If L′ were CFL, then L′ ∩ a*b*c* = {a^i b^j c^k | i ≠ j AND j ≠ k} — wait, more directly, L is inherently ambiguous and NOT DCFL; intersecting L′ with a*b*c* yields a non-CFL (actually wait: is {a^i b^j c^k | i≠j ∧ j≠k} non-CFL? Let’s verify: wait, {a^n b^n c^n} is NOT in L′! No, {a^n b^n c^n} IS in L since i=j=k! Wait: let’s double-check {a^i b^j c^k | i≠j ∧ j≠k} — pick z = a^p b^(p+p!) c^(p+2·p!), by Ogden’s/Pumping Lemma pumping a’s can force i=j or pumping b’s can force j=k! Yes, it is a classic theorem (Hopcroft & Ullman) that L′ is NOT Context-Free!).",
+      "steps": [
+        "L is the union of two CFLs: L1 = {a^i b^i c^k} and L2 = {a^i b^j c^j} ⇒ L is CFL.",
+        "L is inherently ambiguous (every string a^n b^n c^n has two distinct derivation trees), hence not DCFL.",
+        "By pumping/Ogden’s lemma on L′ ∩ a*b*c* = {a^i b^j c^k | i ≠ j and j ≠ k}, L′ is NOT Context-Free."
+      ],
+      "keyConcept": "Non-Closure of CFLs Under Complementation & Inherently Ambiguous Languages"
+    },
+    {
+      "id": "mock-gate-full-2::q41",
+      "questionNumber": 41,
+      "section": "Computer Science & IT",
+      "subject": "Theory of Computation",
+      "topic": "Decidability & Rice’s Theorem",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Which of the following decision problems are UNDECIDABLE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Given a Context-Free Grammar G, determine whether L(G) = Σ*."
+        },
+        {
+          "id": "B",
+          "text": "Given a Deterministic Finite Automaton M, determine whether L(M) = Σ*."
+        },
+        {
+          "id": "C",
+          "text": "Given two Context-Free Grammars G1 and G2, determine whether L(G1) ∩ L(G2) = ∅."
+        },
+        {
+          "id": "D",
+          "text": "Given a Turing Machine M, determine whether M halts on the empty string ε within 100 steps."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ],
+      "solution": "Universality L(G) = Σ* (A) and disjointness L(G1) ∩ L(G2) = ∅ (C) are famously UNDECIDABLE for CFGs (via reduction from PCP). Universality for DFAs (B) is decidable (complement DFA emptiness check). Bounded-step halting within 100 steps (D) is trivially decidable by simulating M for at most 100 transitions!",
+      "steps": [
+        "A: Undecidable — universality of CFLs cannot be decided.",
+        "B: Decidable — complement DFA and check reachability of accepting states.",
+        "C: Undecidable — intersection emptiness of two CFLs reduces from PCP.",
+        "D: Decidable — finite 100-step simulation always terminates."
+      ],
+      "keyConcept": "Decidability Hierarchy Across Regular, Context-Free, and Turing Languages"
+    },
+    {
+      "id": "mock-gate-full-2::q42",
+      "questionNumber": 42,
+      "section": "Computer Science & IT",
+      "subject": "Theory of Computation",
+      "topic": "Minimal DFA Construction",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "What is the MINIMUM number of states required in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose decimal value is divisible by 5 AND ends with the bit \"0\" (assume the empty string ε is NOT accepted)?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "A non-empty binary string ending in \"0\" and divisible by 5 is divisible by 10! Wait: divisible by 2 (ends in 0) AND divisible by 5 ⇒ divisible by 10 (for non-empty strings). Wait: does ε need separation from state 0? Track remainder mod 5 (5 states: r=0,1,2,3,4) — wait, check carefully! On any binary string w, w ends in 0 iff w is even, AND w ≡ 0 (mod 5) iff w ≡ 0 (mod 10). Actually a binary number mod 10 has 10 remainders {0..9}, wait: can two remainders mod 10 be merged? Notice 0 and 5 map on 0 to 0 and on 1 to 1! Wait: on input 0, (r*2) mod 10 maps 0→0 and 5→0; on input 1, (r*2+1) mod 10 maps 0→1 and 5→1! So states (r) and (r+5) have IDENTICAL transitions for ALL r! Wait: state 0 is accepting while state 5 is NOT accepting (since 5 is odd)! Check pairs: {1,6}, {2,7}, {3,8}, {4,9} — ALL of them are non-accepting AND have identical transitions (2r mod 10 = 2(r+5) mod 10)! So {1,6}, {2,7}, {3,8}, {4,9} collapse to 4 states! What about 0 vs 5? 0 is accepting, 5 is non-accepting, so they stay separate! And initial state q_start (for ε, non-accepting) behaves identically to state 5 (non-accepting, transitions on 0→0, on 1→1)! Wait: check q_start on 0 -> value 0 (divisible by 5 and ends in 0 -> ACCEPT = state 0); on 1 -> value 1 (state {1,6}). State 5 on 0 -> 10 ≡ 0 (state 0); on 1 -> 11 ≡ 1 (state {1,6}). So q_start and state 5 are EQUIVALENT! Total minimal states: {q_start/5}, {0 (accept)}, {1,6}, {2,7}, {3,8}, {4,9} = 6 states!",
+      "steps": [
+        "Condition \"divisible by 5 AND ends in 0\" (non-empty) equals \"non-empty binary string divisible by 10\".",
+        "Consider remainders mod 10: for every r ∈ {0..4}, r and r+5 share identical next states: 2(r+5) ≡ 2r (mod 10).",
+        "Thus non-accepting pairs {1,6}, {2,7}, {3,8}, {4,9} merge into 4 equivalence classes.",
+        "State 0 (accepting) cannot merge with state 5 (non-accepting), while start state q_start (ε, non-accepting) has identical transitions to state 5 (0→0, 1→{1,6}) and merges with it.",
+        "Total minimal DFA states = 4 + 1 (state 0) + 1 (start/5) = 6."
+      ],
+      "keyConcept": "Myhill-Nerode Equivalence Classes for Modular Divisibility DFAs"
+    },
+    {
+      "id": "mock-gate-full-2::q43",
+      "subject": "Theory of Computation",
+      "topic": "Closure Properties",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following closure properties hold for the class of Context-Free Languages (CFLs)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed under Union"
+        },
+        {
+          "id": "B",
+          "text": "Closed under Intersection with a Regular Language"
+        },
+        {
+          "id": "C",
+          "text": "Closed under Complement"
+        },
+        {
+          "id": "D",
+          "text": "Closed under Kleene Star (*)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "CFLs are closed under Union (A), Concatenation, Kleene Star (D), and Intersection with Regular Languages (B). CFLs are NOT closed under general intersection or complement (C is false).",
+      "steps": [
+        "Union & Kleene Star: Simple CFG start-symbol constructions.",
+        "Intersection with Regular: Product construction of PDA and DFA.",
+        "Complement: Not closed (since union + complement would imply intersection closure, contradicting {a^n b^n c^n} = {a^n b^n c^*} ∩ {a^* b^n c^n})."
+      ],
+      "keyConcept": "CFL Closure Table: Closed under {∪, ·, *, ∩ Regular}, Not Closed under {∩, Complement}",
+      "questionNumber": 43,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q44",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 3 exist in Σ*?",
+      "correctAnswer": {
+        "min": 27,
+        "max": 27,
+        "exact": 27
+      },
+      "solution": "Each of the 3 positions can independently choose any of 3 symbols ⇒ 3^3 = 27.",
+      "steps": [
+        "|Σ^3| = |Σ|^3 = 3^3 = 27."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 44,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q45",
+      "questionNumber": 45,
+      "section": "Computer Science & IT",
+      "subject": "Compiler Design",
+      "topic": "Syntax Directed Translation & L-Attributed Definitions",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "In a Syntax-Directed Definition (SDD), production A → X Y Z has semantic rules: X.i = A.i + 1, Y.i = X.s + Z.s, Z.i = Y.s, A.s = Z.s (where .i denotes inherited attributes and .s denotes synthesized attributes). Which classification applies to this SDD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither S-attributed nor L-attributed"
+        },
+        {
+          "id": "B",
+          "text": "L-attributed, but not S-attributed"
+        },
+        {
+          "id": "C",
+          "text": "Both S-attributed and L-attributed"
+        },
+        {
+          "id": "D",
+          "text": "S-attributed, but not L-attributed"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "It uses inherited attributes (.i), so it is NOT S-attributed. For L-attributed, an inherited attribute of symbol Y can depend ONLY on inherited attributes of parent A and attributes of symbols to the LEFT of Y (i.e., X). Here Y.i depends on Z.s, where Z is to the RIGHT of Y! Therefore it violates L-attributed as well.",
+      "steps": [
+        "Presence of inherited attributes (.i) rules out S-attributed.",
+        "Rule Y.i = X.s + Z.s reads Z.s from symbol Z lying to the RIGHT of Y.",
+        "Violates left-to-right dependency constraint ⇒ neither S-attributed nor L-attributed."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed Dependency Constraints in SDDs"
+    },
+    {
+      "id": "mock-gate-full-2::q46",
+      "questionNumber": 46,
+      "section": "Computer Science & IT",
+      "subject": "Compiler Design",
+      "topic": "LR Parsing Hierarchy (LR(0), SLR(1), LALR(1), CLR(1))",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider bottom-up LR parsers constructed for an unambiguous Context-Free Grammar G. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every SLR(1) grammar is also LALR(1) and CLR(1)."
+        },
+        {
+          "id": "B",
+          "text": "Merging two CLR(1) states with identical LR(0) cores to form LALR(1) can NEVER introduce a new Shift-Reduce conflict."
+        },
+        {
+          "id": "C",
+          "text": "Merging two CLR(1) states with identical LR(0) cores can introduce a new Reduce-Reduce conflict."
+        },
+        {
+          "id": "D",
+          "text": "Every LL(1) grammar is also SLR(1)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Grammar hierarchy: LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1) (A). Merging CLR(1) states with the same LR(0) core preserves shift actions identically, so a Shift-Reduce conflict in LALR(1) would have already existed in one of the CLR(1) states (B is TRUE!). However, distinct lookahead sets on two different reductions can collide upon merging, creating a Reduce-Reduce conflict (C is TRUE!). Classic GATE trap: NOT every LL(1) grammar is SLR(1) (though every LL(1) is CLR(1)), so D is FALSE!",
+      "steps": [
+        "A: Strict inclusion LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1).",
+        "B: Shift items have identical cores across merged CLR(1) states ⇒ no new S/R conflict possible.",
+        "C: Union of lookaheads across two different reduce items can overlap ⇒ new R/R conflict possible.",
+        "D: False — classic counterexample exists where a grammar is LL(1) and LALR(1) yet NOT SLR(1)."
+      ],
+      "keyConcept": "LR Parser Conflict Preservation During CLR(1) → LALR(1) State Merging"
+    },
+    {
+      "id": "mock-gate-full-2::q47",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 5 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 5.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 5."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 47,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q48",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation & Runtime",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about Syntax-Directed Definitions (SDDs) and compiler optimizations are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every S-attributed SDD is also an L-attributed SDD."
+        },
+        {
+          "id": "B",
+          "text": "An S-attributed SDD uses only synthesized attributes and can be evaluated bottom-up during LR parsing."
+        },
+        {
+          "id": "C",
+          "text": "Dead-code elimination removes statements whose computed values are never used along any subsequent execution path."
+        },
+        {
+          "id": "D",
+          "text": "Static Single Assignment (SSA) form allows a variable name to be assigned multiple times inside the same basic block."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "S-attributed SDDs use strictly synthesized attributes (B), which is a special case of L-attributed SDDs (A). Dead-code elimination removes unreachable or unused assignments (C). SSA mandates every variable is assigned EXACTLY ONCE statically (D is false).",
+      "steps": [
+        "A & B: S-attributed ⊂ L-attributed; synthesized attributes align with bottom-up reductions.",
+        "C: Standard definition of dead-code elimination.",
+        "D: False — SSA requires single static definition per variable version using φ-functions at join points."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed SDDs, SSA Form, and Code Optimization",
+      "questionNumber": 48,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q49",
+      "questionNumber": 49,
+      "section": "Computer Science & IT",
+      "subject": "Operating Systems",
+      "topic": "Multi-Level Paging & Virtual Memory",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "A 32-bit virtual address space uses a 2-level page table with 4 KB pages and 4-byte page table entries. A process currently accesses only 3 contiguous virtual pages starting at virtual address 0x00000000 and 2 contiguous virtual pages at the top of its 4 GB address space. What is the MINIMUM total memory (in KB) occupied by the outer and inner page tables of this process?",
+      "correctAnswer": {
+        "min": 12,
+        "max": 12,
+        "exact": 12
+      },
+      "solution": "4 KB page = 12 offset bits; each page holds 4096/4 = 1024 PTEs (10 bits per level). So split is 10-10-12. The outer page table occupies 1 page (4 KB). Pages at 0x00000000 fall in outer entry 0 (1 inner page table = 4 KB) and pages at top of 4 GB fall in outer entry 1023 (1 inner page table = 4 KB). Total = 4 + 4 + 4 = 12 KB.",
+      "steps": [
+        "Offset = log2(4 KB) = 12 bits; PTEs per page = 4096 / 4 = 1024 = 2^10.",
+        "2-level split: 10 bits (L1 outer) + 10 bits (L2 inner) + 12 bits (offset).",
+        "Outer page table always requires 1 page = 4 KB.",
+        "Low 3 pages sit in L1 entry #0 (1 inner table = 4 KB); top 2 pages sit in L1 entry #1023 (1 inner table = 4 KB).",
+        "Minimum total page table memory = 4 + 4 + 4 = 12 KB."
+      ],
+      "keyConcept": "Sparse Multi-Level Page Table Footprint (Demand Allocation of Inner Tables)"
+    },
+    {
+      "id": "mock-gate-full-2::q50",
+      "questionNumber": 50,
+      "section": "Computer Science & IT",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization & Semaphores",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider a counting semaphore S initialized to 7. Suppose 20 P (wait) operations and 15 V (signal) operations are executed on S in an arbitrary concurrent order. After all operations complete (assuming no process remains permanently blocked), what is the final value of S?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be determined without knowing the interleaving order"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Each completed P(S) decrements S by 1 and each V(S) increments S by 1. Since no process remains blocked at completion, the net change is independent of interleaving: S_final = 7 - 20 + 15 = 2.",
+      "steps": [
+        "Initial semaphore count S0 = 7.",
+        "Each completed wait/P decrements by 1 (−20 total); each signal/V increments by 1 (+15 total).",
+        "Final value = 7 − 20 + 15 = 2."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S_final = S_init + #V − #P"
+    },
+    {
+      "id": "mock-gate-full-2::q51",
+      "questionNumber": 51,
+      "section": "Computer Science & IT",
+      "subject": "Operating Systems",
+      "topic": "Deadlock Avoidance & Resource Bounds",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "A system has 5 processes sharing identical instances of a single resource type R. Their maximum demands are 3, 4, 5, 6, and 7 units respectively. What is the MINIMUM total number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "correctAnswer": {
+        "min": 21,
+        "max": 21,
+        "exact": 21
+      },
+      "solution": "Worst-case non-completing allocation gives each process (Max_i − 1) instances: (3−1) + (4−1) + (5−1) + (6−1) + (7−1) = 2 + 3 + 4 + 5 + 6 = 20. Adding 1 more instance guarantees at least one process finishes and releases all its resources. Minimum = 20 + 1 = 21.",
+      "steps": [
+        "Compute maximum deadlock-inducing allocation: Σ(Max_i − 1) = 2 + 3 + 4 + 5 + 6 = 20.",
+        "By Pigeonhole Principle, 20 + 1 = 21 instances guarantees deadlock freedom."
+      ],
+      "keyConcept": "Pigeonhole Deadlock-Freedom Condition: R ≥ Σ(Max_i − 1) + 1"
+    },
+    {
+      "id": "mock-gate-full-2::q52",
+      "questionNumber": 52,
+      "section": "Computer Science & IT",
+      "subject": "Operating Systems",
+      "topic": "Page Replacement & Belady Anomaly",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider demand-paged virtual memory replacement algorithms. Which of the following statements are ALWAYS TRUE for every arbitrary page reference string?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LRU (Least Recently Used) satisfies the inclusion (stack) property and never suffers from Belady’s anomaly."
+        },
+        {
+          "id": "B",
+          "text": "Optimal (Belady’s MIN) satisfies the inclusion property and never suffers from Belady’s anomaly."
+        },
+        {
+          "id": "C",
+          "text": "Second-Chance (Clock) page replacement can suffer from Belady’s anomaly on certain reference strings."
+        },
+        {
+          "id": "D",
+          "text": "MRU (Most Recently Used) suffers from Belady’s anomaly because it violates the stack property."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "LRU (A) and Optimal (B) are stack algorithms and therefore immune to Belady’s anomaly. Second-Chance/Clock (C) is a FIFO variant that does NOT satisfy the stack property and can exhibit Belady’s anomaly. Surprisingly, MRU (D) IS a stack algorithm (its priority ranking depends only on recency, not frame count) so MRU never suffers from Belady’s anomaly!",
+      "steps": [
+        "A & B: Stack algorithms guarantee Set(k) ⊆ Set(k+1), preventing Belady’s anomaly.",
+        "C: Clock/Second-Chance uses reference bits modulated by frame hand sweeps, breaking inclusion.",
+        "D: False — MRU maintains a recency stack independent of frame count k, so it never suffers Belady’s anomaly."
+      ],
+      "keyConcept": "Stack Property (Inclusion Property) & Belady’s Anomaly Classification"
+    },
+    {
+      "id": "mock-gate-full-2::q53",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A system has 5 concurrent processes, each requiring at most 6 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Minimum resources = 5 × (6 - 1) + 1 = 26.",
+      "steps": [
+        "R_min = 5 × 5 + 1 = 26."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Correct: 5 × (6 - 1) + 1 = 26.",
+        "B": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "C": "Incorrect: Does not account for per-process holdings.",
+        "D": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock."
+      },
+      "questionNumber": 53,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q54",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A counting semaphore S is initialized to 14. Subsequently, 20 wait (P) operations and 11 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 14 - 20 + 11 = 5.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 14 − 20 + 11 = 5."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 54,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q55",
+      "questionNumber": 55,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Conflict & View Serializability",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider the schedule S: R1(X), W2(X), W1(X), W3(X) over three transactions T1, T2, T3. Which of the following statements about schedule S are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S is NOT conflict serializable."
+        },
+        {
+          "id": "B",
+          "text": "S is view serializable and view equivalent to the serial schedule T1 → T2 → T3."
+        },
+        {
+          "id": "C",
+          "text": "T2 and T3 perform blind writes on X."
+        },
+        {
+          "id": "D",
+          "text": "S is recoverable if transactions commit in the order T2, T1, T3."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Precedence graph has edges T1→T2 (R1-W2), T2→T1 (W2-W1), T1→T3, T2→T3 — cycle T1↔T2 means NOT conflict serializable (A). Initial read is by T1, no read-from dependencies exist, final write is by T3 -> view equivalent to T1→T2→T3 (B). T2 and T3 write X without reading it -> blind writes (C). Since no transaction reads a value written by another uncommitted transaction (zero dirty reads!), ANY commit order including T2, T1, T3 is trivially recoverable (D)!",
+      "steps": [
+        "A: R1(X) before W2(X) gives T1→T2; W2(X) before W1(X) gives T2→T1 ⇒ cycle ⇒ not conflict serializable.",
+        "B: Initial read = T1, final write = T3, no intermediate reads ⇒ matches T1→T2→T3.",
+        "C: Neither T2 nor T3 executes R(X) before W(X) ⇒ blind writes.",
+        "D: Recoverability restricts dirty-read commit order; with zero dirty reads, S is recoverable under every commit order."
+      ],
+      "keyConcept": "Blind Writes, View Serializability vs Conflict Serializability, and Recoverability"
+    },
+    {
+      "id": "mock-gate-full-2::q56",
+      "questionNumber": 56,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Tree Order & Block Sizing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "A B+ tree index is built on a search key of size 12 bytes. Disk block size is 1024 bytes, block pointer size is 8 bytes, and record pointer size is 10 bytes. What is the MAXIMUM order p (maximum number of block pointers) of an INTERNAL (non-leaf) node in this B+ tree?",
+      "correctAnswer": {
+        "min": 51,
+        "max": 51,
+        "exact": 51
+      },
+      "solution": "An internal node of a B+ tree stores ONLY block pointers and search keys (no record pointers!): p·(8) + (p − 1)·(12) ≤ 1024 ⇒ 20p − 12 ≤ 1024 ⇒ 20p ≤ 1036 ⇒ p ≤ 51.8 ⇒ max integer p = 51.",
+      "steps": [
+        "Internal B+ tree node equation: p × P_block + (p − 1) × K ≤ B (record pointers exist ONLY in leaves).",
+        "Substitute: 8p + 12(p − 1) ≤ 1024 ⇒ 20p ≤ 1036.",
+        "p = floor(1036 / 20) = 51."
+      ],
+      "keyConcept": "B+ Tree Internal Node Inequality: p·P_b + (p−1)·K ≤ BlockSize"
+    },
+    {
+      "id": "mock-gate-full-2::q57",
+      "questionNumber": 57,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Two-Phase Locking & Timestamp Ordering",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Which of the following concurrency control protocol guarantees are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strict 2PL guarantees both conflict serializability and cascadeless (ACA) schedules."
+        },
+        {
+          "id": "B",
+          "text": "Basic Timestamp Ordering (BTO) is guaranteed to be deadlock-free."
+        },
+        {
+          "id": "C",
+          "text": "Thomas Write Rule can accept some schedules that are view serializable but NOT conflict serializable."
+        },
+        {
+          "id": "D",
+          "text": "Strict 2PL is completely free from deadlocks."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Strict 2PL holds all exclusive locks until commit/abort, ensuring conflict serializability and cascadelessness (A), but CAN still deadlock (D is false). Basic Timestamp Ordering aborts older/conflicting transactions instead of waiting, so no wait-for cycle can form (B). Thomas Write Rule ignores obsolete blind writes, admitting view-serializable schedules outside CSR (C).",
+      "steps": [
+        "A: Strict 2PL ⊂ 2PL ⊂ CSR, and holding X-locks till commit prevents dirty reads (cascadeless).",
+        "B: BTO never waits on locks ⇒ deadlock-free (though starvation is possible).",
+        "C: Thomas Write Rule discards stale writes, enabling blind-write view-serializable schedules.",
+        "D: False — Strict 2PL still suffers from lock-wait deadlocks."
+      ],
+      "keyConcept": "Properties of Strict 2PL, Basic Timestamp Ordering, and Thomas Write Rule"
+    },
+    {
+      "id": "mock-gate-full-2::q58",
+      "questionNumber": 58,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra & SQL Division",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Relation Enrolled(sid, cid) has 100 tuples across 20 distinct students and 5 distinct courses. Relation Course(cid) has 5 tuples. What is the MAXIMUM possible number of tuples returned by the relational division (Enrolled ÷ Course)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Enrolled ÷ Course returns sids enrolled in ALL 5 courses. With 100 tuples and 5 courses, at most floor(100 / 5) = 20 distinct students can each appear paired with all 5 courses (and 20 distinct students exist). Thus the maximum cardinality is 20.",
+      "steps": [
+        "Each qualifying sid must have 5 distinct (sid, cid) rows in Enrolled.",
+        "Maximum qualifying sids ≤ min(20, floor(100 / 5)) = 20."
+      ],
+      "keyConcept": "Cardinality Bound of Relational Division Operator (R ÷ S)"
+    },
+    {
+      "id": "mock-gate-full-2::q59",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Transactions",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A relation R(A, B, C, D) is decomposed into R1(A, B, C) and R2(C, D). Which functional dependency is SUFFICIENT to guarantee that this decomposition is lossless-join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A → B"
+        },
+        {
+          "id": "B",
+          "text": "D → C"
+        },
+        {
+          "id": "C",
+          "text": "B → A"
+        },
+        {
+          "id": "D",
+          "text": "C → D"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+      "steps": [
+        "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      ],
+      "keyConcept": "Lossless Decomposition & SQL Isolation Anomalies",
+      "optionExplanations": {
+        "A": "Incorrect: A is not the common attribute (R1 ∩ R2 = {C}).",
+        "B": "Incorrect: Requires C to be a superkey of R1 or R2, not D → C.",
+        "C": "Incorrect: Does not involve the intersection attribute C.",
+        "D": "Correct: For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      },
+      "questionNumber": 59,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q60",
+      "subject": "Databases / DBMS",
+      "topic": "Concurrency Control & Normal Forms",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about Relational Database Design and Concurrency Control are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every relation in BCNF is guaranteed to be in 3NF."
+        },
+        {
+          "id": "B",
+          "text": "Every relation can be decomposed into BCNF such that the decomposition is ALWAYS both lossless-join and dependency-preserving."
+        },
+        {
+          "id": "C",
+          "text": "Strict Two-Phase Locking (Strict 2PL) guarantees both conflict serializability and cascadeless schedules."
+        },
+        {
+          "id": "D",
+          "text": "Every conflict-serializable schedule is also view-serializable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "BCNF ⊂ 3NF (A). BCNF guarantees lossless-join decomposition but NOT always dependency preservation (B is false; 3NF guarantees both). Strict 2PL ensures conflict serializability and strictness/cascadelessness (C). Conflict serializable ⊂ View serializable (D).",
+      "steps": [
+        "A: BCNF is strictly stronger than 3NF.",
+        "B: Counterexample R(A,B,C) with {AB→C, C→B} has no dependency-preserving BCNF decomposition.",
+        "C & D: Standard database concurrency theorems."
+      ],
+      "keyConcept": "Normal Form Hierarchy & Serializability Inclusions",
+      "questionNumber": 60,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q61",
+      "questionNumber": 61,
+      "section": "Computer Science & IT",
+      "subject": "Computer Networks",
+      "topic": "TCP Congestion Control (AIMD & ssthresh)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "A TCP Tahoe connection has MSS = 1 KB and an initial ssthresh = 16 KB. Starting from cwnd = 1 KB at Round 1, it experiences a 3-duplicate-ACK loss event immediately when cwnd reaches 20 KB (and no other losses occur). After the loss event, how many MORE RTTs (starting from the reset cwnd = 1 KB) are needed for cwnd to reach the new ssthresh value?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "At loss (cwnd = 20 KB), new ssthresh = floor(20 / 2) = 10 KB, and Tahoe resets cwnd = 1 KB. Slow start doubles cwnd each RTT: RTT 0: 1 KB -> after 1 RTT: 2 KB -> after 2 RTTs: 4 KB -> after 3 RTTs: 8 KB -> after 4 RTTs: capped at ssthresh = 10 KB! So 4 RTTs are required.",
+      "steps": [
+        "New ssthresh = cwnd / 2 = 20 / 2 = 10 KB.",
+        "TCP Tahoe resets cwnd = 1 KB and enters Slow Start.",
+        "Progression per RTT: 1 → 2 (1) → 4 (2) → 8 (3) → 10 (4, capped at ssthresh).",
+        "Total additional RTTs = 4."
+      ],
+      "keyConcept": "TCP Tahoe Slow-Start Exponential Growth & ssthresh Clamping"
+    },
+    {
+      "id": "mock-gate-full-2::q62",
+      "questionNumber": 62,
+      "section": "Computer Science & IT",
+      "subject": "Computer Networks",
+      "topic": "CIDR Longest Prefix Match & Supernetting",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "A router has forwarding entries: (1) 192.168.16.0/21 → Eth0, (2) 192.168.20.0/22 → Eth1, (3) 192.168.22.0/23 → Eth2, (4) 0.0.0.0/0 → Eth3. Which outgoing interface is chosen for a packet destined to 192.168.23.145?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eth2"
+        },
+        {
+          "id": "B",
+          "text": "Eth1"
+        },
+        {
+          "id": "C",
+          "text": "Eth0"
+        },
+        {
+          "id": "D",
+          "text": "Eth3"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Check third octet 23 = 00010111₂: /21 covers 16..23 (matches Eth0), /22 covers 20..23 (matches Eth1), /23 covers 22..23 (matches Eth2). Under Longest Prefix Match (LPM), /23 wins ⇒ Eth2.",
+      "steps": [
+        "Entry 1 (/21): 192.168.16.0 – 192.168.23.255 (match, prefix 21).",
+        "Entry 2 (/22): 192.168.20.0 – 192.168.23.255 (match, prefix 22).",
+        "Entry 3 (/23): 192.168.22.0 – 192.168.23.255 (match, prefix 23 — longest!).",
+        "Longest Prefix Match selects Eth2."
+      ],
+      "keyConcept": "IPv4 CIDR Longest Prefix Match (LPM) Forwarding"
+    },
+    {
+      "id": "mock-gate-full-2::q63",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "An IPv4 datagram of total length 5000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Payload = 5000 - 20 = 4980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(4980 / 1480) = 4.",
+      "steps": [
+        "Original IP payload = 5000 − 20 = 4980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(4980 / 1480) = 4."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 63,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q64",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 25 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 625,
+        "max": 625,
+        "exact": 625
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (25×10^-6 s) × (100×10^6 bps) = 5000 bits = 625 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 25 μs × 100 Mbps = 5000 bits.",
+        "Convert to bytes: 5000 / 8 = 625 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 64,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-full-2::q65",
+      "subject": "Computer Networks",
+      "topic": "TCP, UDP & Application Protocols",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about Internet transport and application layer protocols are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TCP uses a 3-way handshake (SYN, SYN-ACK, ACK) for connection establishment."
+        },
+        {
+          "id": "B",
+          "text": "UDP provides congestion control and guaranteed in-order packet delivery."
+        },
+        {
+          "id": "C",
+          "text": "DNS queries typically use UDP port 53 for standard lookups and TCP port 53 for zone transfers or large responses."
+        },
+        {
+          "id": "D",
+          "text": "HTTP/1.1 uses persistent TCP connections by default."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "TCP uses SYN/SYN-ACK/ACK handshake (A). UDP is connectionless with no congestion control or ordering guarantees (B is false). DNS uses UDP/TCP 53 (C), and HTTP/1.1 defaults to keep-alive persistent connections (D).",
+      "steps": [
+        "A, C, D are standard RFC specifications for TCP, DNS, and HTTP/1.1.",
+        "B is false: UDP is best-effort and stateless."
+      ],
+      "keyConcept": "Transport & Application Layer Protocol Characteristics",
+      "questionNumber": 65,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

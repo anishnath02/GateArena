@@ -1,0 +1,780 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-sub-operating-systems",
+    "title": "Operating Systems — Beginner Subject Test",
+    "shortTitle": "Operating Systems (Beginner)",
+    "category": "mock_subject",
+    "difficulty": "Beginner",
+    "subject": "Operating Systems",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Introductory 25-question subject drill designed to establish core GATE fundamentals without heavy multi-topic traps.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-sub-operating-systems::q1",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 20 ns, main memory access time of 100 ns, and TLB hit ratio of 85%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 134.9,
+        "max": 135.1,
+        "exact": 135
+      },
+      "solution": "EMAT = 0.85×(20+100) + 0.15×(20+200) = 135 ns.",
+      "steps": [
+        "TLB Hit cost = 20 + 100 = 120 ns (probability 0.85).",
+        "TLB Miss cost = 20 + 2×100 = 220 ns (probability 0.15).",
+        "EMAT = 135 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q2",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A processor uses a 32-bit virtual address space, 8 KB page size, and 8-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Offset = 13 bits ⇒ VPN = 19 bits. Each page holds 8KB / 8B = 2^10 entries. Levels = ceil(19 / 10) = 2.",
+      "steps": [
+        "Page offset bits = log2(8 KB) = 13.",
+        "VPN bits = 32 − 13 = 19.",
+        "Bits indexed per level = 13 − log2(8) = 10.",
+        "Levels = ceil(19 / 10) = 2."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q3",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 4 concurrent processes, each requiring at most 3 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Worst-case deadlock holds (3 - 1) instances per process = 4 × 2 = 8. Adding 1 more instance guarantees at least one process finishes ⇒ 9.",
+      "steps": [
+        "Maximum resources that can still deadlock = n × (k - 1) = 4 × 2 = 8.",
+        "Add 1 to guarantee deadlock freedom: 8 + 1 = 9."
+      ],
+      "keyConcept": "Pigeonhole Principle for Deadlock-Free Resource Allocation: R_min = Σ(M_i - 1) + 1",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q4",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 18. Subsequently, 16 wait (P) operations and 6 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 18 - 16 + 6 = 8.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 18 − 16 + 6 = 8."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q5",
+      "subject": "Operating Systems",
+      "topic": "Processes, Threads & Scheduling",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following resources are SHARED among user-level or kernel-level threads belonging to the SAME process?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heap memory and global/static variables"
+        },
+        {
+          "id": "B",
+          "text": "Open file descriptors"
+        },
+        {
+          "id": "C",
+          "text": "CPU register set and Program Counter (PC)"
+        },
+        {
+          "id": "D",
+          "text": "Address space code (text) segment"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Threads within a process share the code segment (D), data/heap (A), and open file descriptors (B), while each thread maintains its own private stack, register state, and Program Counter (C is false).",
+      "steps": [
+        "Shared across sibling threads: Text, Data, Heap, Open files, Signals.",
+        "Private per thread: Stack, Registers, Program Counter, Thread ID."
+      ],
+      "keyConcept": "Thread Context vs. Process Address Space Sharing",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q6",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 20 ns, main memory access time of 80 ns, and TLB hit ratio of 95%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 103.9,
+        "max": 104.1,
+        "exact": 104
+      },
+      "solution": "EMAT = 0.95×(20+80) + 0.05×(20+160) = 104 ns.",
+      "steps": [
+        "TLB Hit cost = 20 + 80 = 100 ns (probability 0.95).",
+        "TLB Miss cost = 20 + 2×80 = 180 ns (probability 0.05).",
+        "EMAT = 104 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q7",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A processor uses a 48-bit virtual address space, 8 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Offset = 13 bits ⇒ VPN = 35 bits. Each page holds 8KB / 4B = 2^11 entries. Levels = ceil(35 / 11) = 4.",
+      "steps": [
+        "Page offset bits = log2(8 KB) = 13.",
+        "VPN bits = 48 − 13 = 35.",
+        "Bits indexed per level = 13 − log2(4) = 11.",
+        "Levels = ceil(35 / 11) = 4."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q8",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 10 ns, main memory access time of 100 ns, and TLB hit ratio of 85%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 124.9,
+        "max": 125.1,
+        "exact": 125
+      },
+      "solution": "EMAT = 0.85×(10+100) + 0.15×(10+200) = 125 ns.",
+      "steps": [
+        "TLB Hit cost = 10 + 100 = 110 ns (probability 0.85).",
+        "TLB Miss cost = 10 + 2×100 = 210 ns (probability 0.15).",
+        "EMAT = 125 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q9",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 8. Subsequently, 16 wait (P) operations and 7 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": -1,
+        "max": -1,
+        "exact": -1
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 8 - 16 + 7 = -1.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 8 − 16 + 7 = -1."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q10",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 3 concurrent processes, each requiring at most 3 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Minimum resources = 3 × (3 - 1) + 1 = 7.",
+      "steps": [
+        "R_min = 3 × 2 + 1 = 7."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "D": "Correct: 3 × (3 - 1) + 1 = 7."
+      },
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q11",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 15 ns, main memory access time of 80 ns, and TLB hit ratio of 85%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 106.9,
+        "max": 107.1,
+        "exact": 107
+      },
+      "solution": "EMAT = 0.85×(15+80) + 0.15×(15+160) = 107 ns.",
+      "steps": [
+        "TLB Hit cost = 15 + 80 = 95 ns (probability 0.85).",
+        "TLB Miss cost = 15 + 2×80 = 175 ns (probability 0.15).",
+        "EMAT = 107 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q12",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A processor uses a 32-bit virtual address space, 8 KB page size, and 4-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Offset = 13 bits ⇒ VPN = 19 bits. Each page holds 8KB / 4B = 2^11 entries. Levels = ceil(19 / 11) = 2.",
+      "steps": [
+        "Page offset bits = log2(8 KB) = 13.",
+        "VPN bits = 32 − 13 = 19.",
+        "Bits indexed per level = 13 − log2(4) = 11.",
+        "Levels = ceil(19 / 11) = 2."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q13",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 3 concurrent processes, each requiring at most 5 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum resources = 3 × (5 - 1) + 1 = 13.",
+      "steps": [
+        "R_min = 3 × 4 + 1 = 13."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "B": "Correct: 3 × (5 - 1) + 1 = 13.",
+        "C": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "D": "Incorrect: Does not account for per-process holdings."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q14",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 20. Subsequently, 13 wait (P) operations and 6 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 13,
+        "max": 13,
+        "exact": 13
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 20 - 13 + 6 = 13.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 20 − 13 + 6 = 13."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q15",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 15 ns, main memory access time of 120 ns, and TLB hit ratio of 80%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 158.9,
+        "max": 159.1,
+        "exact": 159
+      },
+      "solution": "EMAT = 0.8×(15+120) + 0.20×(15+240) = 159 ns.",
+      "steps": [
+        "TLB Hit cost = 15 + 120 = 135 ns (probability 0.8).",
+        "TLB Miss cost = 15 + 2×120 = 255 ns (probability 0.20).",
+        "EMAT = 159 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q16",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 15 ns, main memory access time of 100 ns, and TLB hit ratio of 90%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 124.9,
+        "max": 125.1,
+        "exact": 125
+      },
+      "solution": "EMAT = 0.9×(15+100) + 0.10×(15+200) = 125 ns.",
+      "steps": [
+        "TLB Hit cost = 15 + 100 = 115 ns (probability 0.9).",
+        "TLB Miss cost = 15 + 2×100 = 215 ns (probability 0.10).",
+        "EMAT = 125 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q17",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A processor uses a 40-bit virtual address space, 8 KB page size, and 8-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Offset = 13 bits ⇒ VPN = 27 bits. Each page holds 8KB / 8B = 2^10 entries. Levels = ceil(27 / 10) = 3.",
+      "steps": [
+        "Page offset bits = log2(8 KB) = 13.",
+        "VPN bits = 40 − 13 = 27.",
+        "Bits indexed per level = 13 − log2(8) = 10.",
+        "Levels = ceil(27 / 10) = 3."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q18",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 4 concurrent processes, each requiring at most 6 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum resources = 4 × (6 - 1) + 1 = 21.",
+      "steps": [
+        "R_min = 4 × 5 + 1 = 21."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Does not account for per-process holdings.",
+        "B": "Correct: 4 × (6 - 1) + 1 = 21.",
+        "C": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "D": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q19",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 11. Subsequently, 14 wait (P) operations and 9 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 11 - 14 + 9 = 6.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 11 − 14 + 9 = 6."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q20",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 3 concurrent processes, each requiring at most 6 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum resources = 3 × (6 - 1) + 1 = 16.",
+      "steps": [
+        "R_min = 3 × 5 + 1 = 16."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "B": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "C": "Correct: 3 × (6 - 1) + 1 = 16.",
+        "D": "Incorrect: Does not account for per-process holdings."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q21",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 20 ns, main memory access time of 120 ns, and TLB hit ratio of 85%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 157.9,
+        "max": 158.1,
+        "exact": 158
+      },
+      "solution": "EMAT = 0.85×(20+120) + 0.15×(20+240) = 158 ns.",
+      "steps": [
+        "TLB Hit cost = 20 + 120 = 140 ns (probability 0.85).",
+        "TLB Miss cost = 20 + 2×120 = 260 ns (probability 0.15).",
+        "EMAT = 158 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q22",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 5 concurrent processes, each requiring at most 4 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum resources = 5 × (4 - 1) + 1 = 16.",
+      "steps": [
+        "R_min = 5 × 3 + 1 = 16."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "B": "Incorrect: Does not account for per-process holdings.",
+        "C": "Correct: 5 × (4 - 1) + 1 = 16.",
+        "D": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock."
+      },
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q23",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 6 concurrent processes, each requiring at most 5 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "correctAnswer": {
+        "min": 25,
+        "max": 25,
+        "exact": 25
+      },
+      "solution": "Worst-case deadlock holds (5 - 1) instances per process = 6 × 4 = 24. Adding 1 more instance guarantees at least one process finishes ⇒ 25.",
+      "steps": [
+        "Maximum resources that can still deadlock = n × (k - 1) = 6 × 4 = 24.",
+        "Add 1 to guarantee deadlock freedom: 24 + 1 = 25."
+      ],
+      "keyConcept": "Pigeonhole Principle for Deadlock-Free Resource Allocation: R_min = Σ(M_i - 1) + 1",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q24",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 10. Subsequently, 11 wait (P) operations and 12 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 11,
+        "max": 11,
+        "exact": 11
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 10 - 11 + 12 = 11.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 10 − 11 + 12 = 11."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-operating-systems::q25",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 20 ns, main memory access time of 80 ns, and TLB hit ratio of 85%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 111.9,
+        "max": 112.1,
+        "exact": 112
+      },
+      "solution": "EMAT = 0.85×(20+80) + 0.15×(20+160) = 112 ns.",
+      "steps": [
+        "TLB Hit cost = 20 + 80 = 100 ns (probability 0.85).",
+        "TLB Miss cost = 20 + 2×80 = 180 ns (probability 0.15).",
+        "EMAT = 112 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-hard-sub-computer-organization-and-architecture",
+    "title": "Computer Organization and Architecture — Extremely Hard Subject Test",
+    "shortTitle": "Computer Organization and Architecture (Extremely Hard)",
+    "category": "mock_subject",
+    "difficulty": "Extremely Hard",
+    "subject": "Computer Organization and Architecture",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Advanced 25-question subject gauntlet engineered to stress-test conceptual depth and speed under pressure.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A byte-addressable system with a 36-bit physical address space uses a 128 KB 4-way set-associative cache with 32-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "correctAnswer": {
+        "min": 21,
+        "max": 21,
+        "exact": 21
+      },
+      "solution": "Block offset = log2(32) = 5 bits. Lines = 128KB/32B = 2^12. Sets = Lines/4 = 2^10 ⇒ 10 index bits. Tag = 36 - 10 - 5 = 21 bits.",
+      "steps": [
+        "Offset bits = log2(32) = 5.",
+        "Cache lines = 2^17 / 2^5 = 2^12.",
+        "Sets = 2^12 / 4 = 2^10 ⇒ Index bits = 10.",
+        "Tag bits = 36 − 10 − 5 = 21."
+      ],
+      "keyConcept": "Cache Address Partitioning: Tag = Physical Bits − Set Index − Block Offset",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q2",
+      "questionNumber": 2,
+      "section": "Computer Science & IT",
+      "subject": "Computer Organization and Architecture",
+      "topic": "IEEE-754 Single Precision Floating Point",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "What decimal value is represented by the 32-bit IEEE-754 single-precision floating-point hexadecimal word 0xC1C80000?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-25.0"
+        },
+        {
+          "id": "B",
+          "text": "-12.5"
+        },
+        {
+          "id": "C",
+          "text": "+25.0"
+        },
+        {
+          "id": "D",
+          "text": "-50.0"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "0xC1C80000 in binary: 1100 0001 1100 1000 ... Sign bit S = 1 (negative). Next 8 exponent bits = 10000011₂ = 131 ⇒ unbiased exponent E = 131 − 127 = 4. Mantissa bits = 1001000...₂ = 1/2 + 1/16 = 0.5625. Value = −(1 + 0.5625) × 2^4 = −1.5625 × 16 = −25.0.",
+      "steps": [
+        "Hex 0xC1C80000 = 1 | 10000011 | 10010000000000000000000.",
+        "Sign = 1 (−); Exponent = 131 − 127 = 4.",
+        "Significand = 1.1001₂ = 1 + 0.5 + 0.0625 = 1.5625.",
+        "Value = −1.5625 × 2^4 = −25.0."
+      ],
+      "keyConcept": "IEEE-754 Single Precision Format: (−1)^S × (1.M) × 2^(E−127)"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q3",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 5 ns, a hit rate of 85%, and a miss penalty of 80 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "73 ns"
+        },
+        {
+          "id": "B",
+          "text": "85 ns"
+        },
+        {
+          "id": "C",
+          "text": "17 ns"
+        },
+        {
+          "id": "D",
+          "text": "16.25 ns"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "AMAT = 5 + 0.15 × 80 = 17 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 17 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate.",
+        "B": "Incorrect: Assumes 100% miss rate.",
+        "C": "Correct: 5 + 0.15 × 80 = 17 ns.",
+        "D": "Incorrect: Omits L1 lookup time on cache misses."
+      },
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q4",
+      "questionNumber": 4,
+      "section": "Computer Science & IT",
+      "subject": "Computer Organization and Architecture",
+      "topic": "5-Stage Pipeline Forwarding & Load-Use Stalls",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider a classic 5-stage RISC pipeline (IF, ID, EX, MEM, WB) with full operand forwarding (EX→EX and MEM→EX) and register file write-then-read within the same cycle. Execute the 4-instruction sequence: I1: LW R1, 0(R2); I2: ADD R3, R1, R4; I3: SUB R5, R3, R1; I4: SW R5, 4(R2). How many total clock cycles are required to complete all 4 instructions (from I1 entering IF to I4 finishing WB)?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Ideal 4 instructions take 5 + (4 − 1) = 8 cycles. Check hazards: I1(LW R1) → I2(ADD uses R1) is a Load-Use RAW hazard -> requires 1 mandatory stall cycle even with forwarding (R1 available after MEM of I1, forwarded to EX of I2). I2(ADD R3) → I3(SUB uses R3) is resolved via EX→EX forwarding (0 stalls). I3(SUB R5) → I4(SW stores R5) forwards to EX/MEM (0 stalls). Total cycles = 8 + 1 = 9.",
+      "steps": [
+        "Without stalls, 4 instructions in a 5-stage pipeline require 5 + (4 − 1) = 8 cycles.",
+        "I1 (LW R1) → I2 (ADD uses R1): Load-use hazard requires 1 bubble even with full forwarding.",
+        "I2 → I3 (EX→EX forwarding) and I3 → I4 (EX→MEM forwarding) incur 0 stalls.",
+        "Total clock cycles = 8 + 1 = 9."
+      ],
+      "keyConcept": "5-Stage Pipeline Timing with Forwarding & Load-Use Hazard Stalls"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q5",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Pipeline Hazards & DMA",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Which of the following statements regarding CPU pipelining and I/O transfers are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operand forwarding (bypassing) can eliminate all RAW stalls caused by a load-use hazard in a classic 5-stage RISC pipeline."
+        },
+        {
+          "id": "B",
+          "text": "Register renaming eliminates WAR (anti-dependency) and WAW (output dependency) hazards."
+        },
+        {
+          "id": "C",
+          "text": "DMA (Direct Memory Access) reduces CPU intervention during bulk block transfers between I/O devices and main memory."
+        },
+        {
+          "id": "D",
+          "text": "A write-back cache requires a dirty bit per cache line to track modified blocks."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Load-use hazards still require 1 bubble even with forwarding in a classic 5-stage pipeline because data is only ready after MEM (A is false). Register renaming removes false dependencies WAR/WAW (B). DMA offloads bulk data movement from CPU (C). Write-back caches use dirty bits to avoid writing unmodified blocks on eviction (D).",
+      "steps": [
+        "A: False — Load produces data at end of MEM stage, whereas next instruction needs it at start of EX ⇒ 1 stall cycle unavoidable without scheduling.",
+        "B, C, D: Standard true architectural principles."
+      ],
+      "keyConcept": "Pipeline Hazards, Register Renaming, DMA, and Write-Back Cache Policies",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q6",
+      "questionNumber": 6,
+      "section": "Computer Science & IT",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Two-Level Cache AMAT & Write Policies",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "A memory hierarchy has an L1 cache (hit time = 2 cycles, local miss rate = 10%), an L2 cache (hit time = 10 cycles, local miss rate = 20%), and main memory (miss penalty = 100 cycles). What is the Average Memory Access Time (AMAT) in clock cycles?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "AMAT = T_L1 + MR_L1 × (T_L2 + MR_L2 × T_Mem) = 2 + 0.10 × (10 + 0.20 × 100) = 2 + 0.10 × (10 + 20) = 2 + 3 = 5 cycles.",
+      "steps": [
+        "L2 effective miss penalty = 10 + 0.20 × 100 = 30 cycles.",
+        "AMAT = 2 + 0.10 × 30 = 5 cycles."
+      ],
+      "keyConcept": "Hierarchical Multi-Level Cache AMAT Formula"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q7",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 5-stage instruction pipeline has stage latencies of 160, 180, 220, 100, 100 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.27,
+        "max": 3.33,
+        "exact": 3.3
+      },
+      "solution": "Non-pipelined time = 160 + 180 + 220 + 100 + 100 = 760 ps. Pipelined cycle = max(160, 180, 220, 100, 100) + 10 = 230 ps. Speedup = 760 / 230 ≈ 3.3.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 760 ps.",
+        "T_pipelined = max(stage delays) + latch = 220 + 10 = 230 ps.",
+        "Speedup = 760 / 230 ≈ 3.3."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q8",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 4 ns, a hit rate of 85%, and a miss penalty of 50 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11.5 ns"
+        },
+        {
+          "id": "B",
+          "text": "54 ns"
+        },
+        {
+          "id": "C",
+          "text": "10.9 ns"
+        },
+        {
+          "id": "D",
+          "text": "46.5 ns"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "AMAT = 4 + 0.15 × 50 = 11.5 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 11.5 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Correct: 4 + 0.15 × 50 = 11.5 ns.",
+        "B": "Incorrect: Assumes 100% miss rate.",
+        "C": "Incorrect: Omits L1 lookup time on cache misses.",
+        "D": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate."
+      },
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q9",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A pipelined processor has an ideal base CPI of 1. Conditional branch instructions account for 25% of all executed instructions, and every branch incurs a penalty of 2 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.48,
+        "max": 1.52,
+        "exact": 1.5
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1 + 0.25 × 2 = 1.5.",
+      "steps": [
+        "Stall cycles per instruction = 25% × 2 = 0.5.",
+        "Effective CPI = 1 + 0.5 = 1.5."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q10",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 10 ns, a hit rate of 80%, and a miss penalty of 40 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 17.95,
+        "max": 18.05,
+        "exact": 18
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 10 + 0.2 × 40 = 18 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.8 = 0.2.",
+        "AMAT = 10 + (0.2 × 40) = 18 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty",
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q11",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A byte-addressable system with a 40-bit physical address space uses a 16 KB direct-mapped cache with 64-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26 bits"
+        },
+        {
+          "id": "B",
+          "text": "8 bits"
+        },
+        {
+          "id": "C",
+          "text": "32 bits"
+        },
+        {
+          "id": "D",
+          "text": "None of the above (1)"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Tag bits = 40 - 8 - 6 = 26.",
+      "steps": [
+        "Tag = 40 - 8 (index) - 6 (offset) = 26 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Correct: 40 - 8 - 6 = 26 bits.",
+        "B": "Incorrect: This is the number of set index bits, not tag bits.",
+        "C": "Incorrect: Forgets to subtract block offset bits.",
+        "D": "Incorrect: Exact computed value appears among the options."
+      },
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q12",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 5-stage instruction pipeline has stage latencies of 250, 150, 100, 140, 230 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.32,
+        "max": 3.38,
+        "exact": 3.35
+      },
+      "solution": "Non-pipelined time = 250 + 150 + 100 + 140 + 230 = 870 ps. Pipelined cycle = max(250, 150, 100, 140, 230) + 10 = 260 ps. Speedup = 870 / 260 ≈ 3.35.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 870 ps.",
+        "T_pipelined = max(stage delays) + latch = 250 + 10 = 260 ps.",
+        "Speedup = 870 / 260 ≈ 3.35."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q13",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 10 ns, a hit rate of 90%, and a miss penalty of 50 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 14.95,
+        "max": 15.05,
+        "exact": 15
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 10 + 0.1 × 50 = 15 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.9 = 0.1.",
+        "AMAT = 10 + (0.1 × 50) = 15 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q14",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A pipelined processor has an ideal base CPI of 1.5. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 3 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 2.08,
+        "max": 2.12,
+        "exact": 2.1
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1.5 + 0.2 × 3 = 2.1.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 3 = 0.6000000000000001.",
+        "Effective CPI = 1.5 + 0.6000000000000001 = 2.1."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q15",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 5 ns, a hit rate of 95%, and a miss penalty of 40 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 ns"
+        },
+        {
+          "id": "B",
+          "text": "43 ns"
+        },
+        {
+          "id": "C",
+          "text": "7 ns"
+        },
+        {
+          "id": "D",
+          "text": "6.75 ns"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "AMAT = 5 + 0.05 × 40 = 7 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 7 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Assumes 100% miss rate.",
+        "B": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate.",
+        "C": "Correct: 5 + 0.05 × 40 = 7 ns.",
+        "D": "Incorrect: Omits L1 lookup time on cache misses."
+      },
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q16",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A byte-addressable system with a 40-bit physical address space uses a 32 KB 4-way set-associative cache with 128-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "correctAnswer": {
+        "min": 27,
+        "max": 27,
+        "exact": 27
+      },
+      "solution": "Block offset = log2(128) = 7 bits. Lines = 32KB/128B = 2^8. Sets = Lines/4 = 2^6 ⇒ 6 index bits. Tag = 40 - 6 - 7 = 27 bits.",
+      "steps": [
+        "Offset bits = log2(128) = 7.",
+        "Cache lines = 2^15 / 2^7 = 2^8.",
+        "Sets = 2^8 / 4 = 2^6 ⇒ Index bits = 6.",
+        "Tag bits = 40 − 6 − 7 = 27."
+      ],
+      "keyConcept": "Cache Address Partitioning: Tag = Physical Bits − Set Index − Block Offset",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q17",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 6-stage instruction pipeline has stage latencies of 110, 240, 130, 180, 140, 250 ps respectively, with a pipeline buffer delay of 20 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.86,
+        "max": 3.92,
+        "exact": 3.89
+      },
+      "solution": "Non-pipelined time = 110 + 240 + 130 + 180 + 140 + 250 = 1050 ps. Pipelined cycle = max(110, 240, 130, 180, 140, 250) + 20 = 270 ps. Speedup = 1050 / 270 ≈ 3.89.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 1050 ps.",
+        "T_pipelined = max(stage delays) + latch = 250 + 20 = 270 ps.",
+        "Speedup = 1050 / 270 ≈ 3.89."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q18",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 4 ns, a hit rate of 90%, and a miss penalty of 40 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7.6 ns"
+        },
+        {
+          "id": "B",
+          "text": "8 ns"
+        },
+        {
+          "id": "C",
+          "text": "40 ns"
+        },
+        {
+          "id": "D",
+          "text": "44 ns"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "AMAT = 4 + 0.1 × 40 = 8 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 8 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Omits L1 lookup time on cache misses.",
+        "B": "Correct: 4 + 0.1 × 40 = 8 ns.",
+        "C": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate.",
+        "D": "Incorrect: Assumes 100% miss rate."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q19",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A pipelined processor has an ideal base CPI of 1.2. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 4 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.98,
+        "max": 2.02,
+        "exact": 2
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1.2 + 0.2 × 4 = 2.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 4 = 0.8.",
+        "Effective CPI = 1.2 + 0.8 = 2."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q20",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 5 ns, a hit rate of 85%, and a miss penalty of 100 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19.25 ns"
+        },
+        {
+          "id": "B",
+          "text": "105 ns"
+        },
+        {
+          "id": "C",
+          "text": "20 ns"
+        },
+        {
+          "id": "D",
+          "text": "90 ns"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "AMAT = 5 + 0.15 × 100 = 20 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 20 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Omits L1 lookup time on cache misses.",
+        "B": "Incorrect: Assumes 100% miss rate.",
+        "C": "Correct: 5 + 0.15 × 100 = 20 ns.",
+        "D": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q21",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A byte-addressable system with a 32-bit physical address space uses a 128 KB 8-way set-associative cache with 128-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 bits"
+        },
+        {
+          "id": "B",
+          "text": "18 bits"
+        },
+        {
+          "id": "C",
+          "text": "15 bits"
+        },
+        {
+          "id": "D",
+          "text": "7 bits"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Tag bits = 32 - 7 - 7 = 18.",
+      "steps": [
+        "Tag = 32 - 7 (index) - 7 (offset) = 18 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to subtract block offset bits.",
+        "B": "Correct: 32 - 7 - 7 = 18 bits.",
+        "C": "Incorrect: Ignores associativity when computing set index bits.",
+        "D": "Incorrect: This is the number of set index bits, not tag bits."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q22",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A 6-stage instruction pipeline has stage latencies of 210, 130, 120, 100, 140, 240 ps respectively, with a pipeline buffer delay of 20 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.59,
+        "max": 3.65,
+        "exact": 3.62
+      },
+      "solution": "Non-pipelined time = 210 + 130 + 120 + 100 + 140 + 240 = 940 ps. Pipelined cycle = max(210, 130, 120, 100, 140, 240) + 20 = 260 ps. Speedup = 940 / 260 ≈ 3.62.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 940 ps.",
+        "T_pipelined = max(stage delays) + latch = 240 + 20 = 260 ps.",
+        "Speedup = 940 / 260 ≈ 3.62."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q23",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 4 ns, a hit rate of 95%, and a miss penalty of 80 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 ns"
+        },
+        {
+          "id": "B",
+          "text": "80 ns"
+        },
+        {
+          "id": "C",
+          "text": "84 ns"
+        },
+        {
+          "id": "D",
+          "text": "7.8 ns"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "AMAT = 4 + 0.05 × 80 = 8 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 8 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Correct: 4 + 0.05 × 80 = 8 ns.",
+        "B": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate.",
+        "C": "Incorrect: Assumes 100% miss rate.",
+        "D": "Incorrect: Omits L1 lookup time on cache misses."
+      },
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q24",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A pipelined processor has an ideal base CPI of 1. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 2 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.38,
+        "max": 1.42,
+        "exact": 1.4
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1 + 0.2 × 2 = 1.4.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 2 = 0.4.",
+        "Effective CPI = 1 + 0.4 = 1.4."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-computer-organization-and-architecture::q25",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "An L1 cache has a hit time of 10 ns, a hit rate of 85%, and a miss penalty of 50 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 17.45,
+        "max": 17.55,
+        "exact": 17.5
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 10 + 0.15 × 50 = 17.5 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.85 = 0.15.",
+        "AMAT = 10 + (0.15 × 50) = 17.5 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-sub-engineering-mathematics",
+    "title": "Engineering Mathematics — Beginner Subject Test",
+    "shortTitle": "Engineering Mathematics (Beginner)",
+    "category": "mock_subject",
+    "difficulty": "Beginner",
+    "subject": "Engineering Mathematics",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Introductory 25-question subject drill designed to establish core GATE fundamentals without heavy multi-topic traps.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 2, -3, and 3. What is the determinant of the matrix (M + 2I)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-10"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "-20"
+        },
+        {
+          "id": "D",
+          "text": "-16"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By eigenvalue shift property, eigenvalues of M + 2I are 4, -1, 5. Their product is -20.",
+      "steps": [
+        "Shift each eigenvalue by +2: {4, -1, 5}.",
+        "Multiply all three shifted eigenvalues to obtain -20."
+      ],
+      "keyConcept": "det(M + cI) = Π(λ_i + c)",
+      "optionExplanations": {
+        "A": "Incorrect: Determinant is not additive over matrices.",
+        "B": "Incorrect: Uses subtraction (λ - 2) instead of addition (λ + 2).",
+        "C": "Correct: Product of shifted eigenvalues (4)(-1)(5) = -20.",
+        "D": "Incorrect: det(M + cI) is not det(M) + c."
+      },
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q2",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A connected simple planar graph G has 20 vertices and 23 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Using Euler's formula F = E - V + 2 = 23 - 20 + 2 = 5.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 20, E = 23.",
+        "F = 5."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Incorrect: Omits the unbounded exterior face.",
+        "B": "Correct: F = 23 - 20 + 2 = 5.",
+        "C": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "D": "Incorrect: Forgets the constant +2 term in V - E + F = 2."
+      },
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q3",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 4, p = 1/6). What is the expected value E[X]? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 0.65,
+        "max": 0.69,
+        "exact": 0.67
+      },
+      "solution": "For X ~ Binomial(n, p), E[X] = n · p = 4 × (1/6) = 0.67.",
+      "steps": [
+        "Expectation of Binomial(n, p) is E[X] = np.",
+        "Compute 4 × 1 / 6 = 4 / 6 ≈ 0.67."
+      ],
+      "keyConcept": "Binomial Distribution: E[X] = np, Var(X) = np(1 - p)",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q4",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let |A| = 4 and |B| = 4. How many distinct binary relations exist from set A to set B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "256"
+        },
+        {
+          "id": "B",
+          "text": "131072"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "65536"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Exact count = 65536.",
+      "steps": [
+        "Apply standard set-theoretic counting formula to get 65536."
+      ],
+      "keyConcept": "Relations Count = 2^(|A||B|)",
+      "optionExplanations": {
+        "A": "Incorrect: Reverses domain and codomain exponents.",
+        "B": "Incorrect: Doubles the exact combinatorial count.",
+        "C": "Incorrect: Computes Cartesian product size |A × B| rather than total mappings/subsets.",
+        "D": "Correct: 2^(16) = 65536."
+      },
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q5",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let A be an n × n real symmetric matrix. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All eigenvalues of A are real numbers."
+        },
+        {
+          "id": "B",
+          "text": "Eigenvectors corresponding to distinct eigenvalues of A are orthogonal."
+        },
+        {
+          "id": "C",
+          "text": "A is always invertible."
+        },
+        {
+          "id": "D",
+          "text": "A is orthogonally diagonalizable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "By the Spectral Theorem, every real symmetric matrix has real eigenvalues (A), orthogonal eigenspaces for distinct eigenvalues (B), and is orthogonally diagonalizable (D). A zero matrix is symmetric yet not invertible (C is false).",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Linear Algebra Structural Properties",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q6",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(6x) / (3x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "3/6"
+        },
+        {
+          "id": "D",
+          "text": "6/3"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By L'Hôpital's rule, (6 cos(6x)) / 3 evaluated at x=0 equals 6/3.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 6/3."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the inner scaling factors a and b.",
+        "B": "Incorrect: Both numerator and denominator vanish at the same linear rate.",
+        "C": "Incorrect: Inverts numerator and denominator coefficients.",
+        "D": "Correct: By L'Hôpital's rule, limit is 6/3."
+      },
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q7",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A simple undirected 6-regular graph has 24 vertices. How many edges does this graph contain?",
+      "correctAnswer": {
+        "min": 72,
+        "max": 72,
+        "exact": 72
+      },
+      "solution": "By the Handshaking Lemma, Σ deg(v) = 2|E| ⇒ 24 × 6 = 2|E| ⇒ |E| = 72.",
+      "steps": [
+        "Handshaking Lemma: sum of all vertex degrees equals twice the number of edges.",
+        "Total degree sum = 24 × 6 = 144.",
+        "Number of edges = 144 / 2 = 72."
+      ],
+      "keyConcept": "Handshaking Lemma: Σ deg(v) = 2|E|",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q8",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 3, -2, and 4. What is the determinant of the matrix (M + 3I)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "-21"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By eigenvalue shift property, eigenvalues of M + 3I are 6, 1, 7. Their product is 42.",
+      "steps": [
+        "Shift each eigenvalue by +3: {6, 1, 7}.",
+        "Multiply all three shifted eigenvalues to obtain 42."
+      ],
+      "keyConcept": "det(M + cI) = Π(λ_i + c)",
+      "optionExplanations": {
+        "A": "Incorrect: Determinant is not additive over matrices.",
+        "B": "Incorrect: Uses subtraction (λ - 3) instead of addition (λ + 3).",
+        "C": "Correct: Product of shifted eigenvalues (6)(1)(7) = 42.",
+        "D": "Incorrect: det(M + cI) is not det(M) + c."
+      },
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q9",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A connected simple planar graph G has 17 vertices and 33 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Using Euler's formula F = E - V + 2 = 33 - 17 + 2 = 18.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 17, E = 33.",
+        "F = 18."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "B": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "C": "Incorrect: Omits the unbounded exterior face.",
+        "D": "Correct: F = 33 - 17 + 2 = 18."
+      },
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q10",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 5, p = 1/6). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.69"
+        },
+        {
+          "id": "B",
+          "text": "0.83"
+        },
+        {
+          "id": "C",
+          "text": "4.17"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "E[X] = np = 5 × (1/6) = 0.83.",
+      "steps": [
+        "E[X] = n · p = 0.83."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Incorrect: This is the variance np(1-p), not the expectation.",
+        "B": "Correct: E[X] = np = 0.83.",
+        "C": "Incorrect: Computes n(1-p) instead of np.",
+        "D": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial."
+      },
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q11",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let |A| = 5 and |B| = 3. How many distinct functions f: A → B exist from set A to set B?",
+      "correctAnswer": {
+        "min": 243,
+        "max": 243,
+        "exact": 243
+      },
+      "solution": "Each of the 5 elements in A independently maps to any of the 3 elements in B, yielding |B|^|A| = 3^5 = 243.",
+      "steps": [
+        "Number of functions from A to B = |B|^|A| = 3^5 = 243."
+      ],
+      "keyConcept": "Number of Functions: |B|^|A|",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q12",
+      "subject": "Engineering Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following propositional logic formulas are TAUTOLOGIES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "((P → Q) ∧ P) → Q"
+        },
+        {
+          "id": "B",
+          "text": "(P → Q) ↔ (¬Q → ¬P)"
+        },
+        {
+          "id": "C",
+          "text": "(P → Q) → (Q → P)"
+        },
+        {
+          "id": "D",
+          "text": "P → (Q → P)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Modus Ponens (A), Contrapositive equivalence (B), and Weakening P → (Q → P) (D) are valid tautologies. Converse implication (C) fails when P = False and Q = True.",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Propositional & First-Order Logic Structural Properties",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q13",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(3x) / (2x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3/2"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "By L'Hôpital's rule, (3 cos(3x)) / 2 evaluated at x=0 equals 3/2.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 3/2."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the inner scaling factors a and b.",
+        "B": "Correct: By L'Hôpital's rule, limit is 3/2.",
+        "C": "Incorrect: Inverts numerator and denominator coefficients.",
+        "D": "Incorrect: Both numerator and denominator vanish at the same linear rate."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q14",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A simple undirected 3-regular graph has 16 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "27"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By the Handshaking Lemma, |E| = (16 × 3) / 2 = 24.",
+      "steps": [
+        "2|E| = 16 × 3 ⇒ |E| = 24."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to divide the degree sum by 2.",
+        "B": "Incorrect: Off-by-one miscalculation.",
+        "C": "Correct: (16 × 3) / 2 = 24.",
+        "D": "Incorrect: Overcounts edges."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q15",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 2, -2, and 2. What is the determinant of the matrix (M + 3I)?",
+      "correctAnswer": {
+        "min": 25,
+        "max": 25,
+        "exact": 25
+      },
+      "solution": "Eigenvalues of M + 3I are λ_i + 3, namely 5, 1, and 5. Determinant = (5) × (1) × (5) = 25.",
+      "steps": [
+        "If λ is an eigenvalue of M, then λ + 3 is an eigenvalue of M + 3I.",
+        "Shifted eigenvalues: 5, 1, 5.",
+        "Determinant equals the product of eigenvalues: (5)(1)(5) = 25."
+      ],
+      "keyConcept": "Eigenvalue Shift Theorem: det(M + cI) = Π(λ_i + c)",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q16",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A connected simple planar graph G has 9 vertices and 20 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Using Euler's formula F = E - V + 2 = 20 - 9 + 2 = 13.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 9, E = 20.",
+        "F = 13."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Incorrect: Adds 2 twice in Euler’s identity.",
+        "B": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "C": "Incorrect: Omits the unbounded exterior face.",
+        "D": "Correct: F = 20 - 9 + 2 = 13."
+      },
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q17",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 9, p = 3/7). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "3.86"
+        },
+        {
+          "id": "B",
+          "text": "2.2"
+        },
+        {
+          "id": "C",
+          "text": "5.14"
+        },
+        {
+          "id": "D",
+          "text": "2.33"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "E[X] = np = 9 × (3/7) = 3.86.",
+      "steps": [
+        "E[X] = n · p = 3.86."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Correct: E[X] = np = 3.86.",
+        "B": "Incorrect: This is the variance np(1-p), not the expectation.",
+        "C": "Incorrect: Computes n(1-p) instead of np.",
+        "D": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q18",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let |A| = 4 and |B| = 2. How many distinct binary relations exist from set A to set B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "256"
+        },
+        {
+          "id": "D",
+          "text": "512"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Exact count = 256.",
+      "steps": [
+        "Apply standard set-theoretic counting formula to get 256."
+      ],
+      "keyConcept": "Relations Count = 2^(|A||B|)",
+      "optionExplanations": {
+        "A": "Incorrect: Computes Cartesian product size |A × B| rather than total mappings/subsets.",
+        "B": "Incorrect: Reverses domain and codomain exponents.",
+        "C": "Correct: 2^(8) = 256.",
+        "D": "Incorrect: Doubles the exact combinatorial count."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q19",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 4, -2, and 4. What is the determinant of the matrix (M + 3I)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "-29"
+        },
+        {
+          "id": "D",
+          "text": "-5"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "By eigenvalue shift property, eigenvalues of M + 3I are 7, 1, 7. Their product is 49.",
+      "steps": [
+        "Shift each eigenvalue by +3: {7, 1, 7}.",
+        "Multiply all three shifted eigenvalues to obtain 49."
+      ],
+      "keyConcept": "det(M + cI) = Π(λ_i + c)",
+      "optionExplanations": {
+        "A": "Incorrect: Exact computed value appears among the options.",
+        "B": "Correct: Product of shifted eigenvalues (7)(1)(7) = 49.",
+        "C": "Incorrect: det(M + cI) is not det(M) + c.",
+        "D": "Incorrect: Determinant is not additive over matrices."
+      },
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q20",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(5x) / (7x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "7/5"
+        },
+        {
+          "id": "C",
+          "text": "5/7"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "By L'Hôpital's rule, (5 cos(5x)) / 7 evaluated at x=0 equals 5/7.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 5/7."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the inner scaling factors a and b.",
+        "B": "Incorrect: Inverts numerator and denominator coefficients.",
+        "C": "Correct: By L'Hôpital's rule, limit is 5/7.",
+        "D": "Incorrect: Both numerator and denominator vanish at the same linear rate."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q21",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A simple undirected 5-regular graph has 14 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By the Handshaking Lemma, |E| = (14 × 5) / 2 = 35.",
+      "steps": [
+        "2|E| = 14 × 5 ⇒ |E| = 35."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Incorrect: Overcounts edges.",
+        "B": "Incorrect: Forgets to divide the degree sum by 2.",
+        "C": "Incorrect: Off-by-one miscalculation.",
+        "D": "Correct: (14 × 5) / 2 = 35."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q22",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 3, -1, and 4. What is the determinant of the matrix (M + 3I)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "84"
+        },
+        {
+          "id": "C",
+          "text": "-9"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "By eigenvalue shift property, eigenvalues of M + 3I are 6, 2, 7. Their product is 84.",
+      "steps": [
+        "Shift each eigenvalue by +3: {6, 2, 7}.",
+        "Multiply all three shifted eigenvalues to obtain 84."
+      ],
+      "keyConcept": "det(M + cI) = Π(λ_i + c)",
+      "optionExplanations": {
+        "A": "Incorrect: Uses subtraction (λ - 3) instead of addition (λ + 3).",
+        "B": "Correct: Product of shifted eigenvalues (6)(2)(7) = 84.",
+        "C": "Incorrect: det(M + cI) is not det(M) + c.",
+        "D": "Incorrect: Determinant is not additive over matrices."
+      },
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q23",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A connected simple planar graph G has 11 vertices and 23 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "correctAnswer": {
+        "min": 14,
+        "max": 14,
+        "exact": 14
+      },
+      "solution": "By Euler's formula V - E + F = 2 ⇒ F = E - V + 2 = 23 - 11 + 2 = 14.",
+      "steps": [
+        "Euler’s formula for connected planar graphs: V − E + F = 2.",
+        "Substitute V = 11 and E = 23: F = 23 − 11 + 2 = 14."
+      ],
+      "keyConcept": "Euler’s Planar Graph Formula: V − E + F = 2",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q24",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 10, p = 3/8). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.34"
+        },
+        {
+          "id": "B",
+          "text": "2.67"
+        },
+        {
+          "id": "C",
+          "text": "6.25"
+        },
+        {
+          "id": "D",
+          "text": "3.75"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "E[X] = np = 10 × (3/8) = 3.75.",
+      "steps": [
+        "E[X] = n · p = 3.75."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Incorrect: This is the variance np(1-p), not the expectation.",
+        "B": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial.",
+        "C": "Incorrect: Computes n(1-p) instead of np.",
+        "D": "Correct: E[X] = np = 3.75."
+      },
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-engineering-mathematics::q25",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let |A| = 3 and |B| = 2. How many distinct functions f: A → B exist from set A to set B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Exact count = 8.",
+      "steps": [
+        "Apply standard set-theoretic counting formula to get 8."
+      ],
+      "keyConcept": "Functions Count = |B|^|A|",
+      "optionExplanations": {
+        "A": "Incorrect: Doubles the exact combinatorial count.",
+        "B": "Incorrect: Computes Cartesian product size |A × B| rather than total mappings/subsets.",
+        "C": "Correct: 2^3 = 8.",
+        "D": "Incorrect: Reverses domain and codomain exponents."
+      },
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

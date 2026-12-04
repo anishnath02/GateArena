@@ -1,0 +1,488 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Algorithms",
+  "slug": "algorithms",
+  "totalQuestions": 14,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-algo-1",
+      "subject": "Algorithms",
+      "topic": "Asymptotic Analysis & Recurrences",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q34",
+      "year": 2026,
+      "prompt": "Consider the recurrence relation T(n) = 2T(n/2) + n log n with T(1) = 1. Which of the following is the tight asymptotic bound for T(n)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n log² n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n log log n)"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Using Extended Master Theorem: a = 2, b = 2, so n^(log_b a) = n^1. Here f(n) = n log^1 n = Θ(n^(log_b a) · log^k n) with k = 1 >= 0. Therefore T(n) = Θ(n^(log_b a) · log^(k+1) n) = Θ(n log² n).",
+      "steps": [
+        "Identify parameters: a = 2, b = 2, f(n) = n log n.",
+        "Compute critical exponent: n^(log_2 2) = n.",
+        "Match Extended Master Theorem Case 2: f(n) = Θ(n · log^k n) with k = 1.",
+        "Conclude T(n) = Θ(n · log^(k+1) n) = Θ(n log² n)."
+      ],
+      "keyConcept": "Extended Master Theorem Case 2: f(n) = Θ(n^(log_b a) log^k n) ⇒ T(n) = Θ(n^(log_b a) log^(k+1) n)",
+      "optionExplanations": {
+        "A": "Incorrect: Θ(n log n) applies when f(n) = Θ(n), i.e., k = 0.",
+        "B": "Correct: Adding 1 to the logarithmic exponent k = 1 yields Θ(n log² n).",
+        "C": "Incorrect: n² grows polynomially faster than n log² n.",
+        "D": "Incorrect: log log n is smaller than log² n."
+      }
+    },
+    {
+      "id": "pyq-2025-algo-1",
+      "subject": "Algorithms",
+      "topic": "Graph Algorithms (MST & Shortest Paths)",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q45",
+      "year": 2025,
+      "prompt": "Let G = (V, E) be a connected, undirected graph with distinct positive edge weights. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "G has a unique Minimum Spanning Tree (MST)."
+        },
+        {
+          "id": "B",
+          "text": "The minimum-weight edge in G must belong to the MST."
+        },
+        {
+          "id": "C",
+          "text": "The maximum-weight edge in any cycle of G can never belong to the MST."
+        },
+        {
+          "id": "D",
+          "text": "The shortest path between any two vertices u and v in G always lies entirely inside the MST."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Distinct edge weights guarantee a unique MST (A). By the Cut Property, the globally lightest edge crosses a cut and must be in the MST (B). By the Cycle Property, the heaviest edge on any cycle is strictly excluded from the MST (C). MST minimizes total tree weight, NOT pairwise shortest paths (D is false, e.g., triangle with weights 2, 2.5, 3).",
+      "steps": [
+        "A: Uniqueness theorem for MSTs when all edge weights are distinct.",
+        "B: Cut property applied to any cut separating the endpoints of the minimum edge.",
+        "C: Cycle property — replacing the heaviest cycle edge with another edge in the cycle strictly reduces spanning tree weight.",
+        "D: Counterexample — triangle A-B=3, B-C=4, A-C=5. MST has edges (3, 4), distance(A,C) in MST is 7, while direct shortest path is 5."
+      ],
+      "keyConcept": "MST Cut Property, Cycle Property, and Uniqueness under Distinct Weights",
+      "optionExplanations": {
+        "A": "Correct: Distinct edge weights force Kruskal’s and Prim’s to pick the exact same edges.",
+        "B": "Correct: Lightest edge globally is the lightest edge across every cut separating its endpoints.",
+        "C": "Correct: Cycle property excludes the strictly heaviest edge of every cycle.",
+        "D": "Incorrect: MSTs do not preserve shortest-path trees."
+      }
+    },
+    {
+      "id": "pyq-2024-algo-1",
+      "subject": "Algorithms",
+      "topic": "Dynamic Programming",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q52",
+      "year": 2024,
+      "prompt": "Consider four matrices M1 (10×30), M2 (30×5), M3 (5×60), and M4 (60×10). What is the minimum number of scalar multiplications required to compute the matrix chain product M1 × M2 × M3 × M4?",
+      "correctAnswer": {
+        "min": 5000,
+        "max": 5000,
+        "exact": 5000
+      },
+      "solution": "Dimension array p = [10, 30, 5, 60, 10]. Checking optimal parenthesization (M1 × M2) × (M3 × M4): cost = (10×30×5) + (5×60×10) + (10×5×10) = 1500 + 3000 + 500 = 5000 scalar multiplications.",
+      "steps": [
+        "Dimension array p = [10, 30, 5, 60, 10].",
+        "Length-2 subchains: m[1,2]=10×30×5=1500, m[2,3]=30×5×60=9000, m[3,4]=5×60×10=3000.",
+        "Length-3 subchains: m[1,3]=min(1500+10×5×60, 9000+10×30×60)=4500; m[2,4]=min(9000+30×60×10, 3000+30×5×10)=4500.",
+        "Length-4 chain m[1,4] = min(m[2,4]+10×30×10=7500, m[1,2]+m[3,4]+10×5×10=1500+3000+500=5000, m[1,3]+10×60×10=10500) = 5000."
+      ],
+      "keyConcept": "Matrix Chain Multiplication DP: m[i,j] = min_{i<=k<j} (m[i,k] + m[k+1,j] + p_{i-1} p_k p_j)"
+    },
+    {
+      "id": "pyq-2023-algo-1",
+      "subject": "Algorithms",
+      "topic": "Sorting & Searching",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Reference Q12",
+      "year": 2023,
+      "prompt": "What is the worst-case time complexity of inserting n elements one by one into an initially empty binary max-heap versus building a binary max-heap from an unsorted array of n elements using Floyd’s bottom-up Build-Heap algorithm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "O(n log n) and O(n) respectively"
+        },
+        {
+          "id": "B",
+          "text": "O(n) and O(n log n) respectively"
+        },
+        {
+          "id": "C",
+          "text": "O(n log n) and O(n log n) respectively"
+        },
+        {
+          "id": "D",
+          "text": "O(n²) and O(n log n) respectively"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Repeated insertion takes sum_{i=1..n} O(log i) = O(n log n) in the worst case (e.g. ascending input). Bottom-up Build-Heap runs sift-down from floor(n/2) down to 1, totaling sum_{h=0..log n} ceil(n / 2^(h+1)) · O(h) = O(n).",
+      "steps": [
+        "Inserting element i into a heap of size i-1 takes O(log i) worst-case swaps.",
+        "Total for n insertions = O(log(n!)) = O(n log n).",
+        "Bottom-up Build-Heap does at most O(h) work on at most ceil(n/2^(h+1)) nodes at height h, converging to O(n)."
+      ],
+      "keyConcept": "Binary Heap Construction Complexity: Top-Down O(n log n) vs. Bottom-Up O(n)",
+      "optionExplanations": {
+        "A": "Correct: Top-down repeated insertion is O(n log n); Floyd’s bottom-up heapify is linear O(n).",
+        "B": "Incorrect: Reverses the two complexities.",
+        "C": "Incorrect: Bottom-up Build-Heap is strictly tighter than O(n log n).",
+        "D": "Incorrect: Binary heap insertion is logarithmic, never linear per element."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-algorithms-1",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q42",
+      "year": 2026,
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 50?",
+      "correctAnswer": {
+        "min": 240,
+        "max": 240,
+        "exact": 240
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 50 in descending ratio order yields maximum profit = 240.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 50.",
+        "Total maximum profit = 240."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)"
+    },
+    {
+      "id": "pyq-bank-2026-algorithms-2",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q43",
+      "year": 2026,
+      "prompt": "Characters appear in a message with frequencies {5, 9, 12, 13, 16, 45} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 224,
+        "max": 224,
+        "exact": 224
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 224 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 224 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights"
+    },
+    {
+      "id": "pyq-bank-2025-algorithms-1",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q44",
+      "year": 2025,
+      "prompt": "In a sorted array of 32 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(32)) + 1 = 5 + 1 = 6.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 5 + 1 = 6."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1"
+    },
+    {
+      "id": "pyq-bank-2025-algorithms-2",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & NP-Completeness",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q45",
+      "year": 2025,
+      "prompt": "Which of the following statements about graph algorithms and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dijkstra’s algorithm with a binary heap runs in O((V + E) log V) time for graphs with non-negative edge weights."
+        },
+        {
+          "id": "B",
+          "text": "Bellman-Ford algorithm can detect negative-weight cycles reachable from the source vertex."
+        },
+        {
+          "id": "C",
+          "text": "Every problem in NP can be solved in polynomial time if P = NP."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always computes correct shortest paths when negative edge weights exist (even without negative cycles)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Dijkstra’s binary heap complexity is O((V+E) log V) for non-negative weights (A). Bellman-Ford detects reachable negative cycles on the V-th relaxation pass (B). If P = NP, every NP problem has a polynomial-time algorithm (C). Dijkstra fails on negative edges even without cycles (D is false).",
+      "steps": [
+        "A, B, C are foundational theorems in CLRS.",
+        "D is false because greedy extraction of minimum tentative distance breaks when a future negative edge reduces a finalized vertex distance."
+      ],
+      "keyConcept": "Shortest Path Algorithms & P vs NP"
+    },
+    {
+      "id": "pyq-bank-2024-algorithms-1",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q46",
+      "year": 2024,
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 4T(n/2) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n)"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0). Therefore T(n) = Θ(n² log n).",
+      "steps": [
+        "Identify a = 4, b = 2, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0). ⇒ T(n) = Θ(n² log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Correct: n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0).",
+        "B": "Incorrect: Does not match critical exponent comparison.",
+        "C": "Incorrect: Does not match Master Theorem case.",
+        "D": "Incorrect: Underestimates recursion tree work."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-algorithms-2",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q47",
+      "year": 2024,
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 20?",
+      "correctAnswer": {
+        "min": 110,
+        "max": 110,
+        "exact": 110
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 20 in descending ratio order yields maximum profit = 110.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 20.",
+        "Total maximum profit = 110."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)"
+    },
+    {
+      "id": "pyq-bank-2023-algorithms-1",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q48",
+      "year": 2023,
+      "prompt": "Characters appear in a message with frequencies {5, 10, 15, 30, 40} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 205,
+        "max": 205,
+        "exact": 205
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 205 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 205 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights"
+    },
+    {
+      "id": "pyq-bank-2023-algorithms-2",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q49",
+      "year": 2023,
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 8T(n/2) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n³)"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1). Therefore T(n) = Θ(n³).",
+      "steps": [
+        "Identify a = 8, b = 2, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1). ⇒ T(n) = Θ(n³)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Does not match critical exponent comparison.",
+        "B": "Incorrect: Underestimates recursion tree work.",
+        "C": "Incorrect: Does not match Master Theorem case.",
+        "D": "Correct: n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1)."
+      }
+    },
+    {
+      "id": "pyq-bank-2022-algorithms-1",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q50",
+      "year": 2022,
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 30?",
+      "correctAnswer": {
+        "min": 160,
+        "max": 160,
+        "exact": 160
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 30 in descending ratio order yields maximum profit = 160.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 30.",
+        "Total maximum profit = 160."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)"
+    },
+    {
+      "id": "pyq-bank-2022-algorithms-2",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q51",
+      "year": 2022,
+      "prompt": "Characters appear in a message with frequencies {10, 15, 20, 25, 30} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 225,
+        "max": 225,
+        "exact": 225
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 225 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 225 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights"
+    }
+  ]
+}

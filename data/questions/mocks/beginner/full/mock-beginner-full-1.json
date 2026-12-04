@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-full-1",
+    "title": "Beginner Full-Length Mock Test 1",
+    "shortTitle": "Beginner Full Mock 1",
+    "category": "mock_full",
+    "difficulty": "Beginner",
+    "subject": "All Subjects",
+    "totalQuestions": 65,
+    "maxMarks": 100,
+    "durationMinutes": 180,
+    "description": "Foundational full-length GATE CS simulation focused on conceptual clarity, core definitions, and formula confidence.",
+    "sections": [
+      {
+        "name": "General Aptitude",
+        "questionCount": 10,
+        "maxMarks": 15,
+        "startIndex": 0,
+        "endIndex": 9
+      },
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 55,
+        "maxMarks": 85,
+        "startIndex": 10,
+        "endIndex": 64
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-full-1::q1",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "The price of a workstation is first increased by 25% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+0% increase"
+        },
+        {
+          "id": "B",
+          "text": "+50% increase"
+        },
+        {
+          "id": "C",
+          "text": "6.25% decrease"
+        },
+        {
+          "id": "D",
+          "text": "11.25% decrease"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Net change = 25 - 25 - (25×25)/100 = -6.25%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 6.25% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "B": "Incorrect: Adds instead of applying a discount.",
+        "C": "Correct: Net change = 25 - 25 - (25×25)/100 = -6.25%.",
+        "D": "Incorrect: Arithmetic miscalculation."
+      },
+      "questionNumber": 1,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q2",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 30 km/h and returns along the same route at 120 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 47.95,
+        "max": 48.05,
+        "exact": 48
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 30 × 120) / (30 + 120) = 48 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/30 + D/120.",
+        "Average speed = 2D / (D/30 + D/120) = 2(30)(120) / (30+120) ≈ 48 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 2,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q3",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Choose the word CLOSEST in meaning to \"PRAGMATIC\":",
+      "options": [
+        {
+          "id": "A",
+          "text": "Practical"
+        },
+        {
+          "id": "B",
+          "text": "Fanciful"
+        },
+        {
+          "id": "C",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "D",
+          "text": "Arbitrary"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+      "steps": [
+        "Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Correct: Pragmatic describes dealing with problems sensibly and realistically — closest in meaning to \"Practical\".",
+        "B": "Incorrect: Fanciful means over-imaginative and unrealistic.",
+        "C": "Incorrect: Dogmatic means rigidly adhering to unproven doctrine.",
+        "D": "Incorrect: Arbitrary means based on random choice."
+      },
+      "questionNumber": 3,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q4",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Find the next term in the following numerical sequence: 7, 13, 21, 31, 43, ___",
+      "correctAnswer": {
+        "min": 57,
+        "max": 57,
+        "exact": 57
+      },
+      "solution": "Consecutive differences are 6, 8, 10, 12 (increasing by +2 each step). Next difference = 14, so next term = 43 + 14 = 57.",
+      "steps": [
+        "Compute first differences: 6, 8, 10, 12.",
+        "Second difference is constant (+2), so next increment is 14.",
+        "Next term = 43 + 14 = 57."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 4,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q5",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 3 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 times"
+        },
+        {
+          "id": "B",
+          "text": "27 times"
+        },
+        {
+          "id": "C",
+          "text": "9 times"
+        },
+        {
+          "id": "D",
+          "text": "3 times"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "V_new = π(3r)²h = 9·πr²h = 9·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 3r multiplies volume by 3² = 9."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Confuses 2r with r².",
+        "B": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "C": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 3² = 9 times.",
+        "D": "Incorrect: Volume depends on r², not linearly on r."
+      },
+      "questionNumber": 5,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q6",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude (Percentages)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "The price of a workstation is first increased by 10% and subsequently discounted by 25%. What is the net effect on its price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+35% increase"
+        },
+        {
+          "id": "B",
+          "text": "15% decrease"
+        },
+        {
+          "id": "C",
+          "text": "17.5% decrease"
+        },
+        {
+          "id": "D",
+          "text": "22.5% decrease"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Net change = 10 - 25 - (10×25)/100 = -17.5%.",
+      "steps": [
+        "Apply successive percentage formula ⇒ 17.5% decrease."
+      ],
+      "keyConcept": "Successive Percentage Change",
+      "optionExplanations": {
+        "A": "Incorrect: Adds instead of applying a discount.",
+        "B": "Incorrect: Ignores the multiplicative cross-term -(inc×dec)/100.",
+        "C": "Correct: Net change = 10 - 25 - (10×25)/100 = -17.5%.",
+        "D": "Incorrect: Arithmetic miscalculation."
+      },
+      "questionNumber": 6,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q7",
+      "subject": "General Aptitude",
+      "topic": "Speed, Time & Distance",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A student travels from City A to City B at a constant speed of 40 km/h and returns along the same route at 120 km/h. What is the average speed (in km/h) for the entire round trip? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 59.95,
+        "max": 60.05,
+        "exact": 60
+      },
+      "solution": "Average speed for equal distances is the harmonic mean: 2·v1·v2 / (v1 + v2) = (2 × 40 × 120) / (40 + 120) = 60 km/h.",
+      "steps": [
+        "Let one-way distance = D. Total distance = 2D.",
+        "Total time = D/40 + D/120.",
+        "Average speed = 2D / (D/40 + D/120) = 2(40)(120) / (40+120) ≈ 60 km/h."
+      ],
+      "keyConcept": "Harmonic Mean for Equal-Distance Average Speed: 2v₁v₂ / (v₁ + v₂)",
+      "questionNumber": 7,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q8",
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Choose the grammatically correct sentence to complete the academic statement: \"Neither the teaching assistants nor the chief invigilator ____ aware of the timetable revision.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "were"
+        },
+        {
+          "id": "B",
+          "text": "was"
+        },
+        {
+          "id": "C",
+          "text": "have been"
+        },
+        {
+          "id": "D",
+          "text": "are"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+      "steps": [
+        "Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\"."
+      ],
+      "keyConcept": "Verbal Analogies, Subject-Verb Agreement & Lexical Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: With \"neither...nor\", the verb agrees with the nearer subject (\"chief invigilator\", singular).",
+        "B": "Correct: Under the proximity rule for \"neither...nor\", the verb agrees with the nearer noun phrase (\"the chief invigilator\"), which is singular → \"was\".",
+        "C": "Incorrect: Plural auxiliary disagrees with \"chief invigilator\".",
+        "D": "Incorrect: Plural verb does not agree with singular nearer subject."
+      },
+      "questionNumber": 8,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q9",
+      "subject": "General Aptitude",
+      "topic": "Logical & Analytical Reasoning",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Find the next term in the following numerical sequence: 4, 10, 18, 28, 40, ___",
+      "correctAnswer": {
+        "min": 54,
+        "max": 54,
+        "exact": 54
+      },
+      "solution": "Consecutive differences are 6, 8, 10, 12 (increasing by +2 each step). Next difference = 14, so next term = 40 + 14 = 54.",
+      "steps": [
+        "Compute first differences: 6, 8, 10, 12.",
+        "Second difference is constant (+2), so next increment is 14.",
+        "Next term = 40 + 14 = 54."
+      ],
+      "keyConcept": "Quadratic Difference Sequences",
+      "questionNumber": 9,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q10",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude & Mensuration",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "If the radius of a solid right circular cylinder is multiplied by 4 while its height remains unchanged, by what factor does its volume increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 times"
+        },
+        {
+          "id": "B",
+          "text": "16 times"
+        },
+        {
+          "id": "C",
+          "text": "64 times"
+        },
+        {
+          "id": "D",
+          "text": "4 times"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "V_new = π(4r)²h = 16·πr²h = 16·V_old.",
+      "steps": [
+        "Volume of cylinder V = πr²h.",
+        "Replacing r with 4r multiplies volume by 4² = 16."
+      ],
+      "keyConcept": "Dimensional Scaling of Geometric Volumes",
+      "optionExplanations": {
+        "A": "Incorrect: Confuses 2r with r².",
+        "B": "Correct: Volume V = πr²h scales quadratically with radius ⇒ 4² = 16 times.",
+        "C": "Incorrect: r³ applies to a sphere or when height also scales by the same factor.",
+        "D": "Incorrect: Volume depends on r², not linearly on r."
+      },
+      "questionNumber": 10,
+      "section": "General Aptitude"
+    },
+    {
+      "id": "mock-beginner-full-1::q11",
+      "subject": "Engineering Mathematics",
+      "topic": "Combinatorics & Set Theory",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let |A| = 5 and |B| = 4. How many distinct functions f: A → B exist from set A to set B?",
+      "correctAnswer": {
+        "min": 1024,
+        "max": 1024,
+        "exact": 1024
+      },
+      "solution": "Each of the 5 elements in A independently maps to any of the 4 elements in B, yielding |B|^|A| = 4^5 = 1024.",
+      "steps": [
+        "Number of functions from A to B = |B|^|A| = 4^5 = 1024."
+      ],
+      "keyConcept": "Number of Functions: |B|^|A|",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q12",
+      "subject": "Engineering Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following propositional logic formulas are TAUTOLOGIES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "((P → Q) ∧ P) → Q"
+        },
+        {
+          "id": "B",
+          "text": "(P → Q) ↔ (¬Q → ¬P)"
+        },
+        {
+          "id": "C",
+          "text": "(P → Q) → (Q → P)"
+        },
+        {
+          "id": "D",
+          "text": "P → (Q → P)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Modus Ponens (A), Contrapositive equivalence (B), and Weakening P → (Q → P) (D) are valid tautologies. Converse implication (C) fails when P = False and Q = True.",
+      "steps": [
+        "Evaluate each mathematical statement against standard theorems and counterexamples.",
+        "Verified true options: A, B, D."
+      ],
+      "keyConcept": "Propositional & First-Order Logic Structural Properties",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q13",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the limit: lim (x → 0) [ sin(3x) / (7x) ].",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "7/3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3/7"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "By L'Hôpital's rule, (3 cos(3x)) / 7 evaluated at x=0 equals 3/7.",
+      "steps": [
+        "Differentiate numerator and denominator w.r.t. x and evaluate at x = 0 to get 3/7."
+      ],
+      "keyConcept": "L’Hôpital’s Rule for 0/0 Limits",
+      "optionExplanations": {
+        "A": "Incorrect: Both numerator and denominator vanish at the same linear rate.",
+        "B": "Incorrect: Inverts numerator and denominator coefficients.",
+        "C": "Incorrect: Ignores the inner scaling factors a and b.",
+        "D": "Correct: By L'Hôpital's rule, limit is 3/7."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q14",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A simple undirected 4-regular graph has 28 vertices. How many edges does this graph contain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "112"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "By the Handshaking Lemma, |E| = (28 × 4) / 2 = 56.",
+      "steps": [
+        "2|E| = 28 × 4 ⇒ |E| = 56."
+      ],
+      "keyConcept": "Handshaking Lemma",
+      "optionExplanations": {
+        "A": "Correct: (28 × 4) / 2 = 56.",
+        "B": "Incorrect: Forgets to divide the degree sum by 2.",
+        "C": "Incorrect: Overcounts edges.",
+        "D": "Incorrect: Off-by-one miscalculation."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q15",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Let M be a 3×3 real matrix whose eigenvalues are 3, -1, and 1. What is the determinant of the matrix (M + I)?",
+      "correctAnswer": {
+        "min": 0,
+        "max": 0,
+        "exact": 0
+      },
+      "solution": "Eigenvalues of M + 1I are λ_i + 1, namely 4, 0, and 2. Determinant = (4) × (0) × (2) = 0.",
+      "steps": [
+        "If λ is an eigenvalue of M, then λ + 1 is an eigenvalue of M + 1I.",
+        "Shifted eigenvalues: 4, 0, 2.",
+        "Determinant equals the product of eigenvalues: (4)(0)(2) = 0."
+      ],
+      "keyConcept": "Eigenvalue Shift Theorem: det(M + cI) = Π(λ_i + c)",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q16",
+      "subject": "Engineering Mathematics",
+      "topic": "Graph Theory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A connected simple planar graph G has 8 vertices and 13 edges. How many faces (regions, including the infinite outer face) are formed by a planar drawing of G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Using Euler's formula F = E - V + 2 = 13 - 8 + 2 = 7.",
+      "steps": [
+        "Apply V - E + F = 2 with V = 8, E = 13.",
+        "F = 7."
+      ],
+      "keyConcept": "Euler’s Formula: F = E − V + 2",
+      "optionExplanations": {
+        "A": "Correct: F = 13 - 8 + 2 = 7.",
+        "B": "Incorrect: Omits the unbounded exterior face.",
+        "C": "Incorrect: Forgets the constant +2 term in V - E + F = 2.",
+        "D": "Incorrect: Adds 2 twice in Euler’s identity."
+      },
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q17",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A random variable X follows a Binomial distribution B(n = 6, p = 3/6). What is the expected value E[X]? (Round to 2 decimal places)",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "E[X] = np = 6 × (3/6) = 3.",
+      "steps": [
+        "E[X] = n · p = 3."
+      ],
+      "keyConcept": "Binomial Expectation E[X] = np",
+      "optionExplanations": {
+        "A": "Correct: E[X] = np = 3.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Incorrect: 1/p is the mean of a Geometric distribution, not Binomial.",
+        "D": "Incorrect: This is the variance np(1-p), not the expectation."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q18",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A synchronous MOD-20 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Minimum flip-flops = 5; unused states = 12.",
+      "steps": [
+        "2^5 = 32 ≥ 20."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Correct: 2^5 - 20 = 12.",
+        "B": "Incorrect: Insufficient state count.",
+        "C": "Incorrect: Exceeds the minimum exact value by 1.",
+        "D": "Incorrect: Does not apply the 2^k state bound."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q19",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits (MUX)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Any arbitrary 3-variable Boolean function f(x1, ..., x3) can ALWAYS be implemented using a single N:1 multiplexer (with 2 select lines and at most one inverter for the remaining variable). What is the minimum value of N?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "With 2 variables connected to select lines, the MUX has 2^(2) = 4 data inputs, each fed by {0, 1, x_3, x_3'}.",
+      "steps": [
+        "An N:1 MUX with s select lines (N = 2^s) can implement any (s + 1)-variable Boolean function.",
+        "Here s + 1 = 3 ⇒ s = 2 ⇒ N = 2^2 = 4."
+      ],
+      "keyConcept": "Universal Logic Implementation with 2^(n-1):1 Multiplexer",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q20",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Logic Gates",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following sets of logic gates are FUNCTIONALLY COMPLETE (capable of realizing every Boolean function)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{ NAND }"
+        },
+        {
+          "id": "B",
+          "text": "{ NOR }"
+        },
+        {
+          "id": "C",
+          "text": "{ AND, OR }"
+        },
+        {
+          "id": "D",
+          "text": "{ XOR, AND, Constant 1 }"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "NAND (A) and NOR (B) are universal gates. {XOR, AND, 1} can synthesize NOT via (x XOR 1) and OR via De Morgan, making it functionally complete (D). {AND, OR} is monotonic and cannot produce NOT (C is false).",
+      "steps": [
+        "A & B: NAND and NOR each independently generate NOT, AND, and OR.",
+        "C: {AND, OR} preserves 0→0 and 1→1, so it cannot invert.",
+        "D: x ⊕ 1 = ¬x, and {AND, NOT} is functionally complete."
+      ],
+      "keyConcept": "Post’s Functional Completeness Theorem for Boolean Gate Sets",
+      "optionExplanations": {
+        "A": "Correct: NAND is a universal gate.",
+        "B": "Correct: NOR is a universal gate.",
+        "C": "Incorrect: Cannot construct complementation (NOT).",
+        "D": "Correct: Constant 1 + XOR creates NOT; combined with AND it is functionally complete."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q21",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 6-bit 2's complement binary representation of the signed decimal integer -20?",
+      "options": [
+        {
+          "id": "A",
+          "text": "101100"
+        },
+        {
+          "id": "B",
+          "text": "110100"
+        },
+        {
+          "id": "C",
+          "text": "101011"
+        },
+        {
+          "id": "D",
+          "text": "010100"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Invert all bits of +20 (010100) to get 1's complement (101011), then add 1 to obtain 101100.",
+      "steps": [
+        "+20 in 6-bit binary = 010100.",
+        "1's complement (bitwise invert) = 101011.",
+        "Add 1 to get 2's complement = 101100."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Correct: 2^6 - 20 = 44 = 101100₂.",
+        "B": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "C": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "D": "Incorrect: This represents +20, not -20."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q22",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A 5-stage instruction pipeline has stage latencies of 160, 150, 240, 150, 250 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.62,
+        "max": 3.68,
+        "exact": 3.65
+      },
+      "solution": "Non-pipelined time = 160 + 150 + 240 + 150 + 250 = 950 ps. Pipelined cycle = max(160, 150, 240, 150, 250) + 10 = 260 ps. Speedup = 950 / 260 ≈ 3.65.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 950 ps.",
+        "T_pipelined = max(stage delays) + latch = 250 + 10 = 260 ps.",
+        "Speedup = 950 / 260 ≈ 3.65."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q23",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An L1 cache has a hit time of 5 ns, a hit rate of 85%, and a miss penalty of 80 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 16.95,
+        "max": 17.05,
+        "exact": 17
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 5 + 0.15 × 80 = 17 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.85 = 0.15.",
+        "AMAT = 5 + (0.15 × 80) = 17 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q24",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A pipelined processor has an ideal base CPI of 1.5. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 2 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.88,
+        "max": 1.92,
+        "exact": 1.9
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1.5 + 0.2 × 2 = 1.9.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 2 = 0.4.",
+        "Effective CPI = 1.5 + 0.4 = 1.9."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q25",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Pipeline Hazards & DMA",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements regarding CPU pipelining and I/O transfers are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operand forwarding (bypassing) can eliminate all RAW stalls caused by a load-use hazard in a classic 5-stage RISC pipeline."
+        },
+        {
+          "id": "B",
+          "text": "Register renaming eliminates WAR (anti-dependency) and WAW (output dependency) hazards."
+        },
+        {
+          "id": "C",
+          "text": "DMA (Direct Memory Access) reduces CPU intervention during bulk block transfers between I/O devices and main memory."
+        },
+        {
+          "id": "D",
+          "text": "A write-back cache requires a dirty bit per cache line to track modified blocks."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Load-use hazards still require 1 bubble even with forwarding in a classic 5-stage pipeline because data is only ready after MEM (A is false). Register renaming removes false dependencies WAR/WAW (B). DMA offloads bulk data movement from CPU (C). Write-back caches use dirty bits to avoid writing unmodified blocks on eviction (D).",
+      "steps": [
+        "A: False — Load produces data at end of MEM stage, whereas next instruction needs it at start of EX ⇒ 1 stall cycle unavoidable without scheduling.",
+        "B, C, D: Standard true architectural principles."
+      ],
+      "keyConcept": "Pipeline Hazards, Register Renaming, DMA, and Write-Back Cache Policies",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q26",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A byte-addressable system with a 36-bit physical address space uses a 64 KB 2-way set-associative cache with 32-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26 bits"
+        },
+        {
+          "id": "B",
+          "text": "10 bits"
+        },
+        {
+          "id": "C",
+          "text": "20 bits"
+        },
+        {
+          "id": "D",
+          "text": "21 bits"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Tag bits = 36 - 10 - 5 = 21.",
+      "steps": [
+        "Tag = 36 - 10 (index) - 5 (offset) = 21 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to subtract block offset bits.",
+        "B": "Incorrect: This is the number of set index bits, not tag bits.",
+        "C": "Incorrect: Ignores associativity when computing set index bits.",
+        "D": "Correct: 36 - 10 - 5 = 21 bits."
+      },
+      "questionNumber": 26,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q27",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 34 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 69,
+        "max": 69,
+        "exact": 69
+      },
+      "solution": "In any full binary tree, L = I + 1 = 35 leaves, and total nodes = I + L = 2I + 1 = 69.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 35.",
+        "Total nodes = I + L = 34 + 35 = 69."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 27,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q28",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"3 6 5 * + 4 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "132"
+        },
+        {
+          "id": "B",
+          "text": "123"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "136"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Postfix \"3 6 5 * + 4 *\" evaluates to (3 + 6×5) × 4 = 132.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 132."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Correct: (3 + 6×5) × 4 = 132.",
+        "B": "Incorrect: Does not multiply a by d.",
+        "C": "Incorrect: Evaluates (a + b) before b * c.",
+        "D": "Incorrect: Arithmetic error in final multiplication."
+      },
+      "questionNumber": 28,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q29",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A 2D array A[7][10] (0-indexed) is stored in row-major order starting at base address 1000. If each element occupies 4 bytes, what is the memory address of A[4][2]?",
+      "correctAnswer": {
+        "min": 1168,
+        "max": 1168,
+        "exact": 1168
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 1000 + (4 × 10 + 2) × 4 = 1000 + 168 = 1168.",
+      "steps": [
+        "Elements preceding A[4][2] in row-major order = 4 × 10 + 2 = 42.",
+        "Byte offset = 42 × 4 = 168.",
+        "Address = 1000 + 168 = 1168."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w",
+      "questionNumber": 29,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q30",
+      "subject": "Programming and Data Structures",
+      "topic": "Binary Search Trees & Heaps",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about Binary Search Trees (BSTs) and Binary Heaps are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of any valid BST visits keys in non-decreasing sorted order."
+        },
+        {
+          "id": "B",
+          "text": "Finding the minimum element in a binary max-heap with n elements requires Ω(n) time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "Preorder and Postorder traversals uniquely determine any arbitrary binary tree with distinct keys."
+        },
+        {
+          "id": "D",
+          "text": "A single circular linked list with a tail pointer supports O(1) enqueue and O(1) dequeue for a FIFO queue."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Inorder of a BST yields sorted order (A). In a max-heap, the minimum can be at any of the ceil(n/2) leaves ⇒ Ω(n) (B). Preorder+Postorder only uniquely identify FULL binary trees, not arbitrary binary trees (C is false). Circular linked list with tail pointer accesses both head (tail->next) and tail in O(1) (D).",
+      "steps": [
+        "A: BST invariant left ≤ root ≤ right ensures sorted inorder traversal.",
+        "B: Max-heap guarantees no ordering among leaves, requiring scanning all ceil(n/2) leaves.",
+        "C: Counterexample — a 2-node tree with root A and single child B (left vs right) shares preorder AB and postorder BA.",
+        "D: Tail pointer gives O(1) insertion at rear and O(1) deletion at tail->next (front)."
+      ],
+      "keyConcept": "BST Traversals, Heap Extremal Search, and Linked List Queue Complexity",
+      "questionNumber": 30,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q31",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What integer value does the following C function return when invoked as compute(6)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 2);\n}",
+      "correctAnswer": {
+        "min": 12,
+        "max": 12,
+        "exact": 12
+      },
+      "solution": "The recursive calls sum terms starting at 6 decreasing by 2 until ≤ 0, totaling 12.",
+      "steps": [
+        "Trace recursive arguments from 6 down by 2 while > 0.",
+        "Add returned values: total = 12."
+      ],
+      "keyConcept": "Linear Recursion Call Stack Evaluation",
+      "questionNumber": 31,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q32",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 40 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 41,
+        "max": 41,
+        "exact": 41
+      },
+      "solution": "In any full binary tree, L = I + 1 = 41 leaves, and total nodes = I + L = 2I + 1 = 81.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 41.",
+        "Therefore L = 41."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1",
+      "questionNumber": 32,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q33",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 4 1 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Postfix \"7 4 1 * + 2 *\" evaluates to (7 + 4×1) × 2 = 22.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 22."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Incorrect: Arithmetic error in final multiplication.",
+        "B": "Correct: (7 + 4×1) × 2 = 22.",
+        "C": "Incorrect: Exact computed value appears among the options.",
+        "D": "Incorrect: Does not multiply a by d."
+      },
+      "questionNumber": 33,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q34",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "In a sorted array of 256 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(256)) + 1 = 8 + 1 = 9.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 8 + 1 = 9."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 34,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q35",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & NP-Completeness",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about graph algorithms and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dijkstra’s algorithm with a binary heap runs in O((V + E) log V) time for graphs with non-negative edge weights."
+        },
+        {
+          "id": "B",
+          "text": "Bellman-Ford algorithm can detect negative-weight cycles reachable from the source vertex."
+        },
+        {
+          "id": "C",
+          "text": "Every problem in NP can be solved in polynomial time if P = NP."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always computes correct shortest paths when negative edge weights exist (even without negative cycles)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Dijkstra’s binary heap complexity is O((V+E) log V) for non-negative weights (A). Bellman-Ford detects reachable negative cycles on the V-th relaxation pass (B). If P = NP, every NP problem has a polynomial-time algorithm (C). Dijkstra fails on negative edges even without cycles (D is false).",
+      "steps": [
+        "A, B, C are foundational theorems in CLRS.",
+        "D is false because greedy extraction of minimum tentative distance breaks when a future negative edge reduces a finalized vertex distance."
+      ],
+      "keyConcept": "Shortest Path Algorithms & P vs NP",
+      "questionNumber": 35,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q36",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 9T(n/3) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n² log n)"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "n^(log_3 9) = n² matches f(n) = n² (Case 2). Therefore T(n) = Θ(n² log n).",
+      "steps": [
+        "Identify a = 9, b = 3, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_3 9) = n² matches f(n) = n² (Case 2). ⇒ T(n) = Θ(n² log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Does not match Master Theorem case.",
+        "B": "Incorrect: Underestimates recursion tree work.",
+        "C": "Incorrect: Does not match critical exponent comparison.",
+        "D": "Correct: n^(log_3 9) = n² matches f(n) = n² (Case 2)."
+      },
+      "questionNumber": 36,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q37",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 30?",
+      "correctAnswer": {
+        "min": 160,
+        "max": 160,
+        "exact": 160
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 30 in descending ratio order yields maximum profit = 160.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 30.",
+        "Total maximum profit = 160."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 37,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q38",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Characters appear in a message with frequencies {10, 15, 20, 25, 30} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 225,
+        "max": 225,
+        "exact": 225
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 225 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 225 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights",
+      "questionNumber": 38,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q39",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "In a sorted array of 64 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(64)) + 1 = 6 + 1 = 7.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 6 + 1 = 7."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 39,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q40",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 3, how many distinct strings of length exactly 5 exist in Σ*?",
+      "correctAnswer": {
+        "min": 243,
+        "max": 243,
+        "exact": 243
+      },
+      "solution": "Each of the 5 positions can independently choose any of 3 symbols ⇒ 3^5 = 243.",
+      "steps": [
+        "|Σ^5| = |Σ|^5 = 3^5 = 243."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 40,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q41",
+      "subject": "Theory of Computation",
+      "topic": "Finite Automata",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of states in a Deterministic Finite Automaton (DFA) over Σ = {0, 1} that accepts all binary strings whose unsigned integer value is congruent to 0 modulo 3 (treating ε as 0)?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Each residue class r ∈ {0, 1, ..., 2} modulo 3 is pairwise distinguishable (by appending appropriate binary suffixes), requiring exactly 3 states.",
+      "steps": [
+        "Transition function δ(r, b) = (2r + b) mod 3 for r ∈ {0, ..., 2}.",
+        "All 3 residue states are reachable and pairwise distinguishable.",
+        "Minimum DFA state count = 3."
+      ],
+      "keyConcept": "Modular Arithmetic DFA State Minimization",
+      "questionNumber": 41,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q42",
+      "subject": "Theory of Computation",
+      "topic": "Chomsky Hierarchy & Languages",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Classify the language L = { a^n b^n c^n | n ≥ 0 } into the TIGHTEST (most restrictive) class in the Chomsky Hierarchy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Context-Free but not Regular"
+        },
+        {
+          "id": "B",
+          "text": "Regular"
+        },
+        {
+          "id": "C",
+          "text": "Recursively Enumerable but not Recursive"
+        },
+        {
+          "id": "D",
+          "text": "Context-Sensitive but not Context-Free"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Requires matching three unbounded counts; fails Pumping Lemma for CFLs. Thus the tightest class is Context-Sensitive but not Context-Free.",
+      "steps": [
+        "Test against DFA, PDA, and LBA capabilities.",
+        "Tightest class: Context-Sensitive but not Context-Free."
+      ],
+      "keyConcept": "Chomsky Hierarchy: Regular ⊂ DCFL ⊂ CFL ⊂ CSL ⊂ Recursive ⊂ RE",
+      "optionExplanations": {
+        "A": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "B": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "C": "Incorrect: Does not represent the tightest Chomsky class for L = { a^n b^n c^n | n ≥ 0 }.",
+        "D": "Correct: Requires matching three unbounded counts; fails Pumping Lemma for CFLs."
+      },
+      "questionNumber": 42,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q43",
+      "subject": "Theory of Computation",
+      "topic": "Closure Properties",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following closure properties hold for the class of Context-Free Languages (CFLs)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Closed under Union"
+        },
+        {
+          "id": "B",
+          "text": "Closed under Intersection with a Regular Language"
+        },
+        {
+          "id": "C",
+          "text": "Closed under Complement"
+        },
+        {
+          "id": "D",
+          "text": "Closed under Kleene Star (*)"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "CFLs are closed under Union (A), Concatenation, Kleene Star (D), and Intersection with Regular Languages (B). CFLs are NOT closed under general intersection or complement (C is false).",
+      "steps": [
+        "Union & Kleene Star: Simple CFG start-symbol constructions.",
+        "Intersection with Regular: Product construction of PDA and DFA.",
+        "Complement: Not closed (since union + complement would imply intersection closure, contradicting {a^n b^n c^n} = {a^n b^n c^*} ∩ {a^* b^n c^n})."
+      ],
+      "keyConcept": "CFL Closure Table: Closed under {∪, ·, *, ∩ Regular}, Not Closed under {∩, Complement}",
+      "questionNumber": 43,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q44",
+      "subject": "Theory of Computation",
+      "topic": "Formal Languages Fundamentals",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Over an alphabet Σ of size |Σ| = 2, how many distinct strings of length exactly 4 exist in Σ*?",
+      "correctAnswer": {
+        "min": 16,
+        "max": 16,
+        "exact": 16
+      },
+      "solution": "Each of the 4 positions can independently choose any of 2 symbols ⇒ 2^4 = 16.",
+      "steps": [
+        "|Σ^4| = |Σ|^4 = 2^4 = 16."
+      ],
+      "keyConcept": "Alphabet String Enumeration: |Σ^k| = |Σ|^k",
+      "questionNumber": 44,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q45",
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "How many lexical tokens are generated by a standard C lexical analyzer for the following single line of C code?",
+      "codeBlock": "int x = a + b * 2;",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "The exact token sequence is: int, x, =, a, +, b, *, 2, ; — a total of 9 tokens (maximal munch combines multi-character operators like >=, ++, += into single tokens).",
+      "steps": [
+        "Apply maximal munch rule (longest match) to scan left-to-right.",
+        "Tokens: [int, x, =, a, +, b, *, 2, ;].",
+        "Total token count = 9."
+      ],
+      "keyConcept": "Lexical Analysis & Maximal Munch Tokenization",
+      "questionNumber": 45,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q46",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis (LL & LR Parsing)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A context-free grammar with left recursion (e.g., E → E + T | T) CANNOT be parsed directly by which parser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LALR(1) Parser"
+        },
+        {
+          "id": "B",
+          "text": "CLR(1) Parser"
+        },
+        {
+          "id": "C",
+          "text": "LL(1) Top-Down Predictive Parser"
+        },
+        {
+          "id": "D",
+          "text": "SLR(1) Parser"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+      "steps": [
+        "Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently."
+      ],
+      "keyConcept": "FIRST/FOLLOW Sets & Top-Down vs Bottom-Up Parsing Capabilities",
+      "optionExplanations": {
+        "A": "Incorrect: LALR(1) supports left-recursive grammars.",
+        "B": "Incorrect: CLR(1) handles left-recursive grammars without issue.",
+        "C": "Correct: Left-recursive grammars cause infinite recursion in LL(k) top-down predictive parsers, whereas LR bottom-up parsers handle left recursion directly and efficiently.",
+        "D": "Incorrect: Bottom-up LR parsers handle left recursion naturally."
+      },
+      "questionNumber": 46,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q47",
+      "subject": "Compiler Design",
+      "topic": "Code Optimization & Basic Blocks",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "During intermediate code optimization, three-address code of a function is analyzed and exactly 8 leader instructions are identified (the first instruction, targets of conditional/unconditional jumps, and instructions immediately following jumps). How many Basic Blocks exist in the resulting Control Flow Graph (CFG)?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "By definition, every leader begins a distinct basic block extending up to (but not including) the next leader. Therefore the number of basic blocks equals the number of leaders = 8.",
+      "steps": [
+        "Each leader uniquely initiates exactly one basic block.",
+        "Number of basic blocks = 8."
+      ],
+      "keyConcept": "Basic Block Partitioning via Leader Identification",
+      "questionNumber": 47,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q48",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation & Runtime",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about Syntax-Directed Definitions (SDDs) and compiler optimizations are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every S-attributed SDD is also an L-attributed SDD."
+        },
+        {
+          "id": "B",
+          "text": "An S-attributed SDD uses only synthesized attributes and can be evaluated bottom-up during LR parsing."
+        },
+        {
+          "id": "C",
+          "text": "Dead-code elimination removes statements whose computed values are never used along any subsequent execution path."
+        },
+        {
+          "id": "D",
+          "text": "Static Single Assignment (SSA) form allows a variable name to be assigned multiple times inside the same basic block."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "S-attributed SDDs use strictly synthesized attributes (B), which is a special case of L-attributed SDDs (A). Dead-code elimination removes unreachable or unused assignments (C). SSA mandates every variable is assigned EXACTLY ONCE statically (D is false).",
+      "steps": [
+        "A & B: S-attributed ⊂ L-attributed; synthesized attributes align with bottom-up reductions.",
+        "C: Standard definition of dead-code elimination.",
+        "D: False — SSA requires single static definition per variable version using φ-functions at join points."
+      ],
+      "keyConcept": "S-Attributed vs L-Attributed SDDs, SSA Form, and Code Optimization",
+      "questionNumber": 48,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q49",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 8. Subsequently, 12 wait (P) operations and 8 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 8 - 12 + 8 = 4.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 8 − 12 + 8 = 4."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 49,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q50",
+      "subject": "Operating Systems",
+      "topic": "Processes, Threads & Scheduling",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following resources are SHARED among user-level or kernel-level threads belonging to the SAME process?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heap memory and global/static variables"
+        },
+        {
+          "id": "B",
+          "text": "Open file descriptors"
+        },
+        {
+          "id": "C",
+          "text": "CPU register set and Program Counter (PC)"
+        },
+        {
+          "id": "D",
+          "text": "Address space code (text) segment"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Threads within a process share the code segment (D), data/heap (A), and open file descriptors (B), while each thread maintains its own private stack, register state, and Program Counter (C is false).",
+      "steps": [
+        "Shared across sibling threads: Text, Data, Heap, Open files, Signals.",
+        "Private per thread: Stack, Registers, Program Counter, Thread ID."
+      ],
+      "keyConcept": "Thread Context vs. Process Address Space Sharing",
+      "questionNumber": 50,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q51",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & TLB",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A demand-paged virtual memory system (single-level page table in RAM, zero page faults) has a TLB access time of 10 ns, main memory access time of 100 ns, and TLB hit ratio of 90%. Calculate the Effective Memory Access Time (EMAT) in nanoseconds.",
+      "correctAnswer": {
+        "min": 119.9,
+        "max": 120.1,
+        "exact": 120
+      },
+      "solution": "EMAT = 0.9×(10+100) + 0.10×(10+200) = 120 ns.",
+      "steps": [
+        "TLB Hit cost = 10 + 100 = 110 ns (probability 0.9).",
+        "TLB Miss cost = 10 + 2×100 = 210 ns (probability 0.10).",
+        "EMAT = 120 ns."
+      ],
+      "keyConcept": "TLB EMAT = t_TLB + (2 - h)·t_MEM",
+      "questionNumber": 51,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q52",
+      "subject": "Operating Systems",
+      "topic": "Paging & Page Tables",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A processor uses a 36-bit virtual address space, 16 KB page size, and 8-byte page table entries. If every page table fits within a single page frame, what is the minimum number of page table levels needed?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Offset = 14 bits ⇒ VPN = 22 bits. Each page holds 16KB / 8B = 2^11 entries. Levels = ceil(22 / 11) = 2.",
+      "steps": [
+        "Page offset bits = log2(16 KB) = 14.",
+        "VPN bits = 36 − 14 = 22.",
+        "Bits indexed per level = 14 − log2(8) = 11.",
+        "Levels = ceil(22 / 11) = 2."
+      ],
+      "keyConcept": "Multi-Level Paging Depth Calculation",
+      "questionNumber": 52,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q53",
+      "subject": "Operating Systems",
+      "topic": "Deadlocks",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A system has 6 concurrent processes, each requiring at most 4 identical instances of resource type R to complete. What is the MINIMUM number of instances of R required to guarantee that the system can NEVER enter a deadlock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Minimum resources = 6 × (4 - 1) + 1 = 19.",
+      "steps": [
+        "R_min = 6 × 3 + 1 = 19."
+      ],
+      "keyConcept": "Deadlock-Free Resource Allocation Bound",
+      "optionExplanations": {
+        "A": "Incorrect: Sufficient, but strictly larger than the minimum required.",
+        "B": "Incorrect: Does not account for per-process holdings.",
+        "C": "Incorrect: With this count, all processes can each hold maxNeed-1 and deadlock.",
+        "D": "Correct: 6 × (4 - 1) + 1 = 19."
+      },
+      "questionNumber": 53,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q54",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A counting semaphore S is initialized to 17. Subsequently, 10 wait (P) operations and 12 signal (V) operations are completed on S (assuming enough V operations occur whenever needed so all operations complete). What is the final value of S?",
+      "correctAnswer": {
+        "min": 19,
+        "max": 19,
+        "exact": 19
+      },
+      "solution": "Each P decrements S by 1 and each V increments S by 1. Final S = 17 - 10 + 12 = 19.",
+      "steps": [
+        "S_final = S_initial − (# of P) + (# of V).",
+        "S_final = 17 − 10 + 12 = 19."
+      ],
+      "keyConcept": "Counting Semaphore Invariant: S = S_0 - P + V",
+      "questionNumber": 54,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q55",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Transactions",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A relation R(A, B, C, D) is decomposed into R1(A, B, C) and R2(C, D). Which functional dependency is SUFFICIENT to guarantee that this decomposition is lossless-join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C → D"
+        },
+        {
+          "id": "B",
+          "text": "A → B"
+        },
+        {
+          "id": "C",
+          "text": "B → A"
+        },
+        {
+          "id": "D",
+          "text": "D → C"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+      "steps": [
+        "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      ],
+      "keyConcept": "Lossless Decomposition & SQL Isolation Anomalies",
+      "optionExplanations": {
+        "A": "Correct: For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+        "B": "Incorrect: A is not the common attribute (R1 ∩ R2 = {C}).",
+        "C": "Incorrect: Does not involve the intersection attribute C.",
+        "D": "Incorrect: Requires C to be a superkey of R1 or R2, not D → C."
+      },
+      "questionNumber": 55,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q56",
+      "subject": "Databases / DBMS",
+      "topic": "Concurrency Control & Normal Forms",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about Relational Database Design and Concurrency Control are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every relation in BCNF is guaranteed to be in 3NF."
+        },
+        {
+          "id": "B",
+          "text": "Every relation can be decomposed into BCNF such that the decomposition is ALWAYS both lossless-join and dependency-preserving."
+        },
+        {
+          "id": "C",
+          "text": "Strict Two-Phase Locking (Strict 2PL) guarantees both conflict serializability and cascadeless schedules."
+        },
+        {
+          "id": "D",
+          "text": "Every conflict-serializable schedule is also view-serializable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "BCNF ⊂ 3NF (A). BCNF guarantees lossless-join decomposition but NOT always dependency preservation (B is false; 3NF guarantees both). Strict 2PL ensures conflict serializability and strictness/cascadelessness (C). Conflict serializable ⊂ View serializable (D).",
+      "steps": [
+        "A: BCNF is strictly stronger than 3NF.",
+        "B: Counterexample R(A,B,C) with {AB→C, C→B} has no dependency-preserving BCNF decomposition.",
+        "C & D: Standard database concurrency theorems."
+      ],
+      "keyConcept": "Normal Form Hierarchy & Serializability Inclusions",
+      "questionNumber": 56,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q57",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 4096-byte disk block. Each search key is 10 bytes and each block pointer is 8 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 228,
+        "max": 228,
+        "exact": 228
+      },
+      "solution": "p·8 + (p - 1)·10 ≤ 4096 ⇒ p·18 ≤ 4106 ⇒ p = floor(4106 / 18) = 228.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "8p + 10(p − 1) ≤ 4096 ⇒ 18p ≤ 4106.",
+        "p = floor(4106 / 18) = 228."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 57,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q58",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Relation R has 8 tuples and Relation S has 4 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 32 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 8 × 4 = 32."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 32 tuples.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 58,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q59",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Relation R has 9 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 45,
+        "max": 45,
+        "exact": 45
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 9 × 5 = 45 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 9 × 5 = 45."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product",
+      "questionNumber": 59,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q60",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Relation R has 10 tuples and Relation S has 8 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "80"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 80 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 10 × 8 = 80."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Empty join condition evaluates to true, not false.",
+        "B": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Correct: Disjoint schemas make R ⋈ S = R × S with 80 tuples."
+      },
+      "questionNumber": 60,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q61",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/23 is partitioned into 4 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 126,
+        "max": 126,
+        "exact": 126
+      },
+      "solution": "Borrowing log2(4) = 2 bits yields /25 subnets with 7 host bits each. Usable hosts = 2^7 - 2 = 126.",
+      "steps": [
+        "New prefix length = 23 + 2 = /25.",
+        "Host bits = 32 − 25 = 7.",
+        "Usable hosts = 2^7 − 2 = 126."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 61,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q62",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 4 ms and a one-way propagation delay T_p = 10 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 10/4 = 2.5. 100% utilization requires W ≥ 1 + 2a = 1 + 5 = 6.",
+      "steps": [
+        "a = T_p / T_t = 10 / 4 = 2.5.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 6."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 62,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q63",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 3000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1020 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 3000 - 20 = 2980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1020 - 20) / 8) × 8 = 1000 bytes. Fragments = ceil(2980 / 1000) = 3.",
+      "steps": [
+        "Original IP payload = 3000 − 20 = 2980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1000 ⇒ 1000 bytes.",
+        "Number of fragments = ceil(2980 / 1000) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 63,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q64",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 20 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 500,
+        "max": 500,
+        "exact": 500
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (20×10^-6 s) × (100×10^6 bps) = 4000 bits = 500 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 20 μs × 100 Mbps = 4000 bits.",
+        "Convert to bytes: 4000 / 8 = 500 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 64,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-full-1::q65",
+      "subject": "Computer Networks",
+      "topic": "TCP, UDP & Application Protocols",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about Internet transport and application layer protocols are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TCP uses a 3-way handshake (SYN, SYN-ACK, ACK) for connection establishment."
+        },
+        {
+          "id": "B",
+          "text": "UDP provides congestion control and guaranteed in-order packet delivery."
+        },
+        {
+          "id": "C",
+          "text": "DNS queries typically use UDP port 53 for standard lookups and TCP port 53 for zone transfers or large responses."
+        },
+        {
+          "id": "D",
+          "text": "HTTP/1.1 uses persistent TCP connections by default."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "TCP uses SYN/SYN-ACK/ACK handshake (A). UDP is connectionless with no congestion control or ordering guarantees (B is false). DNS uses UDP/TCP 53 (C), and HTTP/1.1 defaults to keep-alive persistent connections (D).",
+      "steps": [
+        "A, C, D are standard RFC specifications for TCP, DNS, and HTTP/1.1.",
+        "B is false: UDP is best-effort and stateless."
+      ],
+      "keyConcept": "Transport & Application Layer Protocol Characteristics",
+      "questionNumber": 65,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

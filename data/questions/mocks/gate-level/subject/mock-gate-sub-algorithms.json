@@ -1,0 +1,843 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-gate-sub-algorithms",
+    "title": "Algorithms — GATE Level Subject Test",
+    "shortTitle": "Algorithms (GATE Level)",
+    "category": "mock_subject",
+    "difficulty": "GATE Level",
+    "subject": "Algorithms",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "recommended": false,
+    "description": "Exam-standard 25-question, 30-mark GATE CS subject assessment featuring balanced MCQ, MSQ, and NAT problems.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-gate-sub-algorithms::q1",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 4T(n/2) + n with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "n^(log_2 4) = n² dominates f(n) = n polynomially (Case 1). Therefore T(n) = Θ(n²).",
+      "steps": [
+        "Identify a = 4, b = 2, f(n) = n.",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 4) = n² dominates f(n) = n polynomially (Case 1). ⇒ T(n) = Θ(n²)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Extra or missing log factor.",
+        "B": "Incorrect: Does not match critical exponent comparison.",
+        "C": "Correct: n^(log_2 4) = n² dominates f(n) = n polynomially (Case 1).",
+        "D": "Incorrect: Underestimates recursion tree work."
+      },
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q2",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 50?",
+      "correctAnswer": {
+        "min": 240,
+        "max": 240,
+        "exact": 240
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 50 in descending ratio order yields maximum profit = 240.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 50.",
+        "Total maximum profit = 240."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q3",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Characters appear in a message with frequencies {5, 10, 15, 30, 40} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 205,
+        "max": 205,
+        "exact": 205
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 205 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 205 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q4",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 16 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(16)) + 1 = 4 + 1 = 5.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 4 + 1 = 5."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q5",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & NP-Completeness",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Which of the following statements about graph algorithms and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dijkstra’s algorithm with a binary heap runs in O((V + E) log V) time for graphs with non-negative edge weights."
+        },
+        {
+          "id": "B",
+          "text": "Bellman-Ford algorithm can detect negative-weight cycles reachable from the source vertex."
+        },
+        {
+          "id": "C",
+          "text": "Every problem in NP can be solved in polynomial time if P = NP."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always computes correct shortest paths when negative edge weights exist (even without negative cycles)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Dijkstra’s binary heap complexity is O((V+E) log V) for non-negative weights (A). Bellman-Ford detects reachable negative cycles on the V-th relaxation pass (B). If P = NP, every NP problem has a polynomial-time algorithm (C). Dijkstra fails on negative edges even without cycles (D is false).",
+      "steps": [
+        "A, B, C are foundational theorems in CLRS.",
+        "D is false because greedy extraction of minimum tentative distance breaks when a future negative edge reduces a finalized vertex distance."
+      ],
+      "keyConcept": "Shortest Path Algorithms & P vs NP",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q6",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 9T(n/3) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "n^(log_3 9) = n² matches f(n) = n² (Case 2). Therefore T(n) = Θ(n² log n).",
+      "steps": [
+        "Identify a = 9, b = 3, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_3 9) = n² matches f(n) = n² (Case 2). ⇒ T(n) = Θ(n² log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Underestimates recursion tree work.",
+        "B": "Correct: n^(log_3 9) = n² matches f(n) = n² (Case 2).",
+        "C": "Incorrect: Does not match critical exponent comparison.",
+        "D": "Incorrect: Does not match Master Theorem case."
+      },
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q7",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Characters appear in a message with frequencies {5, 9, 12, 13, 16, 45} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 224,
+        "max": 224,
+        "exact": 224
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 224 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 224 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q8",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms (Huffman Coding)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Characters appear in a message with frequencies {10, 15, 20, 25, 30} (sum = 100). What is the MINIMUM total number of bits required to encode the entire message using an optimal Huffman prefix code?",
+      "correctAnswer": {
+        "min": 225,
+        "max": 225,
+        "exact": 225
+      },
+      "solution": "Repeatedly merging the two smallest frequencies sums internal node weights to 225 total bits.",
+      "steps": [
+        "Maintain a min-priority queue of symbol frequencies.",
+        "At each step, extract the two minimum weights, add their sum to the total bit cost, and re-insert the sum.",
+        "Sum of all internal node merges = 225 bits."
+      ],
+      "keyConcept": "Huffman Tree Optimal Encoding Cost = Sum of All Internal Node Weights",
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q9",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 64 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 7,
+        "max": 7,
+        "exact": 7
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(64)) + 1 = 6 + 1 = 7.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 6 + 1 = 7."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q10",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 4T(n/2) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0). Therefore T(n) = Θ(n² log n).",
+      "steps": [
+        "Identify a = 4, b = 2, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0). ⇒ T(n) = Θ(n² log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Correct: n^(log_2 4) = n² matches f(n) = n² (Case 2, k = 0).",
+        "B": "Incorrect: Does not match critical exponent comparison.",
+        "C": "Incorrect: Underestimates recursion tree work.",
+        "D": "Incorrect: Does not match Master Theorem case."
+      },
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q11",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 2T(n/2) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n log n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "f(n) = n² polynomially dominates n^(log_2 2) = n and satisfies regularity (Case 3). Therefore T(n) = Θ(n²).",
+      "steps": [
+        "Identify a = 2, b = 2, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "f(n) = n² polynomially dominates n^(log_2 2) = n and satisfies regularity (Case 3). ⇒ T(n) = Θ(n²)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Extra or missing log factor.",
+        "B": "Incorrect: Underestimates recursion tree work.",
+        "C": "Correct: f(n) = n² polynomially dominates n^(log_2 2) = n and satisfies regularity (Case 3).",
+        "D": "Incorrect: Does not match critical exponent comparison."
+      },
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q12",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 40?",
+      "correctAnswer": {
+        "min": 200,
+        "max": 200,
+        "exact": 200
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 40 in descending ratio order yields maximum profit = 200.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 40.",
+        "Total maximum profit = 200."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q13",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 512 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "exact": 10
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(512)) + 1 = 9 + 1 = 10.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 9 + 1 = 10."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q14",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 128 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(128)) + 1 = 7 + 1 = 8.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 7 + 1 = 8."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q15",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 8T(n/2) + n² with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n³)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n log n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1). Therefore T(n) = Θ(n³).",
+      "steps": [
+        "Identify a = 8, b = 2, f(n) = n².",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1). ⇒ T(n) = Θ(n³)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Incorrect: Underestimates recursion tree work.",
+        "B": "Incorrect: Does not match Master Theorem case.",
+        "C": "Correct: n^(log_2 8) = n³ dominates f(n) = n² polynomially (Case 1).",
+        "D": "Incorrect: Does not match critical exponent comparison."
+      },
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q16",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 30?",
+      "correctAnswer": {
+        "min": 160,
+        "max": 160,
+        "exact": 160
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 30 in descending ratio order yields maximum profit = 160.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 30.",
+        "Total maximum profit = 160."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q17",
+      "subject": "Algorithms",
+      "topic": "Recurrences & Master Theorem",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Using the Master Theorem, what is the tight asymptotic solution to the recurrence T(n) = 2T(n/2) + n with T(1) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n² log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "n^(log_2 2) = n matches f(n) = n (Case 2, k = 0). Therefore T(n) = Θ(n log n).",
+      "steps": [
+        "Identify a = 2, b = 2, f(n) = n.",
+        "Compare f(n) against n^(log_b a).",
+        "n^(log_2 2) = n matches f(n) = n (Case 2, k = 0). ⇒ T(n) = Θ(n log n)."
+      ],
+      "keyConcept": "Master Theorem for Divide-and-Conquer Recurrences",
+      "optionExplanations": {
+        "A": "Correct: n^(log_2 2) = n matches f(n) = n (Case 2, k = 0).",
+        "B": "Incorrect: Underestimates recursion tree work.",
+        "C": "Incorrect: Extra or missing log factor.",
+        "D": "Incorrect: Does not match Master Theorem case."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q18",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 1024 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 11,
+        "max": 11,
+        "exact": 11
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(1024)) + 1 = 10 + 1 = 11.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 10 + 1 = 11."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q19",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 256 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(256)) + 1 = 8 + 1 = 9.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 8 + 1 = 9."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q20",
+      "subject": "Algorithms",
+      "topic": "Divide & Conquer (Searching)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "In a sorted array of 32 distinct elements, what is the maximum number of key comparisons required by standard Binary Search (one 3-way comparison per iteration) to determine whether a target key is present?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Worst-case binary search comparisons = floor(log2(32)) + 1 = 5 + 1 = 6.",
+      "steps": [
+        "Binary search halves the search interval at each step.",
+        "Worst-case comparisons = floor(log2(n)) + 1 = 5 + 1 = 6."
+      ],
+      "keyConcept": "Binary Search Decision Tree Height = floor(log2 n) + 1",
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q21",
+      "questionNumber": 21,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "NP-Completeness & Complexity Classes",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Assuming P ≠ NP, which of the following statements about decision problems and complexity classes are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2-SAT is solvable in polynomial time (in P), whereas 3-SAT is NP-Complete."
+        },
+        {
+          "id": "B",
+          "text": "If language L1 is polynomial-time reducible to L2 (L1 ≤_p L2) and L1 is NP-Complete, then L2 is guaranteed to be NP-Hard."
+        },
+        {
+          "id": "C",
+          "text": "0/1 Knapsack is solvable in polynomial time in the input bit-length."
+        },
+        {
+          "id": "D",
+          "text": "Every language in P is polynomial-time reducible to any non-trivial language in NP (other than ∅ and Σ*)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "2-SAT is solved in linear time via implication-graph SCCs while 3-SAT is NP-Complete (A). If NP-Complete L1 ≤_p L2, every problem in NP reduces to L1 and transitively to L2, so L2 is NP-Hard (B). 0/1 Knapsack DP runs in O(nW), which is PSEUDO-polynomial (exponential in log W bit-length), so C is false. Any L ∈ P can be decided during the reduction and mapped to a fixed \"yes\" or \"no\" instance of any non-trivial language (D).",
+      "steps": [
+        "A: 2-SAT ∈ P (SCC linear algorithm); 3-SAT ∈ NPC.",
+        "B: Transitivity of ≤_p guarantees L2 is NP-Hard (though not necessarily in NP).",
+        "C: False — O(nW) is pseudo-polynomial; 0/1 Knapsack is weakly NP-Complete.",
+        "D: Decide x ∈ L in poly-time and output fixed y_yes ∈ B or y_no ∉ B."
+      ],
+      "keyConcept": "Polynomial-Time Reductions, Pseudo-Polynomial Time & P vs NP Structure"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q22",
+      "questionNumber": 22,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "Shortest Paths & Reweighting",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Let G = (V, E, w) be a directed weighted graph with no negative-weight cycles, and let c > 0 be a constant added to EVERY edge weight to form w′(e) = w(e) + c. Which of the following statements are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every Minimum Spanning Tree of an undirected version of G remains an MST under w′."
+        },
+        {
+          "id": "B",
+          "text": "Every shortest path from s to t in G remains a shortest path from s to t under w′."
+        },
+        {
+          "id": "C",
+          "text": "If all edge weights in G are distinct, the undirected version of G has a unique MST."
+        },
+        {
+          "id": "D",
+          "text": "Dijkstra’s algorithm always produces correct shortest paths on G if only edges leaving source s have negative weights (and no other negative edges exist)."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "Every spanning tree has exactly |V|−1 edges, so adding c adds (|V|−1)c uniformly -> MST unchanged (A). Shortest paths can have different edge counts, so adding c penalizes paths with more edges -> shortest path CAN change (B is FALSE!). Distinct weights guarantee a unique MST by the cut property (C). If ONLY edges out of source s are negative, once s is popped first and its neighbors relaxed, all remaining edges are non-negative, so Dijkstra’s greedy invariant holds strictly (D)!",
+      "steps": [
+        "A: Every spanning tree has |V|−1 edges ⇒ constant shift preserves relative order.",
+        "B: False counterexample — path s→u→t (weights 1+1=2) vs direct s→t (weight 3): adding c=5 makes s→u→t = 12 > s→t = 8.",
+        "C: Standard Cut Property theorem for distinct edge weights.",
+        "D: Source s is finalized first; all subsequent relaxations traverse only non-negative edges ⇒ Dijkstra succeeds!"
+      ],
+      "keyConcept": "Sensitivity of MST & Shortest Paths to Uniform Weight Shifts & Dijkstra Edge Cases"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q23",
+      "questionNumber": 23,
+      "section": "Computer Science & IT",
+      "subject": "Algorithms",
+      "topic": "Dynamic Programming & Matrix Chain Multiplication",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena GATE Level · GATE 2007–2026 High-Rigor",
+      "prompt": "Four matrices M1 (10 × 5), M2 (5 × 20), M3 (20 × 10), and M4 (10 × 5) are multiplied. What is the MINIMUM number of scalar multiplications required to compute M1 × M2 × M3 × M4?",
+      "correctAnswer": {
+        "min": 1500,
+        "max": 1500,
+        "exact": 1500
+      },
+      "solution": "Dimensions p = [10, 5, 20, 10, 5]. Try parenthesizations: M1 × ((M2 × M3) × M4): M2×M3 = 5×20×10 = 1000 (gives 5×10); (M2M3)×M4 = 5×10×5 = 250 (gives 5×5); M1×(...) = 10×5×5 = 250. Total = 1000 + 250 + 250 = 1500. Check M1 × (M2 × (M3 × M4)): M3×M4 = 20×10×5 = 1000; M2×(M3M4) = 5×20×5 = 500; M1×(...) = 10×5×5 = 250 -> 1750. Check ((M1×M2)×M3)×M4 = 1000 + 2000 + 500 = 3500. Minimum = 1500.",
+      "steps": [
+        "p0=10, p1=5, p2=20, p3=10, p4=5.",
+        "Compute M2×M3 (5×20×10 = 1000) → result 5×10.",
+        "Multiply by M4 (5×10×5 = 250) → result 5×5.",
+        "Multiply M1 by result (10×5×5 = 250).",
+        "Minimum scalar multiplications = 1000 + 250 + 250 = 1500."
+      ],
+      "keyConcept": "Matrix Chain Multiplication Optimal Substructure DP"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q24",
+      "subject": "Algorithms",
+      "topic": "Greedy Algorithms",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "Three divisible items have (weight, profit) pairs: I1 = (10, 60), I2 = (20, 100), and I3 = (30, 120). What is the maximum total profit achievable for a Fractional Knapsack of capacity W = 20?",
+      "correctAnswer": {
+        "min": 110,
+        "max": 110,
+        "exact": 110
+      },
+      "solution": "Profit-to-weight ratios are I1 = 6, I2 = 5, I3 = 4. Greedily filling capacity 20 in descending ratio order yields maximum profit = 110.",
+      "steps": [
+        "Compute profit/weight ratios: I1 = 60/10 = 6, I2 = 100/20 = 5, I3 = 120/30 = 4.",
+        "Pack greedily up to capacity W = 20.",
+        "Total maximum profit = 110."
+      ],
+      "keyConcept": "Fractional Knapsack Greedy Choice Property (Sort by v_i / w_i)",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-gate-sub-algorithms::q25",
+      "subject": "Algorithms",
+      "topic": "Algorithms Core Concepts",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "GATE Level",
+      "sourceCategory": "Original GATE-Level Mock",
+      "sourceLabel": "GateArena Original · GATE Level",
+      "prompt": "[Algorithms · Set 25] A system processes 269 units per cycle in a dual-channel configuration with 100% parallel efficiency. What is the combined throughput in units per cycle?",
+      "correctAnswer": {
+        "min": 538,
+        "max": 538,
+        "exact": 538
+      },
+      "solution": "Dual-channel throughput at 100% efficiency = 2 × 269 = 538 units per cycle.",
+      "steps": [
+        "Throughput = 2 × 269 = 538."
+      ],
+      "keyConcept": "Parallel Throughput Scaling"
+    }
+  ]
+}

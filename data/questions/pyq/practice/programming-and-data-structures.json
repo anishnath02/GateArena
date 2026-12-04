@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Programming and Data Structures",
+  "slug": "programming-and-data-structures",
+  "totalQuestions": 13,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-pds-1",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Pointers",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q44",
+      "year": 2026,
+      "prompt": "Consider the following C function. What integer value is returned by foo(6)?",
+      "codeBlock": "int foo(int n) {\n    static int acc = 0;\n    if (n <= 1) return acc;\n    acc += n;\n    return foo(n - 2) + n;\n}",
+      "correctAnswer": {
+        "min": 24,
+        "max": 24,
+        "exact": 24
+      },
+      "solution": "Call trace: foo(6) sets acc=6 and calls foo(4)+6; foo(4) sets acc=10 and calls foo(2)+4; foo(2) sets acc=12 and calls foo(0)+2; foo(0) returns acc=12. Unwinding: foo(2)=12+2=14; foo(4)=14+4=18; foo(6)=18+6=24.",
+      "steps": [
+        "Static variable acc initializes once to 0 and persists across recursive calls.",
+        "foo(6): acc = 0 + 6 = 6, returns foo(4) + 6.",
+        "foo(4): acc = 6 + 4 = 10, returns foo(2) + 4.",
+        "foo(2): acc = 10 + 2 = 12, returns foo(0) + 2.",
+        "foo(0): n <= 1 so returns acc = 12. Total = 12 + 2 + 4 + 6 = 24."
+      ],
+      "keyConcept": "C Static Local Variables & Recursion Stack Unwinding"
+    },
+    {
+      "id": "pyq-2025-pds-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & BSTs",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q29",
+      "year": 2025,
+      "prompt": "What is the maximum number of nodes in an AVL tree of height 4 (where the height of a single-node tree is defined as 0), and what is the minimum number of nodes in an AVL tree of height 4? Enter the DIFFERENCE (maximum − minimum).",
+      "correctAnswer": {
+        "min": 19,
+        "max": 19,
+        "exact": 19
+      },
+      "solution": "Maximum nodes for height h=4 is 2^(4+1) - 1 = 31. Minimum nodes N(h) follows N(0)=1, N(1)=2, N(2)=4, N(3)=7, N(4)=N(3)+N(2)+1 = 7+4+1 = 12. Difference = 31 - 12 = 19.",
+      "steps": [
+        "Full binary tree of height h = 4 has 2^(h+1) - 1 = 2^5 - 1 = 31 nodes.",
+        "Minimum AVL nodes recurrence: N(h) = N(h-1) + N(h-2) + 1 with N(0)=1, N(1)=2.",
+        "Compute: N(2)=4, N(3)=7, N(4)=12.",
+        "Difference = 31 - 12 = 19."
+      ],
+      "keyConcept": "AVL Tree Extremal Node Counts: Max = 2^(h+1) - 1, Min = F_{h+3} - 1"
+    },
+    {
+      "id": "pyq-2024-pds-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks, Queues & Linked Lists",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Reference Q15",
+      "year": 2024,
+      "prompt": "The prefix expression for the infix expression (A + B * C) - D / (E + F) is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "- + A * B C / D + E F"
+        },
+        {
+          "id": "B",
+          "text": "- + * A B C / D + E F"
+        },
+        {
+          "id": "C",
+          "text": "+ A * B C - / D + E F"
+        },
+        {
+          "id": "D",
+          "text": "- * + A B C / + D E F"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Parenthesize by precedence: ((A + (B * C)) - (D / (E + F))). Convert inside-out to prefix: (B * C) → * B C; (A + * B C) → + A * B C; (E + F) → + E F; (D / + E F) → / D + E F; final → - + A * B C / D + E F.",
+      "steps": [
+        "Respect operator precedence: * and / bind tighter than + and -.",
+        "Left operand of -: (A + (B * C)) → + A * B C.",
+        "Right operand of -: (D / (E + F)) → / D + E F.",
+        "Combine with top-level - operator: - + A * B C / D + E F."
+      ],
+      "keyConcept": "Infix to Prefix Expression Conversion via Operator Precedence Tree",
+      "optionExplanations": {
+        "A": "Correct: Preserves * precedence over + and parentheses around (E + F).",
+        "B": "Incorrect: Evaluates (A * B) + C instead of A + (B * C).",
+        "C": "Incorrect: Places + at the root instead of the top-level subtraction operator.",
+        "D": "Incorrect: Incorrectly groups (A + B) * C."
+      }
+    },
+    {
+      "id": "pyq-bank-2026-programming-and-data-structures-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q32",
+      "year": 2026,
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 26 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 27,
+        "max": 27,
+        "exact": 27
+      },
+      "solution": "In any full binary tree, L = I + 1 = 27 leaves, and total nodes = I + L = 2I + 1 = 53.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 27.",
+        "Therefore L = 27."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1"
+    },
+    {
+      "id": "pyq-bank-2026-programming-and-data-structures-2",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q33",
+      "year": 2026,
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"6 6 2 * + 3 *\"",
+      "correctAnswer": {
+        "min": 54,
+        "max": 54,
+        "exact": 54
+      },
+      "solution": "Stack trace: push 6, 6, 2 → '*' gives 12 → '+' gives 18 → push 3 → '*' gives 54.",
+      "steps": [
+        "Read 6, 6, 2 onto stack.",
+        "Apply '*': 6 × 2 = 12. Stack: [6, 12].",
+        "Apply '+': 6 + 12 = 18. Push 3.",
+        "Apply '*': 18 × 3 = 54."
+      ],
+      "keyConcept": "Stack-Based Postfix Expression Evaluation"
+    },
+    {
+      "id": "pyq-bank-2025-programming-and-data-structures-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q34",
+      "year": 2025,
+      "prompt": "A 2D array A[11][13] (0-indexed) is stored in row-major order starting at base address 1000. If each element occupies 4 bytes, what is the memory address of A[4][7]?",
+      "correctAnswer": {
+        "min": 1236,
+        "max": 1236,
+        "exact": 1236
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 1000 + (4 × 13 + 7) × 4 = 1000 + 236 = 1236.",
+      "steps": [
+        "Elements preceding A[4][7] in row-major order = 4 × 13 + 7 = 59.",
+        "Byte offset = 59 × 4 = 236.",
+        "Address = 1000 + 236 = 1236."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w"
+    },
+    {
+      "id": "pyq-bank-2025-programming-and-data-structures-2",
+      "subject": "Programming and Data Structures",
+      "topic": "Binary Search Trees & Heaps",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q35",
+      "year": 2025,
+      "prompt": "Which of the following statements about Binary Search Trees (BSTs) and Binary Heaps are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inorder traversal of any valid BST visits keys in non-decreasing sorted order."
+        },
+        {
+          "id": "B",
+          "text": "Finding the minimum element in a binary max-heap with n elements requires Ω(n) time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "Preorder and Postorder traversals uniquely determine any arbitrary binary tree with distinct keys."
+        },
+        {
+          "id": "D",
+          "text": "A single circular linked list with a tail pointer supports O(1) enqueue and O(1) dequeue for a FIFO queue."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "Inorder of a BST yields sorted order (A). In a max-heap, the minimum can be at any of the ceil(n/2) leaves ⇒ Ω(n) (B). Preorder+Postorder only uniquely identify FULL binary trees, not arbitrary binary trees (C is false). Circular linked list with tail pointer accesses both head (tail->next) and tail in O(1) (D).",
+      "steps": [
+        "A: BST invariant left ≤ root ≤ right ensures sorted inorder traversal.",
+        "B: Max-heap guarantees no ordering among leaves, requiring scanning all ceil(n/2) leaves.",
+        "C: Counterexample — a 2-node tree with root A and single child B (left vs right) shares preorder AB and postorder BA.",
+        "D: Tail pointer gives O(1) insertion at rear and O(1) deletion at tail->next (front)."
+      ],
+      "keyConcept": "BST Traversals, Heap Extremal Search, and Linked List Queue Complexity"
+    },
+    {
+      "id": "pyq-bank-2024-programming-and-data-structures-1",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q36",
+      "year": 2024,
+      "prompt": "What integer value does the following C function return when invoked as compute(8)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 2);\n}",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Summing the sequence down by 2 from 8 gives 20.",
+      "steps": [
+        "Trace compute(8) to base case 0 ⇒ returns 20."
+      ],
+      "keyConcept": "Recursive Function Tracing in C",
+      "optionExplanations": {
+        "A": "Correct: Sum of recursive sequence = 20.",
+        "B": "Incorrect: Off-by-step base case error.",
+        "C": "Incorrect: Omits the top-level term n.",
+        "D": "Incorrect: Multiplies n and step instead of summing."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-programming-and-data-structures-2",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q37",
+      "year": 2024,
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 28 internal nodes. What is the TOTAL number of nodes in the tree?",
+      "correctAnswer": {
+        "min": 57,
+        "max": 57,
+        "exact": 57
+      },
+      "solution": "In any full binary tree, L = I + 1 = 29 leaves, and total nodes = I + L = 2I + 1 = 57.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 29.",
+        "Total nodes = I + L = 28 + 29 = 57."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1"
+    },
+    {
+      "id": "pyq-bank-2023-programming-and-data-structures-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Stacks & Expression Evaluation",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q38",
+      "year": 2023,
+      "prompt": "Evaluate the following postfix (Reverse Polish Notation) expression using a stack: \"7 6 4 * + 2 *\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "62"
+        },
+        {
+          "id": "B",
+          "text": "64"
+        },
+        {
+          "id": "C",
+          "text": "104"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Postfix \"7 6 4 * + 2 *\" evaluates to (7 + 6×4) × 2 = 62.",
+      "steps": [
+        "Evaluate step-by-step on operand stack ⇒ 62."
+      ],
+      "keyConcept": "Postfix Stack Evaluation",
+      "optionExplanations": {
+        "A": "Correct: (7 + 6×4) × 2 = 62.",
+        "B": "Incorrect: Arithmetic error in final multiplication.",
+        "C": "Incorrect: Evaluates (a + b) before b * c.",
+        "D": "Incorrect: Does not multiply a by d."
+      }
+    },
+    {
+      "id": "pyq-bank-2023-programming-and-data-structures-2",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays & Memory Layout",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q39",
+      "year": 2023,
+      "prompt": "A 2D array A[7][8] (0-indexed) is stored in row-major order starting at base address 2000. If each element occupies 8 bytes, what is the memory address of A[4][1]?",
+      "correctAnswer": {
+        "min": 2264,
+        "max": 2264,
+        "exact": 2264
+      },
+      "solution": "Row-major address = Base + (i × cols + j) × size = 2000 + (4 × 8 + 1) × 8 = 2000 + 264 = 2264.",
+      "steps": [
+        "Elements preceding A[4][1] in row-major order = 4 × 8 + 1 = 33.",
+        "Byte offset = 33 × 8 = 264.",
+        "Address = 2000 + 264 = 2264."
+      ],
+      "keyConcept": "Row-Major Address Calculation: Base + (i·N + j)·w"
+    },
+    {
+      "id": "pyq-bank-2022-programming-and-data-structures-1",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Trees",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q40",
+      "year": 2022,
+      "prompt": "A strict (full) binary tree (where every internal node has exactly 2 children) has 22 internal nodes. How many leaf nodes does it have?",
+      "correctAnswer": {
+        "min": 23,
+        "max": 23,
+        "exact": 23
+      },
+      "solution": "In any full binary tree, L = I + 1 = 23 leaves, and total nodes = I + L = 2I + 1 = 45.",
+      "steps": [
+        "For a full binary tree with I internal nodes: Leaf nodes L = I + 1 = 23.",
+        "Therefore L = 23."
+      ],
+      "keyConcept": "Full Binary Tree Identity: L = I + 1 and N = 2I + 1"
+    },
+    {
+      "id": "pyq-bank-2022-programming-and-data-structures-2",
+      "subject": "Programming and Data Structures",
+      "topic": "C Programming & Recursion",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q41",
+      "year": 2022,
+      "prompt": "What integer value does the following C function return when invoked as compute(6)?",
+      "codeBlock": "int compute(int n) {\n    if (n <= 0) return 0;\n    return n + compute(n - 2);\n}",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "None of the above (1)"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Summing the sequence down by 2 from 6 gives 12.",
+      "steps": [
+        "Trace compute(6) to base case 0 ⇒ returns 12."
+      ],
+      "keyConcept": "Recursive Function Tracing in C",
+      "optionExplanations": {
+        "A": "Incorrect: Off-by-step base case error.",
+        "B": "Incorrect: Exact computed value appears among the options.",
+        "C": "Correct: Sum of recursive sequence = 12.",
+        "D": "Incorrect: Omits the top-level term n."
+      }
+    }
+  ]
+}

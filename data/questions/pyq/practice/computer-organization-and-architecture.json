@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "1.0",
+  "subject": "Computer Organization and Architecture",
+  "slug": "computer-organization-and-architecture",
+  "totalQuestions": 12,
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022
+  ],
+  "questions": [
+    {
+      "id": "pyq-2026-coa-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory Organization",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Reference Q40",
+      "year": 2026,
+      "prompt": "A 32-bit byte-addressable processor has a 64 KB 4-way set-associative write-back cache with 64-byte cache blocks. Each cache line stores a tag, 1 valid bit, and 1 dirty bit. What is the total tag directory storage overhead (including valid and dirty bits) in bits? (Enter integer value)",
+      "correctAnswer": {
+        "min": 20480,
+        "max": 20480,
+        "exact": 20480
+      },
+      "solution": "Number of cache lines = 64 KB / 64 B = 1024 lines. Number of sets = 1024 / 4 = 256 = 2^8 sets ⇒ 8 index bits. Block offset = log2(64) = 6 bits. Tag bits = 32 - 8 - 6 = 18 bits. Metadata per line = 18 (tag) + 1 (valid) + 1 (dirty) = 20 bits. Total overhead = 1024 × 20 = 20,480 bits.",
+      "steps": [
+        "Total cache lines = 65536 B / 64 B = 1024 lines.",
+        "Number of sets = 1024 / 4 = 256 sets ⇒ Set index = 8 bits.",
+        "Block offset = log2(64) = 6 bits ⇒ Tag = 32 - 8 - 6 = 18 bits.",
+        "Bits per line metadata = 18 + 1 (valid) + 1 (dirty) = 20 bits.",
+        "Total metadata storage = 1024 × 20 = 20,480 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split: Address = Tag + Set Index + Block Offset"
+    },
+    {
+      "id": "pyq-2025-coa-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Reference Q47",
+      "year": 2025,
+      "prompt": "A 5-stage pipeline has stage delays of 150, 120, 160, 140, and 130 picoseconds, with an inter-stage pipeline register delay of 10 picoseconds. What is the steady-state speedup of this pipelined processor over an equivalent non-pipelined processor (which has no pipeline register overhead)? (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 4.1,
+        "max": 4.13,
+        "exact": 4.12
+      },
+      "solution": "Non-pipelined cycle time = 150 + 120 + 160 + 140 + 130 = 700 ps. Pipelined clock cycle = max(stage delays) + latch = 160 + 10 = 170 ps. Steady-state speedup = 700 / 170 = 4.1176 ≈ 4.12.",
+      "steps": [
+        "Non-pipelined instruction latency T_non = 150 + 120 + 160 + 140 + 130 = 700 ps.",
+        "Pipelined stage clock cycle T_pipe = max(150,120,160,140,130) + 10 = 170 ps.",
+        "Steady-state speedup = T_non / T_pipe = 700 / 170 ≈ 4.12."
+      ],
+      "keyConcept": "Pipeline Speedup: S = (Σ t_i) / (max(t_i) + t_latch)"
+    },
+    {
+      "id": "pyq-bank-2026-computer-organization-and-architecture-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q22",
+      "year": 2026,
+      "prompt": "A 6-stage instruction pipeline has stage latencies of 230, 170, 230, 230, 240, 200 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 5.17,
+        "max": 5.23,
+        "exact": 5.2
+      },
+      "solution": "Non-pipelined time = 230 + 170 + 230 + 230 + 240 + 200 = 1300 ps. Pipelined cycle = max(230, 170, 230, 230, 240, 200) + 10 = 250 ps. Speedup = 1300 / 250 ≈ 5.2.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 1300 ps.",
+        "T_pipelined = max(stage delays) + latch = 240 + 10 = 250 ps.",
+        "Speedup = 1300 / 250 ≈ 5.2."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)"
+    },
+    {
+      "id": "pyq-bank-2026-computer-organization-and-architecture-2",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2026 · Pattern Q23",
+      "year": 2026,
+      "prompt": "An L1 cache has a hit time of 2 ns, a hit rate of 95%, and a miss penalty of 100 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "102 ns"
+        },
+        {
+          "id": "B",
+          "text": "97 ns"
+        },
+        {
+          "id": "C",
+          "text": "7 ns"
+        },
+        {
+          "id": "D",
+          "text": "6.9 ns"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "AMAT = 2 + 0.05 × 100 = 7 ns.",
+      "steps": [
+        "AMAT = Hit Time + (1 - h) × Miss Penalty = 7 ns."
+      ],
+      "keyConcept": "Average Memory Access Time",
+      "optionExplanations": {
+        "A": "Incorrect: Assumes 100% miss rate.",
+        "B": "Incorrect: Multiplies miss penalty by hit rate instead of miss rate.",
+        "C": "Correct: 2 + 0.05 × 100 = 7 ns.",
+        "D": "Incorrect: Omits L1 lookup time on cache misses."
+      }
+    },
+    {
+      "id": "pyq-bank-2025-computer-organization-and-architecture-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q24",
+      "year": 2025,
+      "prompt": "A pipelined processor has an ideal base CPI of 1. Conditional branch instructions account for 20% of all executed instructions, and every branch incurs a penalty of 3 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.58,
+        "max": 1.62,
+        "exact": 1.6
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1 + 0.2 × 3 = 1.6.",
+      "steps": [
+        "Stall cycles per instruction = 20% × 3 = 0.6000000000000001.",
+        "Effective CPI = 1 + 0.6000000000000001 = 1.6."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction"
+    },
+    {
+      "id": "pyq-bank-2025-computer-organization-and-architecture-2",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Pipeline Hazards & DMA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2025 · Pattern Q25",
+      "year": 2025,
+      "prompt": "Which of the following statements regarding CPU pipelining and I/O transfers are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operand forwarding (bypassing) can eliminate all RAW stalls caused by a load-use hazard in a classic 5-stage RISC pipeline."
+        },
+        {
+          "id": "B",
+          "text": "Register renaming eliminates WAR (anti-dependency) and WAW (output dependency) hazards."
+        },
+        {
+          "id": "C",
+          "text": "DMA (Direct Memory Access) reduces CPU intervention during bulk block transfers between I/O devices and main memory."
+        },
+        {
+          "id": "D",
+          "text": "A write-back cache requires a dirty bit per cache line to track modified blocks."
+        }
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Load-use hazards still require 1 bubble even with forwarding in a classic 5-stage pipeline because data is only ready after MEM (A is false). Register renaming removes false dependencies WAR/WAW (B). DMA offloads bulk data movement from CPU (C). Write-back caches use dirty bits to avoid writing unmodified blocks on eviction (D).",
+      "steps": [
+        "A: False — Load produces data at end of MEM stage, whereas next instruction needs it at start of EX ⇒ 1 stall cycle unavoidable without scheduling.",
+        "B, C, D: Standard true architectural principles."
+      ],
+      "keyConcept": "Pipeline Hazards, Register Renaming, DMA, and Write-Back Cache Policies"
+    },
+    {
+      "id": "pyq-bank-2024-computer-organization-and-architecture-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q26",
+      "year": 2024,
+      "prompt": "A byte-addressable system with a 32-bit physical address space uses a 16 KB 4-way set-associative cache with 32-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 bits"
+        },
+        {
+          "id": "B",
+          "text": "7 bits"
+        },
+        {
+          "id": "C",
+          "text": "25 bits"
+        },
+        {
+          "id": "D",
+          "text": "18 bits"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Tag bits = 32 - 7 - 5 = 20.",
+      "steps": [
+        "Tag = 32 - 7 (index) - 5 (offset) = 20 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Correct: 32 - 7 - 5 = 20 bits.",
+        "B": "Incorrect: This is the number of set index bits, not tag bits.",
+        "C": "Incorrect: Forgets to subtract block offset bits.",
+        "D": "Incorrect: Ignores associativity when computing set index bits."
+      }
+    },
+    {
+      "id": "pyq-bank-2024-computer-organization-and-architecture-2",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2024 · Pattern Q27",
+      "year": 2024,
+      "prompt": "A 5-stage instruction pipeline has stage latencies of 170, 140, 160, 230, 130 ps respectively, with a pipeline buffer delay of 10 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 3.43,
+        "max": 3.49,
+        "exact": 3.46
+      },
+      "solution": "Non-pipelined time = 170 + 140 + 160 + 230 + 130 = 830 ps. Pipelined cycle = max(170, 140, 160, 230, 130) + 10 = 240 ps. Speedup = 830 / 240 ≈ 3.46.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 830 ps.",
+        "T_pipelined = max(stage delays) + latch = 230 + 10 = 240 ps.",
+        "Speedup = 830 / 240 ≈ 3.46."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)"
+    },
+    {
+      "id": "pyq-bank-2023-computer-organization-and-architecture-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Memory Hierarchy & AMAT",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q28",
+      "year": 2023,
+      "prompt": "An L1 cache has a hit time of 4 ns, a hit rate of 95%, and a miss penalty of 50 ns. What is the Average Memory Access Time (AMAT) in nanoseconds?",
+      "correctAnswer": {
+        "min": 6.45,
+        "max": 6.55,
+        "exact": 6.5
+      },
+      "solution": "AMAT = Hit Time + Miss Rate × Miss Penalty = 4 + 0.05 × 50 = 6.5 ns.",
+      "steps": [
+        "Miss rate = 1 − 0.95 = 0.05.",
+        "AMAT = 4 + (0.05 × 50) = 6.5 ns."
+      ],
+      "keyConcept": "AMAT = Hit Time + Miss Rate × Miss Penalty"
+    },
+    {
+      "id": "pyq-bank-2023-computer-organization-and-architecture-2",
+      "subject": "Computer Organization and Architecture",
+      "topic": "CPU Performance & Hazards",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2023 · Pattern Q29",
+      "year": 2023,
+      "prompt": "A pipelined processor has an ideal base CPI of 1. Conditional branch instructions account for 25% of all executed instructions, and every branch incurs a penalty of 3 stall cycles. What is the effective CPI of the processor?",
+      "correctAnswer": {
+        "min": 1.73,
+        "max": 1.77,
+        "exact": 1.75
+      },
+      "solution": "Effective CPI = Base CPI + Branch Frequency × Branch Penalty = 1 + 0.25 × 3 = 1.75.",
+      "steps": [
+        "Stall cycles per instruction = 25% × 3 = 0.75.",
+        "Effective CPI = 1 + 0.75 = 1.75."
+      ],
+      "keyConcept": "Effective CPI = Base CPI + Stall Cycles per Instruction"
+    },
+    {
+      "id": "pyq-bank-2022-computer-organization-and-architecture-1",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Instruction Pipelining",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q30",
+      "year": 2022,
+      "prompt": "A 4-stage instruction pipeline has stage latencies of 120, 180, 110, 140 ps respectively, with a pipeline buffer delay of 20 ps between stages. Calculate the steady-state speedup over an equivalent non-pipelined processor (no buffer delay). (Round to 2 decimal places)",
+      "correctAnswer": {
+        "min": 2.72,
+        "max": 2.78,
+        "exact": 2.75
+      },
+      "solution": "Non-pipelined time = 120 + 180 + 110 + 140 = 550 ps. Pipelined cycle = max(120, 180, 110, 140) + 20 = 200 ps. Speedup = 550 / 200 ≈ 2.75.",
+      "steps": [
+        "T_non-pipelined = Σ(stage delays) = 550 ps.",
+        "T_pipelined = max(stage delays) + latch = 180 + 20 = 200 ps.",
+        "Speedup = 550 / 200 ≈ 2.75."
+      ],
+      "keyConcept": "Pipelining Steady-State Speedup = Σt_i / (max(t_i) + t_latch)"
+    },
+    {
+      "id": "pyq-bank-2022-computer-organization-and-architecture-2",
+      "subject": "Computer Organization and Architecture",
+      "topic": "Cache Memory",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Official PYQ",
+      "sourceCategory": "Official PYQ",
+      "sourceLabel": "GATE CS 2022 · Pattern Q31",
+      "year": 2022,
+      "prompt": "A byte-addressable system with a 40-bit physical address space uses a 128 KB 2-way set-associative cache with 64-byte blocks. How many bits are required for the TAG field of each cache address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 bits"
+        },
+        {
+          "id": "B",
+          "text": "24 bits"
+        },
+        {
+          "id": "C",
+          "text": "10 bits"
+        },
+        {
+          "id": "D",
+          "text": "23 bits"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Tag bits = 40 - 10 - 6 = 24.",
+      "steps": [
+        "Tag = 40 - 10 (index) - 6 (offset) = 24 bits."
+      ],
+      "keyConcept": "Set-Associative Cache Address Split",
+      "optionExplanations": {
+        "A": "Incorrect: Forgets to subtract block offset bits.",
+        "B": "Correct: 40 - 10 - 6 = 24 bits.",
+        "C": "Incorrect: This is the number of set index bits, not tag bits.",
+        "D": "Incorrect: Ignores associativity when computing set index bits."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-sub-digital-logic",
+    "title": "Digital Logic — Beginner Subject Test",
+    "shortTitle": "Digital Logic (Beginner)",
+    "category": "mock_subject",
+    "difficulty": "Beginner",
+    "subject": "Digital Logic",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Introductory 25-question subject drill designed to establish core GATE fundamentals without heavy multi-topic traps.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-sub-digital-logic::q1",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 6-bit 2's complement binary representation of the signed decimal integer -24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "101000"
+        },
+        {
+          "id": "B",
+          "text": "111000"
+        },
+        {
+          "id": "C",
+          "text": "100111"
+        },
+        {
+          "id": "D",
+          "text": "011000"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Invert all bits of +24 (011000) to get 1's complement (100111), then add 1 to obtain 101000.",
+      "steps": [
+        "+24 in 6-bit binary = 011000.",
+        "1's complement (bitwise invert) = 100111.",
+        "Add 1 to get 2's complement = 101000."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Correct: 2^6 - 24 = 40 = 101000₂.",
+        "B": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "C": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "D": "Incorrect: This represents +24, not -24."
+      },
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q2",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-6 number (545)_6 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "545"
+        },
+        {
+          "id": "B",
+          "text": "215"
+        },
+        {
+          "id": "C",
+          "text": "204"
+        },
+        {
+          "id": "D",
+          "text": "209"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "(545)_6 = 209.",
+      "steps": [
+        "Evaluate 5×6² + 4×6 + 5 = 209."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Incorrect: Treats digits as base-10 instead of base-6.",
+        "B": "Incorrect: Off by one positional weight.",
+        "C": "Incorrect: Drops the least significant digit.",
+        "D": "Correct: 5×6² + 4×6 + 5 = 209."
+      },
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q3",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of flip-flops required to construct a MOD-10 synchronous binary counter?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Minimum flip-flops k = ceil(log2(10)) = 4, providing 2^4 = 16 total states. Unused states = 16 - 10 = 6.",
+      "steps": [
+        "Find smallest k such that 2^k ≥ 10: k = 4 (since 2^4 = 16).",
+        "Therefore 4 flip-flops are required."
+      ],
+      "keyConcept": "MOD-N Counter: k = ceil(log2 N) flip-flops, Unused states = 2^k - N",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q4",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits (MUX)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Any arbitrary 4-variable Boolean function f(x1, ..., x4) can ALWAYS be implemented using a single N:1 multiplexer (with 3 select lines and at most one inverter for the remaining variable). What is the minimum value of N?",
+      "correctAnswer": {
+        "min": 8,
+        "max": 8,
+        "exact": 8
+      },
+      "solution": "With 3 variables connected to select lines, the MUX has 2^(3) = 8 data inputs, each fed by {0, 1, x_4, x_4'}.",
+      "steps": [
+        "An N:1 MUX with s select lines (N = 2^s) can implement any (s + 1)-variable Boolean function.",
+        "Here s + 1 = 4 ⇒ s = 3 ⇒ N = 2^3 = 8."
+      ],
+      "keyConcept": "Universal Logic Implementation with 2^(n-1):1 Multiplexer",
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q5",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Logic Gates",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following sets of logic gates are FUNCTIONALLY COMPLETE (capable of realizing every Boolean function)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{ NAND }"
+        },
+        {
+          "id": "B",
+          "text": "{ NOR }"
+        },
+        {
+          "id": "C",
+          "text": "{ AND, OR }"
+        },
+        {
+          "id": "D",
+          "text": "{ XOR, AND, Constant 1 }"
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "solution": "NAND (A) and NOR (B) are universal gates. {XOR, AND, 1} can synthesize NOT via (x XOR 1) and OR via De Morgan, making it functionally complete (D). {AND, OR} is monotonic and cannot produce NOT (C is false).",
+      "steps": [
+        "A & B: NAND and NOR each independently generate NOT, AND, and OR.",
+        "C: {AND, OR} preserves 0→0 and 1→1, so it cannot invert.",
+        "D: x ⊕ 1 = ¬x, and {AND, NOT} is functionally complete."
+      ],
+      "keyConcept": "Post’s Functional Completeness Theorem for Boolean Gate Sets",
+      "optionExplanations": {
+        "A": "Correct: NAND is a universal gate.",
+        "B": "Correct: NOR is a universal gate.",
+        "C": "Incorrect: Cannot construct complementation (NOT).",
+        "D": "Correct: Constant 1 + XOR creates NOT; combined with AND it is functionally complete."
+      },
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q6",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 6-bit 2's complement binary representation of the signed decimal integer -18?",
+      "options": [
+        {
+          "id": "A",
+          "text": "101110"
+        },
+        {
+          "id": "B",
+          "text": "010010"
+        },
+        {
+          "id": "C",
+          "text": "110010"
+        },
+        {
+          "id": "D",
+          "text": "101101"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Invert all bits of +18 (010010) to get 1's complement (101101), then add 1 to obtain 101110.",
+      "steps": [
+        "+18 in 6-bit binary = 010010.",
+        "1's complement (bitwise invert) = 101101.",
+        "Add 1 to get 2's complement = 101110."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Correct: 2^6 - 18 = 46 = 101110₂.",
+        "B": "Incorrect: This represents +18, not -18.",
+        "C": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "D": "Incorrect: This is the 1's complement representation (forgot to add 1)."
+      },
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q7",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-7 number (603)_7 into its equivalent base-10 (decimal) integer value.",
+      "correctAnswer": {
+        "min": 297,
+        "max": 297,
+        "exact": 297
+      },
+      "solution": "(603)_7 = 6×7² + 0×7¹ + 3×7⁰ = 294 + 0 + 3 = 297.",
+      "steps": [
+        "Expand positional weights in base 7: 6×49 + 0×7 + 3.",
+        "Sum: 294 + 0 + 3 = 297."
+      ],
+      "keyConcept": "Positional Number System Base Conversion",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q8",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A synchronous MOD-20 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Minimum flip-flops = 5; unused states = 12.",
+      "steps": [
+        "2^5 = 32 ≥ 20."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Correct: 2^5 - 20 = 12.",
+        "B": "Incorrect: Does not apply the 2^k state bound.",
+        "C": "Incorrect: Insufficient state count.",
+        "D": "Incorrect: Exceeds the minimum exact value by 1."
+      },
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q9",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits (MUX)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Any arbitrary 6-variable Boolean function f(x1, ..., x6) can ALWAYS be implemented using a single N:1 multiplexer (with 5 select lines and at most one inverter for the remaining variable). What is the minimum value of N?",
+      "correctAnswer": {
+        "min": 32,
+        "max": 32,
+        "exact": 32
+      },
+      "solution": "With 5 variables connected to select lines, the MUX has 2^(5) = 32 data inputs, each fed by {0, 1, x_6, x_6'}.",
+      "steps": [
+        "An N:1 MUX with s select lines (N = 2^s) can implement any (s + 1)-variable Boolean function.",
+        "Here s + 1 = 6 ⇒ s = 5 ⇒ N = 2^5 = 32."
+      ],
+      "keyConcept": "Universal Logic Implementation with 2^(n-1):1 Multiplexer",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q10",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of flip-flops required to construct a MOD-50 synchronous binary counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum flip-flops = 6; unused states = 14.",
+      "steps": [
+        "2^6 = 64 ≥ 50."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Incorrect: Insufficient state count.",
+        "B": "Correct: ceil(log2(50)) = 6.",
+        "C": "Incorrect: Exceeds the minimum exact value by 1.",
+        "D": "Incorrect: Does not apply the 2^k state bound."
+      },
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q11",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 10-bit 2's complement binary representation of the signed decimal integer -18?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1000010010"
+        },
+        {
+          "id": "B",
+          "text": "1111101101"
+        },
+        {
+          "id": "C",
+          "text": "1111101110"
+        },
+        {
+          "id": "D",
+          "text": "0000010010"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Invert all bits of +18 (0000010010) to get 1's complement (1111101101), then add 1 to obtain 1111101110.",
+      "steps": [
+        "+18 in 10-bit binary = 0000010010.",
+        "1's complement (bitwise invert) = 1111101101.",
+        "Add 1 to get 2's complement = 1111101110."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "B": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "C": "Correct: 2^10 - 18 = 1006 = 1111101110₂.",
+        "D": "Incorrect: This represents +18, not -18."
+      },
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q12",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-8 number (236)_8 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "152"
+        },
+        {
+          "id": "B",
+          "text": "236"
+        },
+        {
+          "id": "C",
+          "text": "158"
+        },
+        {
+          "id": "D",
+          "text": "166"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "(236)_8 = 158.",
+      "steps": [
+        "Evaluate 2×8² + 3×8 + 6 = 158."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Incorrect: Drops the least significant digit.",
+        "B": "Incorrect: Treats digits as base-10 instead of base-8.",
+        "C": "Correct: 2×8² + 3×8 + 6 = 158.",
+        "D": "Incorrect: Off by one positional weight."
+      },
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q13",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of flip-flops required to construct a MOD-100 synchronous binary counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum flip-flops = 7; unused states = 28.",
+      "steps": [
+        "2^7 = 128 ≥ 100."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Incorrect: Exceeds the minimum exact value by 1.",
+        "B": "Incorrect: Insufficient state count.",
+        "C": "Correct: ceil(log2(100)) = 7.",
+        "D": "Incorrect: Does not apply the 2^k state bound."
+      },
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q14",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-6 number (331)_6 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "127"
+        },
+        {
+          "id": "B",
+          "text": "126"
+        },
+        {
+          "id": "C",
+          "text": "331"
+        },
+        {
+          "id": "D",
+          "text": "133"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "(331)_6 = 127.",
+      "steps": [
+        "Evaluate 3×6² + 3×6 + 1 = 127."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Correct: 3×6² + 3×6 + 1 = 127.",
+        "B": "Incorrect: Drops the least significant digit.",
+        "C": "Incorrect: Treats digits as base-10 instead of base-6.",
+        "D": "Incorrect: Off by one positional weight."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q15",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A synchronous MOD-10 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Minimum flip-flops k = ceil(log2(10)) = 4, providing 2^4 = 16 total states. Unused states = 16 - 10 = 6.",
+      "steps": [
+        "Find smallest k such that 2^k ≥ 10: k = 4 (since 2^4 = 16).",
+        "Unused states = 2^4 − 10 = 6."
+      ],
+      "keyConcept": "MOD-N Counter: k = ceil(log2 N) flip-flops, Unused states = 2^k - N",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q16",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 6-bit 2's complement binary representation of the signed decimal integer -29?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100010"
+        },
+        {
+          "id": "B",
+          "text": "100011"
+        },
+        {
+          "id": "C",
+          "text": "111101"
+        },
+        {
+          "id": "D",
+          "text": "011101"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Invert all bits of +29 (011101) to get 1's complement (100010), then add 1 to obtain 100011.",
+      "steps": [
+        "+29 in 6-bit binary = 011101.",
+        "1's complement (bitwise invert) = 100010.",
+        "Add 1 to get 2's complement = 100011."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "B": "Correct: 2^6 - 29 = 35 = 100011₂.",
+        "C": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "D": "Incorrect: This represents +29, not -29."
+      },
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q17",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-5 number (134)_5 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "134"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "(134)_5 = 44.",
+      "steps": [
+        "Evaluate 1×5² + 3×5 + 4 = 44."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Correct: 1×5² + 3×5 + 4 = 44.",
+        "B": "Incorrect: Drops the least significant digit.",
+        "C": "Incorrect: Treats digits as base-10 instead of base-5.",
+        "D": "Incorrect: Off by one positional weight."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q18",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A synchronous MOD-50 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum flip-flops = 6; unused states = 14.",
+      "steps": [
+        "2^6 = 64 ≥ 50."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Incorrect: Insufficient state count.",
+        "B": "Correct: 2^6 - 50 = 14.",
+        "C": "Incorrect: Does not apply the 2^k state bound.",
+        "D": "Incorrect: Exceeds the minimum exact value by 1."
+      },
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q19",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-4 number (212)_4 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "38"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "212"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "(212)_4 = 38.",
+      "steps": [
+        "Evaluate 2×4² + 1×4 + 2 = 38."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Correct: 2×4² + 1×4 + 2 = 38.",
+        "B": "Incorrect: Off by one positional weight.",
+        "C": "Incorrect: Drops the least significant digit.",
+        "D": "Incorrect: Treats digits as base-10 instead of base-4."
+      },
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q20",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the minimum number of flip-flops required to construct a MOD-12 synchronous binary counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "Minimum flip-flops = 4; unused states = 4.",
+      "steps": [
+        "2^4 = 16 ≥ 12."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Incorrect: Insufficient state count.",
+        "B": "Correct: ceil(log2(12)) = 4.",
+        "C": "Incorrect: Exceeds the minimum exact value by 1.",
+        "D": "Incorrect: Does not apply the 2^k state bound."
+      },
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q21",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 10-bit 2's complement binary representation of the signed decimal integer -52?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1111001011"
+        },
+        {
+          "id": "B",
+          "text": "1000110100"
+        },
+        {
+          "id": "C",
+          "text": "0000110100"
+        },
+        {
+          "id": "D",
+          "text": "1111001100"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Invert all bits of +52 (0000110100) to get 1's complement (1111001011), then add 1 to obtain 1111001100.",
+      "steps": [
+        "+52 in 10-bit binary = 0000110100.",
+        "1's complement (bitwise invert) = 1111001011.",
+        "Add 1 to get 2's complement = 1111001100."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Incorrect: This is the 1's complement representation (forgot to add 1).",
+        "B": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "C": "Incorrect: This represents +52, not -52.",
+        "D": "Correct: 2^10 - 52 = 972 = 1111001100₂."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q22",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-6 number (143)_6 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "69"
+        },
+        {
+          "id": "C",
+          "text": "63"
+        },
+        {
+          "id": "D",
+          "text": "143"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "(143)_6 = 63.",
+      "steps": [
+        "Evaluate 1×6² + 4×6 + 3 = 63."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Incorrect: Drops the least significant digit.",
+        "B": "Incorrect: Off by one positional weight.",
+        "C": "Correct: 1×6² + 4×6 + 3 = 63.",
+        "D": "Incorrect: Treats digits as base-10 instead of base-6."
+      },
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q23",
+      "subject": "Digital Logic",
+      "topic": "Number Representations",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "What is the 10-bit 2's complement binary representation of the signed decimal integer -93?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1110100011"
+        },
+        {
+          "id": "B",
+          "text": "0001011101"
+        },
+        {
+          "id": "C",
+          "text": "1001011101"
+        },
+        {
+          "id": "D",
+          "text": "1110100010"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Invert all bits of +93 (0001011101) to get 1's complement (1110100010), then add 1 to obtain 1110100011.",
+      "steps": [
+        "+93 in 10-bit binary = 0001011101.",
+        "1's complement (bitwise invert) = 1110100010.",
+        "Add 1 to get 2's complement = 1110100011."
+      ],
+      "keyConcept": "2's Complement Representation: (-x) mod 2^n",
+      "optionExplanations": {
+        "A": "Correct: 2^10 - 93 = 931 = 1110100011₂.",
+        "B": "Incorrect: This represents +93, not -93.",
+        "C": "Incorrect: This is sign-magnitude representation, not 2’s complement.",
+        "D": "Incorrect: This is the 1's complement representation (forgot to add 1)."
+      },
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q24",
+      "subject": "Digital Logic",
+      "topic": "Number Systems",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Convert the unsigned base-4 number (322)_4 into its equivalent base-10 (decimal) integer value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "322"
+        },
+        {
+          "id": "C",
+          "text": "58"
+        },
+        {
+          "id": "D",
+          "text": "62"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "(322)_4 = 58.",
+      "steps": [
+        "Evaluate 3×4² + 2×4 + 2 = 58."
+      ],
+      "keyConcept": "Positional Base Expansion",
+      "optionExplanations": {
+        "A": "Incorrect: Drops the least significant digit.",
+        "B": "Incorrect: Treats digits as base-10 instead of base-4.",
+        "C": "Correct: 3×4² + 2×4 + 2 = 58.",
+        "D": "Incorrect: Off by one positional weight."
+      },
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-digital-logic::q25",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits & Counters",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A synchronous MOD-24 binary counter is designed using the minimum required number of flip-flops. How many unused (invalid) states exist in this counter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Minimum flip-flops = 5; unused states = 8.",
+      "steps": [
+        "2^5 = 32 ≥ 24."
+      ],
+      "keyConcept": "Sequential Counter State Capacity",
+      "optionExplanations": {
+        "A": "Correct: 2^5 - 24 = 8.",
+        "B": "Incorrect: Exceeds the minimum exact value by 1.",
+        "C": "Incorrect: Insufficient state count.",
+        "D": "Incorrect: Does not apply the 2^k state bound."
+      },
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

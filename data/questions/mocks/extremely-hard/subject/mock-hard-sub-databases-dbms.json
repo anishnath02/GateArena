@@ -1,0 +1,959 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-hard-sub-databases-dbms",
+    "title": "Databases / DBMS — Extremely Hard Subject Test",
+    "shortTitle": "Databases / DBMS (Extremely Hard)",
+    "category": "mock_subject",
+    "difficulty": "Extremely Hard",
+    "subject": "Databases / DBMS",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Advanced 25-question subject gauntlet engineered to stress-test conceptual depth and speed under pressure.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-hard-sub-databases-dbms::q1",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 8 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 40,
+        "max": 40,
+        "exact": 40
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 8 × 5 = 40 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 8 × 5 = 40."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q2",
+      "questionNumber": 2,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Two-Phase Locking & Timestamp Ordering",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Which of the following concurrency control protocol guarantees are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strict 2PL guarantees both conflict serializability and cascadeless (ACA) schedules."
+        },
+        {
+          "id": "B",
+          "text": "Basic Timestamp Ordering (BTO) is guaranteed to be deadlock-free."
+        },
+        {
+          "id": "C",
+          "text": "Thomas Write Rule can accept some schedules that are view serializable but NOT conflict serializable."
+        },
+        {
+          "id": "D",
+          "text": "Strict 2PL is completely free from deadlocks."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solution": "Strict 2PL holds all exclusive locks until commit/abort, ensuring conflict serializability and cascadelessness (A), but CAN still deadlock (D is false). Basic Timestamp Ordering aborts older/conflicting transactions instead of waiting, so no wait-for cycle can form (B). Thomas Write Rule ignores obsolete blind writes, admitting view-serializable schedules outside CSR (C).",
+      "steps": [
+        "A: Strict 2PL ⊂ 2PL ⊂ CSR, and holding X-locks till commit prevents dirty reads (cascadeless).",
+        "B: BTO never waits on locks ⇒ deadlock-free (though starvation is possible).",
+        "C: Thomas Write Rule discards stale writes, enabling blind-write view-serializable schedules.",
+        "D: False — Strict 2PL still suffers from lock-wait deadlocks."
+      ],
+      "keyConcept": "Properties of Strict 2PL, Basic Timestamp Ordering, and Thomas Write Rule"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q3",
+      "subject": "Databases / DBMS",
+      "topic": "Concurrency Control & Normal Forms",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Which of the following statements about Relational Database Design and Concurrency Control are ALWAYS TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every relation in BCNF is guaranteed to be in 3NF."
+        },
+        {
+          "id": "B",
+          "text": "Every relation can be decomposed into BCNF such that the decomposition is ALWAYS both lossless-join and dependency-preserving."
+        },
+        {
+          "id": "C",
+          "text": "Strict Two-Phase Locking (Strict 2PL) guarantees both conflict serializability and cascadeless schedules."
+        },
+        {
+          "id": "D",
+          "text": "Every conflict-serializable schedule is also view-serializable."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "BCNF ⊂ 3NF (A). BCNF guarantees lossless-join decomposition but NOT always dependency preservation (B is false; 3NF guarantees both). Strict 2PL ensures conflict serializability and strictness/cascadelessness (C). Conflict serializable ⊂ View serializable (D).",
+      "steps": [
+        "A: BCNF is strictly stronger than 3NF.",
+        "B: Counterexample R(A,B,C) with {AB→C, C→B} has no dependency-preserving BCNF decomposition.",
+        "C & D: Standard database concurrency theorems."
+      ],
+      "keyConcept": "Normal Form Hierarchy & Serializability Inclusions",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q4",
+      "questionNumber": 4,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra & SQL Division",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Relation Enrolled(sid, cid) has 100 tuples across 20 distinct students and 5 distinct courses. Relation Course(cid) has 5 tuples. What is the MAXIMUM possible number of tuples returned by the relational division (Enrolled ÷ Course)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Enrolled ÷ Course returns sids enrolled in ALL 5 courses. With 100 tuples and 5 courses, at most floor(100 / 5) = 20 distinct students can each appear paired with all 5 courses (and 20 distinct students exist). Thus the maximum cardinality is 20.",
+      "steps": [
+        "Each qualifying sid must have 5 distinct (sid, cid) rows in Enrolled.",
+        "Maximum qualifying sids ≤ min(20, floor(100 / 5)) = 20."
+      ],
+      "keyConcept": "Cardinality Bound of Relational Division Operator (R ÷ S)"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q5",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 10 tuples and Relation S has 4 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 40 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 10 × 4 = 40."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 40 tuples.",
+        "D": "Incorrect: Adds tuple counts instead of multiplying."
+      },
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q6",
+      "questionNumber": 6,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization (BCNF vs 3NF & Lossless Join)",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Let R(A, B, C, D, E) be a relation with functional dependencies F = { AB → C, C → D, D → B, D → E }. How many candidate keys does R have, and what is the highest normal form satisfied by R?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 candidate keys; R is in 2NF but not 3NF"
+        },
+        {
+          "id": "B",
+          "text": "3 candidate keys; R is in 1NF but not 2NF"
+        },
+        {
+          "id": "C",
+          "text": "2 candidate keys; R is in 3NF but not BCNF"
+        },
+        {
+          "id": "D",
+          "text": "3 candidate keys; R is in 3NF but not BCNF"
+        }
+      ],
+      "correctAnswer": "B",
+      "solution": "A never appears on any RHS, so A must be in every candidate key. Closures: (AB)+ = ABCDE, (AC)+ = ACDEB, (AD)+ = ADEBC. So candidate keys are AB, AC, AD (3 keys). Prime attributes = {A, B, C, D}; non-prime attribute = {E}. Look at D → E: D is a proper subset of candidate key AD and E is non-prime -> PARTIAL dependency! Therefore R violates 2NF and is only in 1NF.",
+      "steps": [
+        "Attribute A is absent from all RHS ⇒ essential in every key.",
+        "(AB)+ = {A,B,C,D,E}, (AC)+ = {A,B,C,D,E}, (AD)+ = {A,B,C,D,E} ⇒ 3 candidate keys.",
+        "Prime attributes = {A, B, C, D}; non-prime = {E}.",
+        "FD D → E has LHS D ⊂ AD (proper subset of a candidate key) determining non-prime E ⇒ partial dependency ⇒ violates 2NF ⇒ highest NF is 1NF."
+      ],
+      "keyConcept": "Candidate Key Enumeration & Partial Dependency Detection (1NF vs 2NF)"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q7",
+      "subject": "Databases / DBMS",
+      "topic": "Normalization & Transactions",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A relation R(A, B, C, D) is decomposed into R1(A, B, C) and R2(C, D). Which functional dependency is SUFFICIENT to guarantee that this decomposition is lossless-join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C → D"
+        },
+        {
+          "id": "B",
+          "text": "A → B"
+        },
+        {
+          "id": "C",
+          "text": "B → A"
+        },
+        {
+          "id": "D",
+          "text": "D → C"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+      "steps": [
+        "For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join."
+      ],
+      "keyConcept": "Lossless Decomposition & SQL Isolation Anomalies",
+      "optionExplanations": {
+        "A": "Correct: For binary decomposition (R1, R2), lossless-join holds iff (R1 ∩ R2) → R1 OR (R1 ∩ R2) → R2. Here R1 ∩ R2 = {C}, so C → D makes C a superkey of R2(C, D), guaranteeing a lossless join.",
+        "B": "Incorrect: A is not the common attribute (R1 ∩ R2 = {C}).",
+        "C": "Incorrect: Does not involve the intersection attribute C.",
+        "D": "Incorrect: Requires C to be a superkey of R1 or R2, not D → C."
+      },
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q8",
+      "questionNumber": 8,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Tree Order & Block Sizing",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "A B+ tree index is built on a search key of size 12 bytes. Disk block size is 1024 bytes, block pointer size is 8 bytes, and record pointer size is 10 bytes. What is the MAXIMUM order p (maximum number of block pointers) of an INTERNAL (non-leaf) node in this B+ tree?",
+      "correctAnswer": {
+        "min": 51,
+        "max": 51,
+        "exact": 51
+      },
+      "solution": "An internal node of a B+ tree stores ONLY block pointers and search keys (no record pointers!): p·(8) + (p − 1)·(12) ≤ 1024 ⇒ 20p − 12 ≤ 1024 ⇒ 20p ≤ 1036 ⇒ p ≤ 51.8 ⇒ max integer p = 51.",
+      "steps": [
+        "Internal B+ tree node equation: p × P_block + (p − 1) × K ≤ B (record pointers exist ONLY in leaves).",
+        "Substitute: 8p + 12(p − 1) ≤ 1024 ⇒ 20p ≤ 1036.",
+        "p = floor(1036 / 20) = 51."
+      ],
+      "keyConcept": "B+ Tree Internal Node Inequality: p·P_b + (p−1)·K ≤ BlockSize"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q9",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 8 tuples and Relation S has 6 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 48 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 8 × 6 = 48."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 48 tuples.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q10",
+      "questionNumber": 10,
+      "section": "Computer Science & IT",
+      "subject": "Databases / DBMS",
+      "topic": "Conflict & View Serializability",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Extreme · GATE 2007–2026 High-Rigor",
+      "prompt": "Consider the schedule S: R1(X), W2(X), W1(X), W3(X) over three transactions T1, T2, T3. Which of the following statements about schedule S are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S is NOT conflict serializable."
+        },
+        {
+          "id": "B",
+          "text": "S is view serializable and view equivalent to the serial schedule T1 → T2 → T3."
+        },
+        {
+          "id": "C",
+          "text": "T2 and T3 perform blind writes on X."
+        },
+        {
+          "id": "D",
+          "text": "S is recoverable if transactions commit in the order T2, T1, T3."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": "Precedence graph has edges T1→T2 (R1-W2), T2→T1 (W2-W1), T1→T3, T2→T3 — cycle T1↔T2 means NOT conflict serializable (A). Initial read is by T1, no read-from dependencies exist, final write is by T3 -> view equivalent to T1→T2→T3 (B). T2 and T3 write X without reading it -> blind writes (C). Since no transaction reads a value written by another uncommitted transaction (zero dirty reads!), ANY commit order including T2, T1, T3 is trivially recoverable (D)!",
+      "steps": [
+        "A: R1(X) before W2(X) gives T1→T2; W2(X) before W1(X) gives T2→T1 ⇒ cycle ⇒ not conflict serializable.",
+        "B: Initial read = T1, final write = T3, no intermediate reads ⇒ matches T1→T2→T3.",
+        "C: Neither T2 nor T3 executes R(X) before W(X) ⇒ blind writes.",
+        "D: Recoverability restricts dirty-read commit order; with zero dirty reads, S is recoverable under every commit order."
+      ],
+      "keyConcept": "Blind Writes, View Serializability vs Conflict Serializability, and Recoverability"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q11",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 10 tuples and Relation S has 10 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 100 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 10 × 10 = 100."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 100 tuples.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q12",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 4096-byte disk block. Each search key is 12 bytes and each block pointer is 4 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 256,
+        "max": 256,
+        "exact": 256
+      },
+      "solution": "p·4 + (p - 1)·12 ≤ 4096 ⇒ p·16 ≤ 4108 ⇒ p = floor(4108 / 16) = 256.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "4p + 12(p − 1) ≤ 4096 ⇒ 16p ≤ 4108.",
+        "p = floor(4108 / 16) = 256."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q13",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 9 tuples and Relation S has 7 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 63,
+        "max": 63,
+        "exact": 63
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 9 × 7 = 63 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 9 × 7 = 63."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q14",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 6 tuples and Relation S has 8 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 48 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 6 × 8 = 48."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 48 tuples.",
+        "D": "Incorrect: Empty join condition evaluates to true, not false."
+      },
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q15",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 11 tuples and Relation S has 9 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "99"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 99 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 11 × 9 = 99."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 99 tuples.",
+        "B": "Incorrect: Adds tuple counts instead of multiplying.",
+        "C": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "D": "Incorrect: Empty join condition evaluates to true, not false."
+      },
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q16",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 1024-byte disk block. Each search key is 16 bytes and each block pointer is 8 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 43,
+        "max": 43,
+        "exact": 43
+      },
+      "solution": "p·8 + (p - 1)·16 ≤ 1024 ⇒ p·24 ≤ 1040 ⇒ p = floor(1040 / 24) = 43.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "8p + 16(p − 1) ≤ 1024 ⇒ 24p ≤ 1040.",
+        "p = floor(1040 / 24) = 43."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q17",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 7 tuples and Relation S has 5 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswer": "D",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 35 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 7 × 5 = 35."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Adds tuple counts instead of multiplying.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "D": "Correct: Disjoint schemas make R ⋈ S = R × S with 35 tuples."
+      },
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q18",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 1024-byte disk block. Each search key is 10 bytes and each block pointer is 6 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 64,
+        "max": 64,
+        "exact": 64
+      },
+      "solution": "p·6 + (p - 1)·10 ≤ 1024 ⇒ p·16 ≤ 1034 ⇒ p = floor(1034 / 16) = 64.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "6p + 10(p − 1) ≤ 1024 ⇒ 16p ≤ 1034.",
+        "p = floor(1034 / 16) = 64."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q19",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 11 tuples and Relation S has 7 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "77"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswer": "C",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 77 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 11 × 7 = 77."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Incorrect: Applies only when joining on a foreign key with matching primary keys.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Correct: Disjoint schemas make R ⋈ S = R × S with 77 tuples.",
+        "D": "Incorrect: Adds tuple counts instead of multiplying."
+      },
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q20",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 4096-byte disk block. Each search key is 10 bytes and each block pointer is 4 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 293,
+        "max": 293,
+        "exact": 293
+      },
+      "solution": "p·4 + (p - 1)·10 ≤ 4096 ⇒ p·14 ≤ 4106 ⇒ p = floor(4106 / 14) = 293.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "4p + 10(p − 1) ≤ 4096 ⇒ 14p ≤ 4106.",
+        "p = floor(4106 / 14) = 293."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q21",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 5 tuples and Relation S has 10 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 50 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 5 × 10 = 50."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 50 tuples.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q22",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 12 tuples and Relation S has 9 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "108"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 108 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 12 × 9 = 108."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 108 tuples.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q23",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 10 tuples and Relation S has 6 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswer": "A",
+      "solution": "Disjoint schemas turn natural join into R × S, producing 60 tuples.",
+      "steps": [
+        "|R ⋈ S| = |R × S| = 10 × 6 = 60."
+      ],
+      "keyConcept": "Natural Join Semantics",
+      "optionExplanations": {
+        "A": "Correct: Disjoint schemas make R ⋈ S = R × S with 60 tuples.",
+        "B": "Incorrect: Empty join condition evaluates to true, not false.",
+        "C": "Incorrect: Adds tuple counts instead of multiplying.",
+        "D": "Incorrect: Applies only when joining on a foreign key with matching primary keys."
+      },
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q24",
+      "subject": "Databases / DBMS",
+      "topic": "B+ Trees & Indexing",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "A B+ tree internal (non-leaf) node fits inside a 1024-byte disk block. Each search key is 8 bytes and each block pointer is 8 bytes. What is the maximum order p (maximum number of block pointers) of an internal node?",
+      "correctAnswer": {
+        "min": 64,
+        "max": 64,
+        "exact": 64
+      },
+      "solution": "p·8 + (p - 1)·8 ≤ 1024 ⇒ p·16 ≤ 1032 ⇒ p = floor(1032 / 16) = 64.",
+      "steps": [
+        "Internal node capacity constraint: p·P + (p − 1)·K ≤ B.",
+        "8p + 8(p − 1) ≤ 1024 ⇒ 16p ≤ 1032.",
+        "p = floor(1032 / 16) = 64."
+      ],
+      "keyConcept": "B+ Tree Internal Node Order Formula: p = floor((B + K) / (P + K))",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-hard-sub-databases-dbms::q25",
+      "subject": "Databases / DBMS",
+      "topic": "Relational Algebra",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Extremely Hard",
+      "sourceCategory": "Original Extremely Hard Mock",
+      "sourceLabel": "GateArena Original · Extremely Hard",
+      "prompt": "Relation R has 5 tuples and Relation S has 9 tuples, with no common attribute names. How many tuples are returned by the natural join (R ⋈ S)?",
+      "correctAnswer": {
+        "min": 45,
+        "max": 45,
+        "exact": 45
+      },
+      "solution": "When R and S share no common attributes, Natural Join reduces to the Cartesian Product R × S, yielding 5 × 9 = 45 tuples.",
+      "steps": [
+        "Natural join matches tuples on all common attributes.",
+        "With zero common attributes, every pair (r, s) matches vacuously ⇒ Cartesian product.",
+        "Total tuples = 5 × 9 = 45."
+      ],
+      "keyConcept": "Natural Join with Disjoint Schemas Equals Cartesian Product",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "schemaVersion": "1.0",
+  "test": {
+    "id": "mock-beginner-sub-computer-networks",
+    "title": "Computer Networks — Beginner Subject Test",
+    "shortTitle": "Computer Networks (Beginner)",
+    "category": "mock_subject",
+    "difficulty": "Beginner",
+    "subject": "Computer Networks",
+    "totalQuestions": 25,
+    "maxMarks": 30,
+    "durationMinutes": 60,
+    "description": "Introductory 25-question subject drill designed to establish core GATE fundamentals without heavy multi-topic traps.",
+    "sections": [
+      {
+        "name": "Computer Science & IT",
+        "questionCount": 25,
+        "maxMarks": 30,
+        "startIndex": 0,
+        "endIndex": 24
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "mock-beginner-sub-computer-networks::q1",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/21 is partitioned into 4 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 510,
+        "max": 510,
+        "exact": 510
+      },
+      "solution": "Borrowing log2(4) = 2 bits yields /23 subnets with 9 host bits each. Usable hosts = 2^9 - 2 = 510.",
+      "steps": [
+        "New prefix length = 21 + 2 = /23.",
+        "Host bits = 32 − 23 = 9.",
+        "Usable hosts = 2^9 − 2 = 510."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 1,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q2",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 1 ms and a one-way propagation delay T_p = 6 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 13,
+        "max": 13,
+        "exact": 13
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 6/1 = 6. 100% utilization requires W ≥ 1 + 2a = 1 + 12 = 13.",
+      "steps": [
+        "a = T_p / T_t = 6 / 1 = 6.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 13."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 2,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q3",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 3000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1020 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 3000 - 20 = 2980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1020 - 20) / 8) × 8 = 1000 bytes. Fragments = ceil(2980 / 1000) = 3.",
+      "steps": [
+        "Original IP payload = 3000 − 20 = 2980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1000 ⇒ 1000 bytes.",
+        "Number of fragments = ceil(2980 / 1000) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 3,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q4",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 20 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 500,
+        "max": 500,
+        "exact": 500
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (20×10^-6 s) × (100×10^6 bps) = 4000 bits = 500 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 20 μs × 100 Mbps = 4000 bits.",
+        "Convert to bytes: 4000 / 8 = 500 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 4,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q5",
+      "subject": "Computer Networks",
+      "topic": "TCP, UDP & Application Protocols",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "Which of the following statements about Internet transport and application layer protocols are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TCP uses a 3-way handshake (SYN, SYN-ACK, ACK) for connection establishment."
+        },
+        {
+          "id": "B",
+          "text": "UDP provides congestion control and guaranteed in-order packet delivery."
+        },
+        {
+          "id": "C",
+          "text": "DNS queries typically use UDP port 53 for standard lookups and TCP port 53 for zone transfers or large responses."
+        },
+        {
+          "id": "D",
+          "text": "HTTP/1.1 uses persistent TCP connections by default."
+        }
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "solution": "TCP uses SYN/SYN-ACK/ACK handshake (A). UDP is connectionless with no congestion control or ordering guarantees (B is false). DNS uses UDP/TCP 53 (C), and HTTP/1.1 defaults to keep-alive persistent connections (D).",
+      "steps": [
+        "A, C, D are standard RFC specifications for TCP, DNS, and HTTP/1.1.",
+        "B is false: UDP is best-effort and stateless."
+      ],
+      "keyConcept": "Transport & Application Layer Protocol Characteristics",
+      "questionNumber": 5,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q6",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 2 ms and a one-way propagation delay T_p = 4 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 4/2 = 2. 100% utilization requires W ≥ 1 + 2a = 1 + 4 = 5.",
+      "steps": [
+        "a = T_p / T_t = 4 / 2 = 2.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 5."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 6,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q7",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 1 ms and a one-way propagation delay T_p = 10 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 21,
+        "max": 21,
+        "exact": 21
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 10/1 = 10. 100% utilization requires W ≥ 1 + 2a = 1 + 20 = 21.",
+      "steps": [
+        "a = T_p / T_t = 10 / 1 = 10.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 21."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 7,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q8",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/23 is partitioned into 2 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 254,
+        "max": 254,
+        "exact": 254
+      },
+      "solution": "Borrowing log2(2) = 1 bits yields /24 subnets with 8 host bits each. Usable hosts = 2^8 - 2 = 254.",
+      "steps": [
+        "New prefix length = 23 + 1 = /24.",
+        "Host bits = 32 − 24 = 8.",
+        "Usable hosts = 2^8 − 2 = 254."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 8,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q9",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 4 ms and a one-way propagation delay T_p = 10 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 6,
+        "max": 6,
+        "exact": 6
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 10/4 = 2.5. 100% utilization requires W ≥ 1 + 2a = 1 + 5 = 6.",
+      "steps": [
+        "a = T_p / T_t = 10 / 4 = 2.5.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 6."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 9,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q10",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 5000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1020 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Payload = 5000 - 20 = 4980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1020 - 20) / 8) × 8 = 1000 bytes. Fragments = ceil(4980 / 1000) = 5.",
+      "steps": [
+        "Original IP payload = 5000 − 20 = 4980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1000 ⇒ 1000 bytes.",
+        "Number of fragments = ceil(4980 / 1000) = 5."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 10,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q11",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/22 is partitioned into 8 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 126,
+        "max": 126,
+        "exact": 126
+      },
+      "solution": "Borrowing log2(8) = 3 bits yields /25 subnets with 7 host bits each. Usable hosts = 2^7 - 2 = 126.",
+      "steps": [
+        "New prefix length = 22 + 3 = /25.",
+        "Host bits = 32 − 25 = 7.",
+        "Usable hosts = 2^7 − 2 = 126."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 11,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q12",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 2 ms and a one-way propagation delay T_p = 10 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 11,
+        "max": 11,
+        "exact": 11
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 10/2 = 5. 100% utilization requires W ≥ 1 + 2a = 1 + 10 = 11.",
+      "steps": [
+        "a = T_p / T_t = 10 / 2 = 5.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 11."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 12,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q13",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 5000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 4,
+        "max": 4,
+        "exact": 4
+      },
+      "solution": "Payload = 5000 - 20 = 4980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(4980 / 1480) = 4.",
+      "steps": [
+        "Original IP payload = 5000 − 20 = 4980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(4980 / 1480) = 4."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 13,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q14",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 50 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 1250,
+        "max": 1250,
+        "exact": 1250
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (50×10^-6 s) × (100×10^6 bps) = 10000 bits = 1250 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 50 μs × 100 Mbps = 10000 bits.",
+        "Convert to bytes: 10000 / 8 = 1250 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 14,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q15",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 2400 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1020 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 2400 - 20 = 2380 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1020 - 20) / 8) × 8 = 1000 bytes. Fragments = ceil(2380 / 1000) = 3.",
+      "steps": [
+        "Original IP payload = 2400 − 20 = 2380 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1000 ⇒ 1000 bytes.",
+        "Number of fragments = ceil(2380 / 1000) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 15,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q16",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/23 is partitioned into 8 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 62,
+        "max": 62,
+        "exact": 62
+      },
+      "solution": "Borrowing log2(8) = 3 bits yields /26 subnets with 6 host bits each. Usable hosts = 2^6 - 2 = 62.",
+      "steps": [
+        "New prefix length = 23 + 3 = /26.",
+        "Host bits = 32 − 26 = 6.",
+        "Usable hosts = 2^6 − 2 = 62."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 16,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q17",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 3000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 620 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "exact": 5
+      },
+      "solution": "Payload = 3000 - 20 = 2980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((620 - 20) / 8) × 8 = 600 bytes. Fragments = ceil(2980 / 600) = 5.",
+      "steps": [
+        "Original IP payload = 3000 − 20 = 2980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 600 ⇒ 600 bytes.",
+        "Number of fragments = ceil(2980 / 600) = 5."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 17,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q18",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 4000 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "exact": 3
+      },
+      "solution": "Payload = 4000 - 20 = 3980 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(3980 / 1480) = 3.",
+      "steps": [
+        "Original IP payload = 4000 − 20 = 3980 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(3980 / 1480) = 3."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 18,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q19",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 25 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 625,
+        "max": 625,
+        "exact": 625
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (25×10^-6 s) × (100×10^6 bps) = 5000 bits = 625 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 25 μs × 100 Mbps = 5000 bits.",
+        "Convert to bytes: 5000 / 8 = 625 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 19,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q20",
+      "subject": "Computer Networks",
+      "topic": "Network Layer (IPv4 Fragmentation)",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "An IPv4 datagram of total length 2400 bytes (including a 20-byte IP header with no options) arrives at a router whose outgoing link has an MTU of 1500 bytes. Into how many IPv4 fragments will the datagram be split?",
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "exact": 2
+      },
+      "solution": "Payload = 2400 - 20 = 2380 bytes. Max payload per fragment (multiple of 8 bytes) = floor((1500 - 20) / 8) × 8 = 1480 bytes. Fragments = ceil(2380 / 1480) = 2.",
+      "steps": [
+        "Original IP payload = 2400 − 20 = 2380 bytes.",
+        "Max payload per fragment must be a multiple of 8 bytes ≤ 1480 ⇒ 1480 bytes.",
+        "Number of fragments = ceil(2380 / 1480) = 2."
+      ],
+      "keyConcept": "IPv4 Fragmentation: Fragment payload must be a multiple of 8 bytes",
+      "questionNumber": 20,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q21",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/24 is partitioned into 4 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 62,
+        "max": 62,
+        "exact": 62
+      },
+      "solution": "Borrowing log2(4) = 2 bits yields /26 subnets with 6 host bits each. Usable hosts = 2^6 - 2 = 62.",
+      "steps": [
+        "New prefix length = 24 + 2 = /26.",
+        "Host bits = 32 − 26 = 6.",
+        "Usable hosts = 2^6 − 2 = 62."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 21,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q22",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer (ARQ Protocols)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A full-duplex link has a frame transmission delay T_t = 2 ms and a one-way propagation delay T_p = 8 ms (neglecting ACK transmission time). What is the MINIMUM sender window size (in frames) needed for Go-Back-N or Selective Repeat to achieve 100% channel utilization?",
+      "correctAnswer": {
+        "min": 9,
+        "max": 9,
+        "exact": 9
+      },
+      "solution": "Propagation-to-transmission ratio a = T_p / T_t = 8/2 = 4. 100% utilization requires W ≥ 1 + 2a = 1 + 8 = 9.",
+      "steps": [
+        "a = T_p / T_t = 8 / 2 = 4.",
+        "Full utilization threshold: W = ceil(1 + 2a) = 9."
+      ],
+      "keyConcept": "Optimal Sliding Window Size: W ≥ 1 + 2(T_p / T_t)",
+      "questionNumber": 22,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q23",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/20 is partitioned into 8 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 510,
+        "max": 510,
+        "exact": 510
+      },
+      "solution": "Borrowing log2(8) = 3 bits yields /23 subnets with 9 host bits each. Usable hosts = 2^9 - 2 = 510.",
+      "steps": [
+        "New prefix length = 20 + 3 = /23.",
+        "Host bits = 32 − 23 = 9.",
+        "Usable hosts = 2^9 − 2 = 510."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 23,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q24",
+      "subject": "Computer Networks",
+      "topic": "MAC Sublayer (CSMA/CD)",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A CSMA/CD LAN operates at 100 Mbps with a maximum one-way propagation delay of 10 microseconds. What is the MINIMUM frame size (in BYTES) required to reliably detect collisions?",
+      "correctAnswer": {
+        "min": 250,
+        "max": 250,
+        "exact": 250
+      },
+      "solution": "Collision detection requires T_t ≥ 2·T_p ⇒ L_min = 2 × (10×10^-6 s) × (100×10^6 bps) = 2000 bits = 250 bytes.",
+      "steps": [
+        "Condition: L / BW ≥ 2 · T_p.",
+        "L_min = 2 × 10 μs × 100 Mbps = 2000 bits.",
+        "Convert to bytes: 2000 / 8 = 250 bytes."
+      ],
+      "keyConcept": "CSMA/CD Minimum Frame Length: L ≥ 2 · T_p · Bandwidth",
+      "questionNumber": 24,
+      "section": "Computer Science & IT"
+    },
+    {
+      "id": "mock-beginner-sub-computer-networks::q25",
+      "subject": "Computer Networks",
+      "topic": "IPv4 Addressing & CIDR",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "difficulty": "Beginner",
+      "sourceCategory": "Original Beginner Mock",
+      "sourceLabel": "GateArena Original · Beginner Level",
+      "prompt": "A network block 172.16.0.0/20 is partitioned into 2 equal-sized subnets. How many usable host IPv4 addresses are available in each subnet?",
+      "correctAnswer": {
+        "min": 2046,
+        "max": 2046,
+        "exact": 2046
+      },
+      "solution": "Borrowing log2(2) = 1 bits yields /21 subnets with 11 host bits each. Usable hosts = 2^11 - 2 = 2046.",
+      "steps": [
+        "New prefix length = 20 + 1 = /21.",
+        "Host bits = 32 − 21 = 11.",
+        "Usable hosts = 2^11 − 2 = 2046."
+      ],
+      "keyConcept": "CIDR Subnet Host Count = 2^(32 - newPrefix) - 2",
+      "questionNumber": 25,
+      "section": "Computer Science & IT"
+    }
+  ]
+}
