@@ -25,13 +25,15 @@ import {
 } from './src/db/repository.ts';
 import {
   createGeneratedTestConfig,
-  findQuestionByIdGlobal,
-  getPyqPracticeBank,
   getTestConfigById,
-  getTestQuestions,
   stripAnswerKeys,
   TEST_CATALOG,
 } from './src/shared/testCatalog.ts';
+import {
+  findQuestionByIdGlobal,
+  getPyqPracticeBank,
+  getTestQuestions,
+} from './src/server/questionStore.ts';
 import {
   buildRankEstimation,
   evaluateExamAttempt,

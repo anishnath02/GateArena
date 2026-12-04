@@ -6,7 +6,6 @@ import {
   type SubjectName,
   type TestConfig,
 } from './types.ts';
-import { buildAllPyqPracticeBank, generateQuestionSetForTest } from './questionGenerator.ts';
 
 function slugifySubject(subject: SubjectName): string {
   return subject
@@ -241,34 +240,8 @@ function parseGeneratedTestId(testId: string): TestConfig | undefined {
   return undefined;
 }
 
-const questionCache = new Map<string, Question[]>();
-let pyqBankCache: Question[] | null = null;
-
 export function getTestConfigById(testId: string): TestConfig | undefined {
   return TEST_CATALOG.find((t) => t.id === testId) || parseGeneratedTestId(testId);
-}
-
-export function getTestQuestions(testId: string): Question[] {
-  const cached = questionCache.get(testId);
-  if (cached) return cached;
-
-  const config = getTestConfigById(testId);
-  if (!config) return [];
-
-  const questions = generateQuestionSetForTest({
-    testId: config.id,
-    category: config.category,
-    difficulty: config.difficulty,
-    subject: config.subject,
-    year: config.year,
-  });
-
-  if (questionCache.size > 200) {
-    const firstKey = questionCache.keys().next().value;
-    if (firstKey) questionCache.delete(firstKey);
-  }
-  questionCache.set(testId, questions);
-  return questions;
 }
 
 export function stripAnswerKeys(questions: Question[]): PublicQuestion[] {
@@ -283,26 +256,4 @@ export function stripAnswerKeys(questions: Question[]): PublicQuestion[] {
     } = q;
     return publicPart;
   });
-}
-
-export function getPyqPracticeBank(): Question[] {
-  if (!pyqBankCache) {
-    pyqBankCache = buildAllPyqPracticeBank();
-  }
-  return pyqBankCache;
-}
-
-export function findQuestionByIdGlobal(questionId: string): Question | undefined {
-  // Check PYQ bank first
-  const fromPyq = getPyqPracticeBank().find((q) => q.id === questionId);
-  if (fromPyq) return fromPyq;
-
-  // Check if it's a test question id formatted as "<testId>::q<num>"
-  const sep = questionId.indexOf('::');
-  if (sep > 0) {
-    const testId = questionId.slice(0, sep);
-    const qs = getTestQuestions(testId);
-    return qs.find((q) => q.id === questionId);
-  }
-  return undefined;
 }

@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
@@ -9,11 +11,16 @@ import {
 } from './scoring';
 import {
   createGeneratedTestConfig,
-  getPyqPracticeBank,
   getTestConfigById,
-  getTestQuestions,
   TEST_CATALOG,
 } from './testCatalog';
+import {
+  getPyqPracticeBank,
+  getQuestionBankManifest,
+  getQuestionFilePathForTest,
+  getQuestionsRootDir,
+  getTestQuestions,
+} from '../server/questionStore';
 import type { Question, UserAnswerState } from './types';
 
 test('GATE negative marking rules match official specification', () => {
@@ -222,4 +229,31 @@ test('Custom generated full-length and subject-wise mocks resolve deterministica
   assert.equal(qsSub.length, 25);
   assert.equal(qsSub.reduce((s, q) => s + q.marks, 0), 30);
   assert.equal(new Set(qsSub.map((q) => q.prompt)).size, 25);
+});
+
+test('Every catalog Mock Test, Full PYQ Paper, and PYQ Practice subject is stored in its own structured JSON file', () => {
+  const manifest = getQuestionBankManifest();
+  const rootDir = getQuestionsRootDir();
+
+  assert.equal(manifest.tests.length, TEST_CATALOG.length);
+  assert.equal(manifest.stats.mockTestsCount, 40);
+  assert.equal(manifest.stats.pyqFullPapersCount, 5);
+  assert.equal(manifest.pyqPractice.length, 11);
+
+  for (const cfg of TEST_CATALOG) {
+    const absPath = getQuestionFilePathForTest(cfg.id);
+    assert.ok(absPath && fs.existsSync(absPath), `Missing JSON file for test ${cfg.id}`);
+    const parsed = JSON.parse(fs.readFileSync(absPath, 'utf-8'));
+    assert.equal(parsed.test.id, cfg.id);
+    assert.equal(parsed.questions.length, cfg.totalQuestions);
+  }
+
+  for (const entry of manifest.pyqPractice) {
+    const absPath = path.join(rootDir, entry.file);
+    assert.ok(fs.existsSync(absPath), `Missing PYQ practice JSON file for ${entry.subject}`);
+    const parsed = JSON.parse(fs.readFileSync(absPath, 'utf-8'));
+    assert.equal(parsed.subject, entry.subject);
+    assert.equal(parsed.questions.length, entry.totalQuestions);
+    assert.ok(parsed.questions.length > 0);
+  }
 });
