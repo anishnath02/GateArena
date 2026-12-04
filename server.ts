@@ -868,6 +868,8 @@ app.delete('/api/bookmarks/:questionId', requireAuth, async (req: AuthRequest, r
 // ============================================================================
 
 async function startServer() {
+  app.use('/data/questions', express.static(path.resolve(process.cwd(), 'data/questions')));
+
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
       server: { middlewareMode: true },
