@@ -4,10 +4,12 @@ import {
   ArrowRight,
   Clock,
   FileText,
+  Info,
   Layers,
   Lock,
   ShieldCheck,
   Shuffle,
+  X,
 } from 'lucide-react';
 import { TEST_CATALOG } from '../shared/testCatalog';
 import { GATE_SUBJECTS, type MockDifficulty, type SubjectName, type TestConfig } from '../shared/types';
@@ -315,6 +317,16 @@ export function MockTestsView({
   onStartTest,
 }: MockTestsViewProps) {
   const [subjectSearch, setSubjectSearch] = useState('');
+  const [openInfoTier, setOpenInfoTier] = useState<MockDifficulty | null>(null);
+
+  useEffect(() => {
+    if (!openInfoTier) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpenInfoTier(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [openInfoTier]);
 
   const fullLengthTests = useMemo(
     () =>
@@ -354,10 +366,9 @@ export function MockTestsView({
             <h1 className="mt-1 font-display text-2xl font-bold text-[#111111] dark:text-white sm:text-3xl">
               Mock Tests
             </h1>
-            <p className="mt-1.5 max-w-2xl text-sm text-[#525252] dark:text-[#A3A3A8]">
-              Select a difficulty level below to open its dedicated Full-Length (65 questions, 100
-              marks, 3 hours) and Subject-wise (25 questions, 30 marks, 60 minutes) mock test
-              section.
+            <p className="mt-1.5 max-w-xl text-sm text-[#525252] dark:text-[#A3A3A8]">
+              Pick a difficulty level below to explore Full-Length (65Q) and Subject-wise (25Q) mock
+              tests.
             </p>
           </div>
 
@@ -392,27 +403,78 @@ export function MockTestsView({
           </div>
         </div>
 
-        {/* Three Interactive Difficulty Level Cards */}
-        <section aria-label="Select difficulty level" className="grid gap-5 md:grid-cols-3">
-          {TIERS.map((tier) => {
-            const meta = DIFFICULTY_INFO[tier];
-            const isRecommended = Boolean(meta.recommended);
-            return (
-              <button
-                key={tier}
-                type="button"
-                onClick={() => {
-                  setSubjectSearch('');
-                  onSelectDifficulty(tier);
-                }}
-                className={`group flex flex-col justify-between rounded-xl border p-6 text-left transition-all ${
-                  isRecommended
-                    ? 'border-[#111111] bg-[#111111] text-white hover:border-[#D4AF37] dark:border-[#D4AF37]/70 dark:bg-[#17171C] dark:text-white dark:hover:border-[#D4AF37]'
-                    : 'border-[#E5E5E5] bg-white text-[#111111] hover:border-[#111111]/60 dark:border-[#27272D] dark:bg-[#141418] dark:text-[#F5F5F5] dark:hover:border-[#D4AF37]/60'
-                }`}
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
+        {/* Step cue + Three Clean, Unmistakably Clickable Difficulty Level Options */}
+        <section aria-label="Choose a difficulty level" className="space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-xs font-semibold tracking-wide text-[#525252] dark:text-[#A3A3A8]">
+              Choose a difficulty level to view mock tests
+            </p>
+            <p className="hidden text-xs text-[#737373] dark:text-[#8E8E95] sm:block">
+              Click <span className="font-semibold text-[#111111] dark:text-white">ⓘ</span> on any
+              card for details
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-3">
+            {TIERS.map((tier, idx) => {
+              const meta = DIFFICULTY_INFO[tier];
+              const isRecommended = Boolean(meta.recommended);
+              const isInfoOpen = openInfoTier === tier;
+              const tierTag = isRecommended
+                ? 'Recommended'
+                : idx === 0
+                ? 'Level 01 · Basics'
+                : 'Level 03 · Advanced';
+              const modeSuffix =
+                modeFilter === 'full'
+                  ? ' · Full-Length'
+                  : modeFilter === 'subject'
+                  ? ' · Subject-wise'
+                  : '';
+
+              return (
+                <div
+                  key={tier}
+                  className={`group relative flex flex-col justify-between rounded-xl border p-6 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${
+                    isRecommended
+                      ? 'border-[#111111] bg-[#111111] text-white hover:border-[#D4AF37] dark:border-[#D4AF37]/70 dark:bg-[#17171C] dark:text-white dark:hover:border-[#D4AF37]'
+                      : 'border-[#E5E5E5] bg-white text-[#111111] hover:border-[#111111] dark:border-[#27272D] dark:bg-[#141418] dark:text-[#F5F5F5] dark:hover:border-[#D4AF37]'
+                  }`}
+                >
+                  {/* Top-right Info Icon Button (opens translucent popup without expanding card) */}
+                  <button
+                    type="button"
+                    aria-label={`More info about ${tier} level`}
+                    aria-expanded={isInfoOpen}
+                    aria-haspopup="dialog"
+                    title={`About ${tier}`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setOpenInfoTier((prev) => (prev === tier ? null : tier));
+                    }}
+                    className={`absolute top-5 right-5 z-20 inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border transition-colors ${
+                      isRecommended
+                        ? isInfoOpen
+                          ? 'border-[#D4AF37] bg-[#D4AF37] text-[#111111]'
+                          : 'border-white/20 bg-white/5 text-[#D4D4D4] hover:border-[#D4AF37] hover:text-[#D4AF37]'
+                        : isInfoOpen
+                        ? 'border-[#111111] bg-[#111111] text-white dark:border-[#D4AF37] dark:bg-[#D4AF37] dark:text-[#111111]'
+                        : 'border-[#E5E5E5] bg-[#FAFAFA] text-[#525252] hover:border-[#111111] hover:text-[#111111] dark:border-[#2C2C34] dark:bg-[#1C1C22] dark:text-[#A3A3A8] dark:hover:border-[#D4AF37] dark:hover:text-[#D4AF37]'
+                    }`}
+                  >
+                    <Info className="h-4 w-4" />
+                  </button>
+
+                  {/* Clickable Card Header Area */}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpenInfoTier(null);
+                      setSubjectSearch('');
+                      onSelectDifficulty(tier);
+                    }}
+                    className="w-full cursor-pointer pr-10 text-left focus:outline-none"
+                  >
                     <span
                       className={`text-xs font-semibold ${
                         isRecommended
@@ -420,64 +482,97 @@ export function MockTestsView({
                           : 'text-[#737373] dark:text-[#A3A3A8]'
                       }`}
                     >
-                      {isRecommended ? 'Recommended Tier' : meta.subtitle}
+                      {tierTag}
                     </span>
-                  </div>
-                  <h2
-                    className={`mt-2 font-display text-xl font-bold ${
-                      isRecommended ? 'text-white' : 'text-[#111111] dark:text-white'
-                    }`}
-                  >
-                    {tier}
-                  </h2>
-                  <p
-                    className={`mt-2 text-xs leading-relaxed ${
-                      isRecommended
-                        ? 'text-[#D4D4D4] dark:text-[#B4B4BC]'
-                        : 'text-[#525252] dark:text-[#A3A3A8]'
-                    }`}
-                  >
-                    {meta.detail}
-                  </p>
-                </div>
 
-                <div
-                  className={`mt-6 border-t pt-4 ${
-                    isRecommended
-                      ? 'border-white/15 dark:border-[#27272D]'
-                      : 'border-[#E5E5E5] dark:border-[#27272D]'
-                  }`}
-                >
-                  <p
-                    className={`font-mono text-xs font-medium tabular-nums ${
+                    <h2
+                      className={`mt-2 font-display text-2xl font-bold tracking-tight ${
+                        isRecommended ? 'text-white' : 'text-[#111111] dark:text-white'
+                      }`}
+                    >
+                      {tier}
+                    </h2>
+
+                    <p
+                      className={`mt-3 font-mono text-xs tabular-nums ${
+                        isRecommended
+                          ? 'text-[#D4D4D4] dark:text-[#B4B4BC]'
+                          : 'text-[#525252] dark:text-[#A3A3A8]'
+                      }`}
+                    >
+                      {meta.fullCount} Full-Length · {meta.subjectCount} Subject-wise
+                    </p>
+                  </button>
+
+                  {/* Unmistakable Primary Select Button */}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpenInfoTier(null);
+                      setSubjectSearch('');
+                      onSelectDifficulty(tier);
+                    }}
+                    className={`mt-6 flex w-full cursor-pointer items-center justify-between rounded-lg px-4 py-2.5 text-xs font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] ${
                       isRecommended
-                        ? 'text-[#D4AF37]'
-                        : 'text-[#525252] dark:text-[#A3A3A8]'
-                    }`}
-                  >
-                    {meta.fullCount} Full-Length (65Q) · {meta.subjectCount} Subject-wise (25Q)
-                  </p>
-                  <div
-                    className={`mt-3 inline-flex items-center gap-1.5 text-xs font-semibold ${
-                      isRecommended
-                        ? 'text-white group-hover:text-[#D4AF37]'
-                        : 'text-[#111111] group-hover:text-[#8A6D14] dark:text-[#F5F5F5] dark:group-hover:text-[#D4AF37]'
+                        ? 'bg-[#D4AF37] text-[#111111] hover:bg-[#E5C158]'
+                        : 'bg-[#111111] text-white hover:bg-[#262626] dark:bg-[#F5F5F5] dark:text-[#111111] dark:hover:bg-[#D4AF37]'
                     }`}
                   >
                     <span>
-                      Open {tier} Mock Tests
-                      {modeFilter === 'full'
-                        ? ' (Full-Length)'
-                        : modeFilter === 'subject'
-                        ? ' (Subject-wise)'
-                        : ''}
+                      Select {tier}
+                      {modeSuffix}
                     </span>
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                  </div>
+                    <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+                  </button>
                 </div>
-              </button>
-            );
-          })}
+              );
+            })}
+          </div>
+
+          {/* Translucent Floating Info Popup (click anywhere to dismiss) */}
+          {openInfoTier && (
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-label={`${openInfoTier} level details`}
+              onClick={() => setOpenInfoTier(null)}
+              className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/25 p-4 backdrop-blur-[2px]"
+            >
+              <div className="w-full max-w-md rounded-2xl border border-[#111111]/15 bg-white/80 p-6 text-[#111111] shadow-2xl backdrop-blur-md dark:border-[#D4AF37]/40 dark:bg-[#141418]/80 dark:text-white">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-xs font-semibold text-[#8A6D14] dark:text-[#D4AF37]">
+                      {DIFFICULTY_INFO[openInfoTier].subtitle}
+                    </p>
+                    <h3 className="mt-1 font-display text-xl font-bold text-[#111111] dark:text-white">
+                      {openInfoTier}
+                    </h3>
+                  </div>
+                  <span
+                    aria-hidden="true"
+                    className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#111111]/15 bg-white/60 text-[#525252] dark:border-white/15 dark:bg-white/10 dark:text-[#D4D4D4]"
+                  >
+                    <X className="h-4 w-4" />
+                  </span>
+                </div>
+
+                <p className="mt-3 text-sm leading-relaxed text-[#333333] dark:text-[#D4D4D8]">
+                  {DIFFICULTY_INFO[openInfoTier].detail}
+                </p>
+
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#111111]/10 pt-3 font-mono text-xs text-[#525252] dark:border-white/15 dark:text-[#A3A3A8]">
+                  <span>
+                    {DIFFICULTY_INFO[openInfoTier].fullCount} Full-Length (65Q / 100M) ·{' '}
+                    {DIFFICULTY_INFO[openInfoTier].subjectCount} Subject-wise (25Q / 30M)
+                  </span>
+                </div>
+
+                <p className="mt-3 text-right text-[11px] font-medium text-[#737373] dark:text-[#9A9AA3]">
+                  Click anywhere to close
+                </p>
+              </div>
+            </div>
+          )}
         </section>
 
         {/* Official GATE Marking Notice */}
